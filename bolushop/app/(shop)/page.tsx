@@ -1,21 +1,34 @@
-import { getAllProducts, getProductReviews } from "@/lib/db";
-import HeroLanding from "@/components/shop/HeroLanding";
-import { notFound } from "next/navigation";
+import type { Metadata } from "next";
 
 export const revalidate = 3600;
 
-export const metadata = {
-  title: "Lámpara LED efecto infinito | BoluShop",
-  description: "Una lámpara decorativa LED con efecto infinito, luz cálida y diseño espejado. Envío calculado según tu dirección.",
+export const metadata: Metadata = {
+  title: "BoluShop | Catálogo en actualización",
+  description: "El catálogo de BoluShop está en revisión. Consultá por WhatsApp sobre disponibilidad y condiciones actuales.",
   alternates: { canonical: "https://bolushop.com/" },
-  openGraph: { title: "Lámpara LED efecto infinito | BoluShop", description: "Un detalle que transforma tu espacio." },
 };
 
-export default async function HomePage() {
-  const products = await getAllProducts();
-  const hero = products.find((p) => p.id === "A-R2234-028C" && p.isActive !== false);
-  const addOn = products.find((p) => p.id === "A-R2234-028A" && p.isActive !== false);
-  if (!hero || !addOn) notFound();
-  const reviews = await getProductReviews(hero.id);
-  return <HeroLanding hero={hero} addOn={addOn} reviews={reviews} />;
+export default function HomePage() {
+  return (
+    <main className="bs-landing">
+      <section className="bs-hero" aria-labelledby="home-title">
+        <div className="bs-wrap" style={{ maxWidth: 760, textAlign: "center" }}>
+          <p className="bs-kicker">BoluShop</p>
+          <h1 id="home-title">Estamos actualizando el catálogo.</h1>
+          <p className="bs-subtitle" style={{ marginInline: "auto" }}>
+            Estamos revisando la disponibilidad y la información de los productos antes de volver a publicarlos.
+            Para consultar por las condiciones actuales, escribinos por WhatsApp.
+          </p>
+          <a
+            className="bs-buy"
+            href="https://wa.me/5493541237972?text=Hola%20BoluShop%2C%20quisiera%20consultar%20por%20disponibilidad."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Consultar por WhatsApp
+          </a>
+        </div>
+      </section>
+    </main>
+  );
 }
