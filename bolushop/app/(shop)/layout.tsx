@@ -1,14 +1,6 @@
-import Header from "@/components/shop/Header";
-import Footer from "@/components/shop/Footer";
-import ConditionalNewsletter from "@/components/shop/ConditionalNewsletter";
+import WhatsAppButton from "@/components/shop/WhatsAppButton";
+import CookieConsent from "@/components/shop/CookieConsent";
 
 export default function ShopLayout({ children }: { children: React.ReactNode }) {
-    return (
-        <>
-            <Header />
-            {children}
-            <ConditionalNewsletter />
-            <Footer />
-        </>
-    );
+  return <>{children}<WhatsAppButton /><CookieConsent /></>;
 }
