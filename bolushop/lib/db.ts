@@ -324,7 +324,7 @@ export async function getAllOrders(): Promise<Order[]> {
     let supabaseOrders: Order[] = [];
 
     try {
-        const { data, error } = await supabase
+        const { data, error } = await supabaseServer
             .from('orders')
             .select('*')
             .order('created_at', { ascending: false });
@@ -400,7 +400,7 @@ export async function createOrder(order: Order) {
             payload.payment_id = order.paymentId;
         }
 
-        const { error } = await supabase.from('orders').upsert([payload], { onConflict: 'external_id' });
+        const { error } = await supabaseServer.from('orders').upsert([payload], { onConflict: 'external_id' });
 
         if (error) {
             console.error("❌ Supabase Insertion Error Detail:", JSON.stringify(error, null, 2));
@@ -529,7 +529,7 @@ export async function updateOrder(id: string, updates: Partial<Order>) {
             if (updates.trackingNumber) updatePayload.tracking_number = updates.trackingNumber;
             if (updates.trackingUrl) updatePayload.tracking_url = updates.trackingUrl;
 
-            let query = supabase.from('orders').update(updatePayload);
+            let query = supabaseServer.from('orders').update(updatePayload);
 
             if (isUUID) {
                 query = query.eq('external_id', cleanId);
