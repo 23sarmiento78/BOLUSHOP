@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Plus_Jakarta_Sans, Fraunces } from "next/font/google";
+import { Plus_Jakarta_Sans } from "next/font/google";
 import { Toaster } from "sonner";
 import Script from "next/script";
 import NextTopLoader from "nextjs-toploader";
@@ -20,12 +20,6 @@ const jakarta = Plus_Jakarta_Sans({
     subsets: ["latin"],
     display: "swap",
     variable: "--font-jakarta",
-});
-
-const fraunces = Fraunces({
-    subsets: ["latin"],
-    display: "swap",
-    variable: "--font-fraunces",
 });
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -72,9 +66,6 @@ export async function generateMetadata(): Promise<Metadata> {
         verification: {
             google: "S8huFZQ1-Dj4hDM8duVC_mHJJCZscBb2wk-1SKhNqNw",
         },
-        other: {
-            "google-adsense-account": "ca-pub-5416044136120955",
-        },
         icons: {
             icon: "/icon.png",
             shortcut: "/favicon.ico",
@@ -111,14 +102,8 @@ export default async function RootLayout({
             <head>
                 <link rel="preconnect" href="https://www.mercadopago.com" />
                 <link rel="preconnect" href="https://www.mercadolibre.com" />
-                <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com" />
-                <script
-                    async
-                    src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5416044136120955"
-                    crossOrigin="anonymous"
-                />
             </head>
-            <body className={`${jakarta.variable} ${fraunces.variable} antialiased flex flex-col min-h-screen`}>
+            <body className={`${jakarta.variable} antialiased flex flex-col min-h-screen`}>
                 <JsonLd data={structuredData} />
                 <NextTopLoader color="#ff6b35" showSpinner={false} shadow="0 0 10px #ff6b35,0 0 5px #ff6b35" />
                 <main className="flex-grow min-w-0">{children}</main>
