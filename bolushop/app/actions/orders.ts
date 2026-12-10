@@ -1,11 +1,13 @@
 "use server";
 import { getOrderById } from "@/lib/db";
+import { toPublicOrder } from "@/lib/public-order";
 
 export async function getOrderAction(id: string) {
     try {
         const order = await getOrderById(id);
         if (!order) return { success: false, error: "Pedido no encontrado" };
-        return { success: true, order };
+        // Server Actions are remotely callable: expose only the same allowlisted fields as public tracking.
+        return { success: true, order: toPublicOrder(order) };
     } catch (e) {
         return { success: false, error: "Error al buscar el pedido" };
     }

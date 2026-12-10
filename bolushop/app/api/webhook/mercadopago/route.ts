@@ -46,7 +46,6 @@ export async function POST(req: NextRequest) {
             return NextResponse.json({ error: 'Invalid signature' }, { status: 401 });
         }
 
-        console.log('Mercado Pago Webhook:', body);
 
         // Extract payment info (handle both Webhook and IPN)
         const { type, data, topic, resource } = body;
@@ -80,8 +79,7 @@ export async function POST(req: NextRequest) {
             );
 
             if (!paymentResponse.ok) {
-                const errorData = await paymentResponse.text();
-                console.error(`❌ Failed to fetch payment ${paymentId}:`, errorData);
+                console.error('Mercado Pago payment lookup failed');
                 return NextResponse.json({ error: 'Failed to fetch payment' }, { status: 400 });
             }
 
@@ -90,9 +88,7 @@ export async function POST(req: NextRequest) {
             // Update order status based on payment status
             const orderId = payment.external_reference;
             const status = payment.status;
-            const status_detail = payment.status_detail;
-
-            console.log(`✅ Webhook Processed: Order ${orderId} - Status: ${status} (${status_detail})`);
+            console.log(`Mercado Pago notification received; mapped status: ${status}`);
 
             // Mapeo de estados de Mercado Pago a estados de nuestra base de datos
             // statuses: 'pending', 'paid', 'shipped', 'delivered', 'cancelled'
@@ -101,14 +97,18 @@ export async function POST(req: NextRequest) {
             else if (['rejected', 'cancelled', 'refunded'].includes(status)) dbStatus = 'cancelled';
 
             if (orderId) {
-                const { updateOrder, getOrderById } = await import('@/lib/db');
+                const { updateOrder } = await import('@/lib/db');
                 // const { sendOrderConfirmationEmail } = await import('@/lib/email'); // DISABLED: Resend solo para email marketing
 
-                await updateOrder(orderId, {
+                const updatedOrder = await updateOrder(orderId, {
                     status: dbStatus as any,
                     paymentId: paymentId.toString()
                 });
-                console.log(`✨ Database updated for Order ${orderId} to ${dbStatus}`);
+                if (!updatedOrder) {
+                    console.error('Webhook order persistence failed');
+                    return NextResponse.json({ error: 'Order persistence failed' }, { status: 500 });
+                }
+                console.log('Webhook order persistence confirmed');
 
                 // DISABLED: Email notifications (Resend solo para email marketing)
                 // if (dbStatus === 'paid') {
@@ -125,7 +125,7 @@ export async function POST(req: NextRequest) {
 
         return NextResponse.json({ success: true });
     } catch (error) {
-        console.error('Webhook Error:', error);
+        console.error('Webhook processing or persistence failed');
         return NextResponse.json({ error: 'Webhook failed' }, { status: 500 });
     }
 }

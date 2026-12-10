@@ -371,7 +371,7 @@ export async function getAllOrders(): Promise<Order[]> {
 }
 
 export async function createOrder(order: Order) {
-    console.log(`🚀 Iniciando creación de orden ${order.id} en DB...`);
+    console.log("Starting order persistence");
 
     // 1. Sync to Supabase - PRIORIDAD 1
     try {
@@ -403,16 +403,14 @@ export async function createOrder(order: Order) {
         const { error } = await supabaseServer.from('orders').upsert([payload], { onConflict: 'external_id' });
 
         if (error) {
-            console.error("❌ Supabase Insertion Error Detail:", JSON.stringify(error, null, 2));
-            // Show the actual payload for debugging
-            console.log("Payload attempted:", JSON.stringify(order, null, 2));
+            // Never log order payloads or database error details: both may contain payer data.
+            console.error("Supabase order insert failed");
             throw error;
         }
-        console.log(`✅ Orden ${order.id} sincronizada correctamente en Supabase`);
-    } catch (e) {
-        console.error("❌ Fatal Supabase Sync Error:", e);
-        // No lanzamos error aquí para permitir que el proceso local continúe si es posible,
-        // pero registramos el fallo crítico.
+        console.log("Order persisted in Supabase");
+    } catch {
+        console.error("Supabase order persistence failed");
+        throw new Error("Order persistence failed");
     }
 
     // 2. Auto Subtract Stock (Optimized)
@@ -513,12 +511,11 @@ export async function getOrderById(id: string): Promise<Order | undefined> {
 export async function updateOrder(id: string, updates: Partial<Order>) {
     const orders = await getAllOrders();
     const index = orders.findIndex(o => o.id === id);
-    if (index !== -1) {
-        orders[index] = { ...orders[index], ...updates };
-        writeJson(ORDERS_FILE, orders.filter(o => o.id)); // Filter out potential errors
+    if (index === -1) throw new Error("Order not found");
+    const updatedOrder = { ...orders[index], ...updates };
 
-        // Sync to Supabase
-        try {
+    // Sync to Supabase before reporting success or changing the local fallback.
+    try {
             const cleanId = id.trim();
             const isUUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(cleanId);
 
@@ -539,20 +536,19 @@ export async function updateOrder(id: string, updates: Partial<Order>) {
                 query = query.eq('external_id', cleanId);
             }
 
-            const { error: syncError } = await query;
+            const { data: persisted, error: syncError } = await query.select('external_id').maybeSingle();
 
-            if (syncError) {
-                console.error("❌ Supabase Sync Error (Update):", syncError);
-            } else {
-                console.log(`✅ Supabase updated for order ${cleanId} to ${updates.status}`);
+            if (syncError || !persisted) {
+                console.error("Supabase order update failed");
+                throw new Error("Order persistence failed");
             }
-        } catch (e) {
-            console.warn("⚠️ Supabase Sync Error (Catch):", e);
+            orders[index] = updatedOrder;
+            writeJson(ORDERS_FILE, orders.filter(o => o.id));
+            return updatedOrder;
+        } catch {
+            console.error("Supabase order update failed");
+            throw new Error("Order persistence failed");
         }
-
-        return orders[index];
-    }
-    return null;
 }
 
 export async function subtractStock(productId: string, quantity: number) {

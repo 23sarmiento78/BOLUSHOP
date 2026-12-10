@@ -125,7 +125,7 @@ export async function POST(req: NextRequest) {
             binary_mode: true // Mejora la experiencia en Checkout Pro
         };
 
-        console.log('Payload Final:', JSON.stringify(preferenceBody, null, 2));
+        // The preference payload contains payer PII; never write it to logs.
 
         const preference = new Preference(client);
         const response = await preference.create({ body: preferenceBody });
@@ -156,8 +156,9 @@ export async function POST(req: NextRequest) {
             // const { sendOrderConfirmationEmail } = await import('@/lib/email');
             // await sendOrderConfirmationEmail(orderData as any, response.init_point!);
 
-        } catch (dbError) {
-            console.error('⚠️ Error al guardar orden:', dbError);
+        } catch {
+            console.error('Order persistence failed after preference creation');
+            return NextResponse.json({ error: 'No se pudo guardar el pedido' }, { status: 500 });
         }
 
         return NextResponse.json({
@@ -166,17 +167,10 @@ export async function POST(req: NextRequest) {
         });
 
     } catch (error: any) {
-        console.error('❌ Error en /api/create-preference:', error);
-
-        // Log detallado del error de la API de MP
-        if (error.response) {
-            console.error('Detalle Mercado Pago:', JSON.stringify(error.response, null, 2));
-        }
+        console.error('Create preference or order persistence failed');
 
         return NextResponse.json({
-            error: 'Error al procesar el pago',
-            details: error.message,
-            mp_error: error.response?.message || 'Error desconocido'
+            error: 'Error al procesar el pago'
         }, { status: 500 });
     }
 }
