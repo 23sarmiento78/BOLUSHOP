@@ -72,9 +72,10 @@ export default function CheckoutPage() {
     const total = subtotal + shippingCost;
     const [showRedirectNotice, setShowRedirectNotice] = useState(false);
 
-    const handleCheckout = (e: FormEvent) => {
+    const handleCheckout = (e: FormEvent<HTMLFormElement>) => {
         e.preventDefault();
         setShowRedirectNotice(true);
+        void proceedToPayment();
     };
 
     const proceedToPayment = async () => {
@@ -290,17 +291,10 @@ export default function CheckoutPage() {
                                     <div className="space-y-4 pt-2">
                                         <button
                                             type="submit"
-                                            className="w-full rounded-3xl bg-[#6f58d9] text-white py-4 text-lg font-black transition hover:bg-[#5d48c7]"
-                                        >
-                                            Confirmar datos
-                                        </button>
-                                        <button
-                                            type="button"
-                                            onClick={proceedToPayment}
                                             disabled={isProcessing}
-                                            className="w-full rounded-3xl border border-[#deded4] bg-white py-4 text-lg font-black text-[#11110f] transition hover:bg-[#eef0e8]"
+                                            className="w-full rounded-3xl bg-[#6f58d9] text-white py-4 text-lg font-black transition hover:bg-[#5d48c7] disabled:cursor-not-allowed disabled:opacity-60"
                                         >
-                                            {isProcessing ? 'Procesando pago...' : 'Ir a Mercado Pago'}
+                                            {isProcessing ? 'Procesando pago...' : 'Continuar a Mercado Pago'}
                                         </button>
                                         {showRedirectNotice && (
                                             <p className="text-sm text-[#6d726a]">Serás redirigido a Mercado Pago en breve. Si no sucede, revisá tu bloqueador de ventanas emergentes.</p>
