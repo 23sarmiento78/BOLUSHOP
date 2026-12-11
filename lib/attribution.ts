@@ -24,7 +24,7 @@ const MAX_AGE_MS = 90 * 24 * 60 * 60 * 1000;
 function cleanValue(value: unknown, maxLength: number): string | undefined {
     if (typeof value !== "string") return undefined;
     const clean = value.trim();
-    if (!clean || clean.length > maxLength || !VALUE_PATTERN.test(clean)) return undefined;
+    if (!clean || clean.length > maxLength || !VALUE_PATTERN.test(clean) || /\d{7,}/.test(clean)) return undefined;
     return clean;
 }
 
