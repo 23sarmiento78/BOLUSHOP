@@ -1,6 +1,8 @@
-import Link from "next/link";
-import { ShoppingBag } from "lucide-react";
+import 'server-only';
 
-export default function BrandBar() {
-  return <header className="bs-brandbar"><Link href="/" aria-label="BoluShop inicio">Bolu<span>Shop</span></Link><Link href="/carrito" className="bs-cart-link"><ShoppingBag size={18}/> Carrito</Link></header>;
-}
+import { createClient } from '@supabase/supabase-js';
+
+const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL || '';
+const supabaseServiceRoleKey = process.env.SUPABASE_SERVICE_ROLE_KEY || '';
+
+export const supabaseServer = createClient(supabaseUrl, supabaseServiceRoleKey);
