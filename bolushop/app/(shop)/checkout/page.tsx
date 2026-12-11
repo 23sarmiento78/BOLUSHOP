@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect, useMemo, ChangeEvent, FormEvent } from "react";
+import { useState, useEffect, useMemo, useRef, ChangeEvent, FormEvent } from "react";
 import { useRouter } from "next/navigation";
 import { getCart, getCartTotal, CartItem } from "@/lib/cart";
 import { getCheckoutSettings, getShippingRate } from "@/app/actions/shop";
@@ -12,6 +12,7 @@ export default function CheckoutPage() {
     const [cart, setCart] = useState<CartItem[]>([]);
     const [shippingCost, setShippingCost] = useState(0);
     const [isProcessing, setIsProcessing] = useState(false);
+    const processingRef = useRef(false);
 
     const [formData, setFormData] = useState({
         name: "",
@@ -79,6 +80,8 @@ export default function CheckoutPage() {
     };
 
     const proceedToPayment = async () => {
+        if (processingRef.current) return;
+        processingRef.current = true;
         setIsProcessing(true);
 
         try {
@@ -98,6 +101,7 @@ export default function CheckoutPage() {
         } catch (error: any) {
             console.error('Error al iniciar checkout:', error);
             alert(`Error: ${error.message || 'Ocurrió un error al procesar el pago. Por favor, intenta de nuevo.'}`);
+            processingRef.current = false;
             setIsProcessing(false);
             setShowRedirectNotice(false);
         }
