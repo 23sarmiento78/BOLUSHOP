@@ -1,9 +1,8 @@
 import Link from "next/link";
-import { Mail, Phone } from "lucide-react";
+import { Mail } from "lucide-react";
 
 export default function Footer() {
     const year = new Date().getFullYear();
-    const whatsappHref = "https://wa.me/5493541237972";
 
     return (
         <footer className="bg-[#11110f] text-white mt-auto">
@@ -20,10 +19,9 @@ export default function Footer() {
                             </div>
                         </div>
                         <p className="text-sm leading-relaxed text-white/55 max-w-sm">
-                            Estamos revisando la disponibilidad y la información del catálogo. Para consultas actuales, escribinos por WhatsApp.
+                            Estamos revisando la disponibilidad y la información del catálogo.
                         </p>
                         <div className="flex gap-3">
-                            <a href={whatsappHref} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" className="w-10 h-10 bg-white/8 rounded-xl flex items-center justify-center hover:bg-[#25D366] transition-colors"><Phone size={18} /></a>
                             <a href="mailto:contacto@bolushop.com" aria-label="Email" className="w-10 h-10 bg-white/8 rounded-xl flex items-center justify-center hover:bg-[#c8f31d] transition-colors"><Mail size={18} /></a>
                         </div>
                     </div>
@@ -66,10 +64,6 @@ export default function Footer() {
                             <div className="flex gap-2.5">
                                 <Mail size={15} className="flex-shrink-0 mt-0.5 text-[#c8f31d]" />
                                 <a href="mailto:23sarmiento@gmail.com" className="hover:text-white transition-colors">23sarmiento@gmail.com</a>
-                            </div>
-                            <div className="flex gap-2.5">
-                                <Phone size={15} className="flex-shrink-0 mt-0.5 text-[#c8f31d]" />
-                                <a href={whatsappHref} className="hover:text-white transition-colors">+54 9 3541 237972</a>
                             </div>
                         </div>
                     </div>

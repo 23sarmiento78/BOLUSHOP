@@ -102,12 +102,11 @@ export function buildOrganizationJsonLd(settings: { siteName: string; siteDescri
         },
         contactPoint: {
             "@type": "ContactPoint",
-            telephone: "+54-9-3541-237972",
             contactType: "customer service",
             availableLanguage: "Spanish",
             areaServed: "AR",
         },
-        sameAs: ["https://instagram.com/bolushop.arg", "https://wa.me/543541237972"],
+        sameAs: ["https://instagram.com/bolushop.arg"],
     };
 }
 
@@ -128,7 +127,6 @@ export function buildOnlineStoreJsonLd(settings: { siteName: string }) {
         },
         contactPoint: {
             "@type": "ContactPoint",
-            telephone: "+54-9-3541-237972",
             contactType: "customer service",
             availableLanguage: "Spanish",
         },

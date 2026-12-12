@@ -1,12 +1,12 @@
 import Link from "next/link";
-import { Mail, Phone, MapPin, ChevronRight } from "lucide-react";
+import { Mail, MapPin, ChevronRight } from "lucide-react";
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata = buildPageMetadata({
     title: "Contacto",
-    description: "Contactá a BoluShop. Tienda 100% online de regalos y accesorios para el hogar con envíos a todo Argentina. WhatsApp y email.",
+    description: "Contactá a BoluShop por email mientras revisamos el catálogo.",
     path: "/contacto",
-    keywords: ["contacto bolushop", "whatsapp bolushop", "tienda online argentina contacto"],
+    keywords: ["contacto bolushop", "tienda online argentina contacto"],
 });
 
 export default function ContactoPage() {
@@ -43,14 +43,6 @@ export default function ContactoPage() {
                                 <div className="flex flex-col sm:flex-row gap-4">
                                     <div className="rounded-[2rem] bg-white border border-[#deded4] p-6 flex-1">
                                         <div className="flex items-center gap-3 mb-4">
-                                            <Phone size={20} className="text-[#10b981]" />
-                                            <span className="font-bold text-[#11110f]">WhatsApp</span>
-                                        </div>
-                                        <p className="text-[#6d726a]">+54 3541237972</p>
-                                        <a href="https://wa.me/543541237972" className="text-[#10b981] font-bold hover:underline">Escribir →</a>
-                                    </div>
-                                    <div className="rounded-[2rem] bg-white border border-[#deded4] p-6 flex-1">
-                                        <div className="flex items-center gap-3 mb-4">
                                             <MapPin size={20} className="text-red-500" />
                                             <span className="font-bold text-[#11110f]">Modelo de negocio</span>
                                         </div>
@@ -63,7 +55,6 @@ export default function ContactoPage() {
                                     <h2 className="text-xl font-black mb-4">Horario de Atención</h2>
                                     <p className="text-sm leading-relaxed">Lunes a Viernes: 09:00 - 18:00</p>
                                     <p className="text-sm leading-relaxed">Sábado: 10:00 - 16:00</p>
-                                    <p className="text-sm leading-relaxed">Domingo: Consultar por WhatsApp</p>
                                 </div>
                             </div>
                         </div>

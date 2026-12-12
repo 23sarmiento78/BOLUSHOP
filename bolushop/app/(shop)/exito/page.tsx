@@ -13,8 +13,6 @@ function ExitoContent() {
     const [isLoadingOrder, setIsLoadingOrder] = useState(true);
 
     useEffect(() => {
-        clearCart();
-
         const referenceId =
             searchParams.get('external_reference') ||
             searchParams.get('order_id') ||
@@ -25,7 +23,10 @@ function ExitoContent() {
             fetch(`/api/orders/${referenceId}`)
                 .then(res => res.json())
                 .then(data => {
-                    if (!data.error) setOrderData(data);
+                    if (!data.error) {
+                        setOrderData(data);
+                        if (data.status === 'paid') clearCart();
+                    }
                     setIsLoadingOrder(false);
                 })
                 .catch(() => setIsLoadingOrder(false));
@@ -42,13 +43,6 @@ function ExitoContent() {
         ? 'Tu pedido ha sido recibido y ya estamos trabajando en él.'
         : 'El medio de pago quedó en estado pendiente. Verificá la confirmación de Mercado Pago y en breve te avisamos.';
 
-    const whatsappLink =
-        'https://wa.me/541112345678?text=' +
-        encodeURIComponent(
-            'Hola! Acabo de realizar un pedido en BoluShop. Mi nro de orden es: ' +
-                (orderData?.id || 'N/A')
-        );
-
     return (
         <div className="max-w-3xl mx-auto text-center py-8 md:py-12 px-4">
             <div className="mb-10">
@@ -63,7 +57,7 @@ function ExitoContent() {
                 </p>
                 {isPaymentPending && (
                     <p className="text-sm md:text-base font-bold text-[#d97706] mt-4 max-w-lg mx-auto">
-                        El pago está en estado pendiente. Si no recibís confirmación, esperá unos minutos o consultá tu pago en Mercado Pago.
+                        El pago todavía no está confirmado. Conservamos tu carrito: verificá el estado en Mercado Pago antes de volver a iniciar un pago para evitar generar otro pedido.
                     </p>
                 )}
             </div>
@@ -87,15 +81,13 @@ function ExitoContent() {
                     </div>
 
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                        <a
-                            href={whatsappLink}
-                            target="_blank"
-                            rel="noopener noreferrer"
+                        <Link
+                            href="/contacto"
                             className="btn btn-primary flex items-center justify-center gap-2"
                         >
                             <MessageCircle size={18} />
-                            Notificar por WhatsApp
-                        </a>
+                            Consultar opciones de contacto
+                        </Link>
                         <Link
                             href="/productos"
                             className="btn btn-outline flex items-center justify-center gap-2"
@@ -109,13 +101,11 @@ function ExitoContent() {
 
             {!orderData && !isLoadingOrder && (
                 <div className="space-y-8">
-                    <p className="text-[#6d726a] font-bold uppercase tracking-widest text-xs">¿Perdiste tu número de orden?</p>
-                    <Link
-                        href="/productos"
-                        className="inline-block btn btn-outline"
-                    >
-                        Volver al Catálogo →
-                    </Link>
+                    <p className="text-[#6d726a] font-bold uppercase tracking-widest text-xs">
+                        {isLoadingOrder ? 'Consultando el estado del pedido…' : 'No pudimos confirmar el estado del pedido.'}
+                        {' '}Tu carrito se conserva. No vuelvas a iniciar un pago hasta confirmar el estado en Mercado Pago; si no aparece el pedido, contactanos por email.
+                    </p>
+                    <Link href="/contacto" className="inline-block btn btn-outline">Ver contacto por email →</Link>
                 </div>
             )}
         </div>
@@ -127,9 +117,9 @@ export default function ExitoPage() {
         <>            <main className="min-h-screen bg-white">
                 <section className="bg-gradient-to-br from-[#11110f] to-[#302f28] text-white py-8 md:py-12 px-4 md:px-6 flex items-center justify-center min-h-[30vh]">
                     <div className="max-w-7xl mx-auto text-center">
-                        <h1 className="text-3xl md:text-4xl font-bold mb-2">Pedido Confirmado</h1>
+                        <h1 className="text-3xl md:text-4xl font-bold mb-2">Estado del pedido</h1>
                         <p className="text-sm md:text-base text-gray-300">
-                            Tu compra se ha procesado correctamente
+                            Consultá el estado confirmado de tu compra
                         </p>
                     </div>
                 </section>

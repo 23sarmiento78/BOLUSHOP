@@ -48,13 +48,24 @@ export async function POST(req: NextRequest) {
         // Never trust prices, names, images or quantities received from the browser.
         // Rebuild the cart from the current database state before creating a payment.
         const products = await getAllProducts();
-        const validatedCart: any[] = [];
+        const quantitiesByProduct = new Map<string, number>();
         for (const item of cart) {
             const productId = String(item.productId || item.id || '');
             const quantity = Number(item.quantity);
-            const product = products.find((candidate) => String(candidate.id) === productId);
+            if (!productId || !Number.isSafeInteger(quantity) || quantity < 1) {
+                return NextResponse.json({ error: 'El carrito contiene un producto inválido' }, { status: 400 });
+            }
+            const combinedQuantity = (quantitiesByProduct.get(productId) || 0) + quantity;
+            if (!Number.isSafeInteger(combinedQuantity)) {
+                return NextResponse.json({ error: 'La cantidad solicitada no es válida' }, { status: 400 });
+            }
+            quantitiesByProduct.set(productId, combinedQuantity);
+        }
 
-            if (!product || product.isActive === false || !Number.isInteger(quantity) || quantity < 1) {
+        const validatedCart: any[] = [];
+        for (const [productId, quantity] of quantitiesByProduct) {
+            const product = products.find((candidate) => String(candidate.id) === productId);
+            if (!product || product.isActive === false) {
                 return NextResponse.json({ error: 'El carrito contiene un producto inválido' }, { status: 400 });
             }
             if (typeof product.stock === 'number' && quantity > product.stock) {
@@ -97,6 +108,9 @@ export async function POST(req: NextRequest) {
         try {
             const configured = new URL(SITE_URL);
             if (configured.protocol !== 'https:' && configured.hostname !== 'localhost') throw new Error('Untrusted site URL');
+            if (process.env.VERCEL_ENV === 'preview' && (!process.env.NEXT_PUBLIC_SITE_URL || configured.hostname === 'bolushop.com' || configured.hostname.endsWith('.bolushop.com'))) {
+                throw new Error('Preview requires an explicit non-production site URL');
+            }
             baseUrl = configured.origin;
         } catch {
             return NextResponse.json({ error: 'La URL segura del sitio no está configurada' }, { status: 500 });
