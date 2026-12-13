@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { subscribeToNewsletterAction } from "@/app/actions/shop";
 import { toast } from "sonner";
-import { Mail, ArrowRight, Sparkles, Zap } from "lucide-react";
+import { Mail, ArrowRight } from "lucide-react";
 
 export default function Newsletter() {
     const [email, setEmail] = useState("");
@@ -37,31 +37,22 @@ export default function Newsletter() {
                         {/* Texto */}
                         <div className="min-w-0">
                             <div className="mb-4 inline-flex items-center gap-2 rounded-full bg-[#fff8f0] px-3 py-1.5 text-[11px] font-bold uppercase tracking-wider text-[#c8f31d]">
-                                <Sparkles size={13} />
-                                Club Exclusivo
+                                <Mail size={13} />
+                                Novedades del catálogo
                             </div>
 
                             <h2
                                 className="mb-3 text-2xl font-semibold leading-tight text-[#11110f] sm:text-3xl md:text-[2rem]"
                                 style={{ fontFamily: "var(--font-display)" }}
                             >
-                                Unite al Club{" "}
-                                <span className="text-gradient">Exclusivo</span>
+                                Recibí novedades de BoluShop
                             </h2>
 
                             <p className="max-w-md text-sm leading-relaxed text-[#6d726a] sm:text-base">
-                                Recibí ofertas relámpago, nuevos lanzamientos y consejos de organización en tu inbox.
-                                Sin spam, solo calidad.
+                                Si querés, dejanos tu email para recibir noticias sobre el catálogo cuando vuelva a estar disponible.
                             </p>
 
-                            <div className="mt-5 hidden flex-wrap gap-4 text-xs text-[#8d9388] sm:flex">
-                                <span className="flex items-center gap-1.5">
-                                    <Zap size={13} className="text-[#c8f31d]" /> Ofertas exclusivas
-                                </span>
-                                <span className="flex items-center gap-1.5">
-                                    <Mail size={13} className="text-[#c8f31d]" /> 1 email por semana
-                                </span>
-                            </div>
+
                         </div>
 
                         {/* Formulario */}
@@ -93,14 +84,14 @@ export default function Newsletter() {
                                     <button
                                         type="submit"
                                         disabled={isLoading}
-                                        className="flex w-full shrink-0 items-center justify-center gap-2 rounded-xl bg-[#c8f31d] px-6 py-3.5 text-sm font-bold text-white transition hover:bg-[#e85a28] disabled:opacity-60 sm:w-auto"
+                                        className="flex w-full shrink-0 items-center justify-center gap-2 rounded-xl bg-[#171826] px-6 py-3.5 text-sm font-bold text-white transition hover:bg-[#7665e8] disabled:opacity-60 sm:w-auto"
                                     >
                                         {isLoading ? "Enviando..." : "Suscribirme"}
                                         {!isLoading && <ArrowRight size={16} />}
                                     </button>
                                 </div>
                                 <p className="text-center text-[11px] leading-relaxed text-[#8d9388] sm:text-left">
-                                    Respetamos tu privacidad. Desuscribite cuando quieras.
+                                    <a href="/politica-de-privacidad" className="underline underline-offset-2 hover:text-[#11110f]">Política de Privacidad</a>
                                 </p>
                             </form>
                         </div>

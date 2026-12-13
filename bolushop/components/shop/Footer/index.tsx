@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Mail } from "lucide-react";
+import { Mail, Phone } from "lucide-react";
 
 export default function Footer() {
     const year = new Date().getFullYear();
@@ -47,6 +47,9 @@ export default function Footer() {
                             {[
                                 { label: "Rastreo de pedido", href: "/rastreo" },
                                 { label: "Contacto", href: "/contacto" },
+                                { label: "Garantías", href: "/garantias" },
+                                { label: "Preguntas frecuentes", href: "/guias" },
+                                { label: "Sobre nosotros", href: "/nosotros" },
                                 { label: "Términos y Condiciones", href: "/terminos-y-condiciones" },
                                 { label: "Política de Privacidad", href: "/politica-de-privacidad" },
                             ].map((link) => (
@@ -60,20 +63,20 @@ export default function Footer() {
                     <div className="lg:col-span-3">
                         <h4 className="text-xs font-bold uppercase tracking-widest text-white/40 mb-5">Contacto</h4>
                         <div className="space-y-3 text-sm text-white/60">
-                            <p className="text-xs text-white/40 uppercase tracking-widest mb-2 font-bold">Tienda 100% Online</p>
+                            <p className="text-xs text-white/40 uppercase tracking-widest mb-2 font-bold">Atención</p>
                             <div className="flex gap-2.5">
                                 <Mail size={15} className="flex-shrink-0 mt-0.5 text-[#c8f31d]" />
                                 <a href="mailto:23sarmiento@gmail.com" className="hover:text-white transition-colors">23sarmiento@gmail.com</a>
+                            </div>
+                            <div className="flex gap-2.5">
+                                <Phone size={15} className="flex-shrink-0 mt-0.5 text-[#c8f31d]" />
+                                <a href="https://wa.me/5493541237972" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">WhatsApp · +54 9 3541 237972</a>
                             </div>
                         </div>
                     </div>
                 </div>
 
                 <div className="border-t border-white/8 pt-10">
-                    <div className="flex flex-wrap items-center justify-center gap-6 md:gap-10 mb-8 text-xs text-white/45">
-
-                    </div>
-
                     <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
                         <p className="text-[11px] text-white/30">
                             © {year} BoluShop — Villa Carlos Paz, Córdoba
