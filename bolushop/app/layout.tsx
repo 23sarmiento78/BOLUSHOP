@@ -8,6 +8,7 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 import { getSettings } from "@/lib/db";
 import ConditionalShopChrome from "@/components/shop/ConditionalShopChrome";
 import JsonLd from "@/components/shop/JsonLd";
+import AttributionCapture from "@/components/shop/AttributionCapture";
 import {
     buildWebSiteJsonLd,
     buildOrganizationJsonLd,
@@ -105,6 +106,7 @@ export default async function RootLayout({
             </head>
             <body className={`${jakarta.variable} antialiased flex flex-col min-h-screen`}>
                 <JsonLd data={structuredData} />
+                <AttributionCapture />
                 <NextTopLoader color="#ff6b35" showSpinner={false} shadow="0 0 10px #ff6b35,0 0 5px #ff6b35" />
                 <main className="flex-grow min-w-0">{children}</main>
                 <ConditionalShopChrome />
