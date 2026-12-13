@@ -4,7 +4,7 @@ export const revalidate = 3600;
 
 export const metadata: Metadata = {
   title: "BoluShop | Catálogo en actualización",
-  description: "El catálogo de BoluShop está en revisión. Consultá por WhatsApp sobre disponibilidad y condiciones actuales.",
+  description: "El catálogo de BoluShop está en revisión. Consultá por email sobre disponibilidad y condiciones actuales.",
   alternates: { canonical: "https://bolushop.com/" },
 };
 
@@ -22,14 +22,9 @@ export default function HomePage() {
           <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 12, marginTop: 24 }}>
             <a
               className="bs-buy"
-              href="https://wa.me/5493541237972?text=Hola%20BoluShop%2C%20quisiera%20consultar%20por%20disponibilidad."
-              target="_blank"
-              rel="noopener noreferrer"
+              href="/contacto"
             >
-              Consultar por WhatsApp
-            </a>
-            <a href="/contacto" style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", minHeight: 48, padding: "12px 20px", border: "1px solid #d8d3ea", borderRadius: 999, color: "#171826", textDecoration: "none", fontWeight: 700 }}>
-              Ver contacto
+              Consultar por email
             </a>
           </div>
         </div>
