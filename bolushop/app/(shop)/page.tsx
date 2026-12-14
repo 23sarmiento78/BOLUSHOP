@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const revalidate = 3600;
 
 export const metadata: Metadata = {
-  title: "BoluShop | Catálogo en actualización",
+  title: { absolute: "BoluShop | Catálogo en actualización" },
   description: "El catálogo de BoluShop está en revisión. Consultá por email sobre disponibilidad y condiciones actuales.",
   alternates: { canonical: "https://bolushop.com/" },
 };

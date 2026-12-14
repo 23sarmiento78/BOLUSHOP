@@ -27,22 +27,12 @@ export async function generateMetadata(): Promise<Metadata> {
     const metadata: Metadata = {
         metadataBase: new URL(SITE_URL),
         title: {
-            default: `${settings.siteName} | Regalos Originales y Hogar en Argentina`,
+            default: `${settings.siteName} | Catálogo en revisión`,
             template: `%s | ${settings.siteName}`,
         },
         description:
-            settings.siteDescription ||
-            "Tienda online de regalos originales y accesorios para el hogar en Argentina. Comprá 100% online con envíos a domicilio a todo el país.",
-        keywords: [
-            "regalos originales argentina",
-            "tienda de regalos online",
-            "accesorios hogar",
-            "gadgets argentina",
-            "bolushop",
-            "envíos argentina",
-            "comprar regalos online",
-            "tienda dropshipping argentina",
-        ],
+            "El catálogo de BoluShop está en revisión. Consultá por email sobre disponibilidad y condiciones actuales.",
+        keywords: ["BoluShop", "catálogo en revisión", "contacto"],
         authors: [{ name: settings.siteName, url: SITE_URL }],
         creator: settings.siteName,
         publisher: settings.siteName,
@@ -52,15 +42,15 @@ export async function generateMetadata(): Promise<Metadata> {
             type: "website",
             locale: "es_AR",
             url: SITE_URL,
-            title: `${settings.siteName} | Regalos Originales y Hogar`,
-            description: settings.siteDescription,
+            title: `${settings.siteName} | Catálogo en revisión`,
+            description: "El catálogo de BoluShop está en revisión. Consultá por email sobre disponibilidad y condiciones actuales.",
             siteName: settings.siteName,
             images: [{ url: "/icon.png", width: 512, height: 512, alt: settings.siteName }],
         },
         twitter: {
             card: "summary_large_image",
             title: settings.siteName,
-            description: settings.siteDescription,
+            description: "El catálogo de BoluShop está en revisión. Consultá por email sobre disponibilidad y condiciones actuales.",
             images: ["/icon.png"],
         },
         verification: {

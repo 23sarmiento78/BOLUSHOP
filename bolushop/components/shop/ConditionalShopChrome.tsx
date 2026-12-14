@@ -1,7 +1,6 @@
 "use client";
 
 import { usePathname } from "next/navigation";
-import WhatsAppButton from "./WhatsAppButton";
 import CookieConsent from "./CookieConsent";
 
 export default function ConditionalShopChrome() {
@@ -12,7 +11,6 @@ export default function ConditionalShopChrome() {
 
     return (
         <>
-            <WhatsAppButton />
             <CookieConsent />
         </>
     );
