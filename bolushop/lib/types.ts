@@ -45,12 +45,23 @@ export interface Product {
     seoKeywords?: string;    // Keywords AdSense / SEO (comma-separated)
 }
 
+export interface OrderAttribution {
+    source?: string;
+    medium?: string;
+    campaign?: string;
+    term?: string;
+    content?: string;
+    landingPage?: string;
+    referrer?: string;
+}
+
 export interface Order {
     id: string;
     date: string;
     status: 'pending' | 'paid' | 'shipped' | 'delivered' | 'cancelled';
     items: (Product & { quantity: number })[];
     total: number;
+    attribution?: OrderAttribution;
     payer: {
         email: string;
         name: string;
