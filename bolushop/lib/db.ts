@@ -351,7 +351,6 @@ export async function getAllOrders(): Promise<Order[]> {
                     phone: o.payer_phone
                 },
                 paymentId: o.payment_id,
-                attribution: sanitizeAttribution(o.attribution) || undefined,
                 trackingNumber: o.tracking_number,
                 trackingUrl: o.tracking_url
             }));
@@ -400,12 +399,6 @@ export async function createOrder(order: Order) {
 
         if (order.paymentId) {
             payload.payment_id = order.paymentId;
-        }
-
-        // Keep unset until isolated database schema has the nullable attribution column.
-        if (process.env.ORDER_ATTRIBUTION_DB_ENABLED === "true" && order.attribution) {
-            const attribution = sanitizeAttribution(order.attribution);
-            if (attribution) payload.attribution = attribution;
         }
 
         const { error } = await supabaseServer.from('orders').upsert([payload], { onConflict: 'external_id' });
@@ -472,22 +465,19 @@ export async function getPublicOrderByToken(token: string): Promise<Order | unde
 export async function getOrderById(id: string): Promise<Order | undefined> {
     const cleanId = id.trim();
 
+    // Orders are created with UUIDv4 external references. Do not accept numeric
+    // database row IDs here: this lookup is also used by API routes, so allowing
+    // row IDs risks exposing orders through predictable identifiers.
+    if (!/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(cleanId)) {
+        return undefined;
+    }
+
     try {
-        const isUUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(cleanId);
-
-        let query = supabaseServer.from('orders').select('*');
-
-        if (isUUID) {
-            query = query.eq('external_id', cleanId);
-        } else {
-            if (/^\d+$/.test(cleanId)) {
-                query = query.eq('id', parseInt(cleanId));
-            } else {
-                query = query.eq('external_id', cleanId);
-            }
-        }
-
-        const { data } = await query.single();
+        const { data } = await supabaseServer
+            .from('orders')
+            .select('*')
+            .eq('external_id', cleanId)
+            .single();
 
         if (data) {
             return {
