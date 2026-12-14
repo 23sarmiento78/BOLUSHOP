@@ -225,9 +225,9 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                 <section className="bg-[#f4f4ed] py-12 md:py-16 border-t border-[#deded4]">
                     <div className="container-shop max-w-2xl text-center">
                         <h2 className="text-xl md:text-2xl font-semibold text-[#11110f] mb-2" style={{ fontFamily: "var(--font-display)" }}>
-                            Recibí novedades del catálogo
+                            ¿Te gustó el artículo?
                         </h2>
-                        <p className="text-sm text-[#6d726a] mb-6">Dejanos tu email para recibir noticias sobre BoluShop y el catálogo cuando vuelva a estar disponible.</p>
+                        <p className="text-sm text-[#6d726a] mb-6">Recibí más guías y ofertas en tu correo.</p>
                         <NewsletterForm />
                     </div>
                 </section>

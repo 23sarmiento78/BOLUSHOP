@@ -8,7 +8,6 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 import { getSettings } from "@/lib/db";
 import ConditionalShopChrome from "@/components/shop/ConditionalShopChrome";
 import JsonLd from "@/components/shop/JsonLd";
-import AttributionCapture from "@/components/shop/AttributionCapture";
 import {
     buildWebSiteJsonLd,
     buildOrganizationJsonLd,
@@ -28,12 +27,22 @@ export async function generateMetadata(): Promise<Metadata> {
     const metadata: Metadata = {
         metadataBase: new URL(SITE_URL),
         title: {
-            default: `${settings.siteName} | Catálogo en revisión`,
+            default: `${settings.siteName} | Regalos Originales y Hogar en Argentina`,
             template: `%s | ${settings.siteName}`,
         },
         description:
-            "Estamos revisando disponibilidad e información del catálogo de BoluShop. Consultá por contacto las condiciones actuales.",
-        keywords: ["BoluShop", "contacto BoluShop", "catálogo BoluShop"],
+            settings.siteDescription ||
+            "Tienda online de regalos originales y accesorios para el hogar en Argentina. Comprá 100% online con envíos a domicilio a todo el país.",
+        keywords: [
+            "regalos originales argentina",
+            "tienda de regalos online",
+            "accesorios hogar",
+            "gadgets argentina",
+            "bolushop",
+            "envíos argentina",
+            "comprar regalos online",
+            "tienda dropshipping argentina",
+        ],
         authors: [{ name: settings.siteName, url: SITE_URL }],
         creator: settings.siteName,
         publisher: settings.siteName,
@@ -43,15 +52,15 @@ export async function generateMetadata(): Promise<Metadata> {
             type: "website",
             locale: "es_AR",
             url: SITE_URL,
-            title: `${settings.siteName} | Catálogo en revisión`,
-            description: "Estamos revisando disponibilidad e información del catálogo. Consultá por contacto las condiciones actuales.",
+            title: `${settings.siteName} | Regalos Originales y Hogar`,
+            description: settings.siteDescription,
             siteName: settings.siteName,
             images: [{ url: "/icon.png", width: 512, height: 512, alt: settings.siteName }],
         },
         twitter: {
-            card: "summary",
-            title: `${settings.siteName} | Catálogo en revisión`,
-            description: "Estamos revisando disponibilidad e información del catálogo. Consultá por contacto las condiciones actuales.",
+            card: "summary_large_image",
+            title: settings.siteName,
+            description: settings.siteDescription,
             images: ["/icon.png"],
         },
         verification: {
@@ -96,7 +105,6 @@ export default async function RootLayout({
             </head>
             <body className={`${jakarta.variable} antialiased flex flex-col min-h-screen`}>
                 <JsonLd data={structuredData} />
-                <AttributionCapture />
                 <NextTopLoader color="#ff6b35" showSpinner={false} shadow="0 0 10px #ff6b35,0 0 5px #ff6b35" />
                 <main className="flex-grow min-w-0">{children}</main>
                 <ConditionalShopChrome />

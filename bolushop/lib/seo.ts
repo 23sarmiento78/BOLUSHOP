@@ -73,7 +73,7 @@ export function buildWebSiteJsonLd() {
         name: SITE_NAME,
         url: SITE_URL,
         description:
-            "Tienda online de regalos originales y accesorios para el hogar en Argentina.",
+            "Catálogo de BoluShop en revisión. Consultá disponibilidad e información por contacto.",
         inLanguage: "es-AR",
         potentialAction: {
             "@type": "SearchAction",
