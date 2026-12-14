@@ -3,9 +3,21 @@ import type { Metadata } from "next";
 export const revalidate = 3600;
 
 export const metadata: Metadata = {
-  title: "BoluShop | Catálogo en actualización",
+  title: { absolute: "BoluShop | Catálogo en actualización" },
   description: "El catálogo de BoluShop está en revisión. Consultá por email sobre disponibilidad y condiciones actuales.",
   alternates: { canonical: "https://bolushop.com/" },
+  openGraph: {
+    type: "website",
+    locale: "es_AR",
+    url: "https://bolushop.com/",
+    title: "BoluShop | Catálogo en actualización",
+    description: "Estamos revisando la disponibilidad y la información del catálogo. Consultá por contacto sobre las condiciones actuales.",
+  },
+  twitter: {
+    card: "summary",
+    title: "BoluShop | Catálogo en actualización",
+    description: "El catálogo de BoluShop está en revisión. Consultá por contacto sobre disponibilidad y condiciones actuales.",
+  },
 };
 
 export default function HomePage() {
@@ -20,12 +32,8 @@ export default function HomePage() {
             podés consultarnos por las condiciones vigentes.
           </p>
           <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 12, marginTop: 24 }}>
-            <a
-              className="bs-buy"
-              href="/contacto"
-            >
-              Consultar por email
-            </a>
+            <a className="bs-buy" href="/contacto">Consultar disponibilidad</a>
+            <a href="/garantias" style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", minHeight: 48, padding: "12px 20px", border: "1px solid #d8d3ea", borderRadius: 999, color: "#171826", textDecoration: "none", fontWeight: 700 }}>Ver garantías</a>
           </div>
         </div>
       </section>

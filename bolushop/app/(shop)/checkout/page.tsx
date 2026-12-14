@@ -6,7 +6,6 @@ import { getCart, getCartTotal, CartItem } from "@/lib/cart";
 import { getCheckoutSettings, getShippingRate } from "@/app/actions/shop";
 import { LOCATION_DATA } from "@/lib/locations";
 import { initMercadoPago } from '@mercadopago/sdk-react';
-import { getStoredAttribution } from '@/lib/attribution';
 
 export default function CheckoutPage() {
     const router = useRouter();
@@ -89,7 +88,7 @@ export default function CheckoutPage() {
             const response = await fetch('/api/create-preference', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ cart, shippingCost, formData, attribution: process.env.NEXT_PUBLIC_ATTRIBUTION_ENABLED === "true" ? getStoredAttribution() : null }),
+                body: JSON.stringify({ cart, shippingCost, formData }),
             });
 
             const data = await response.json();

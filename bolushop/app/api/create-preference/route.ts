@@ -5,7 +5,6 @@ import { calculateShippingCost } from '@/lib/shipping';
 import { v4 as uuidv4 } from 'uuid';
 import { SITE_URL } from '@/lib/seo';
 import { LOCATION_DATA } from '@/lib/locations';
-import { sanitizeAttribution } from '@/lib/attribution';
 
 // Configuración mínima y directa
 const accessToken = process.env.MP_PRO_ACCESS_TOKEN || process.env.MP_ACCESS_TOKEN || '';
@@ -16,9 +15,6 @@ export async function POST(req: NextRequest) {
         const body = await req.json();
         const cart = body?.cart;
         const formData = body?.formData;
-        const attribution = process.env.NEXT_PUBLIC_ATTRIBUTION_ENABLED === "true"
-            ? sanitizeAttribution(body?.attribution)
-            : null;
 
         if (!Array.isArray(cart) || cart.length === 0 || cart.length > 50 || !formData || typeof formData !== 'object' || Array.isArray(formData)) {
             return NextResponse.json({ error: 'Carrito o datos del comprador inválidos' }, { status: 400 });
@@ -197,8 +193,7 @@ export async function POST(req: NextRequest) {
                 email,
                 address: `${formData.street} ${formData.streetNumber}${formData.apartment ? ', ' + formData.apartment : ''}, ${formData.city}, ${formData.province}`,
                 phone: formData.phone
-            },
-            ...(attribution ? { attribution } : {})
+            }
         };
 
         try {

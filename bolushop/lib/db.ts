@@ -15,7 +15,6 @@ const REVIEWS_FILE = path.join(DATA_DIR, 'reviews.json');
 const NEWSLETTER_FILE = path.join(DATA_DIR, 'newsletter.json');
 
 import { Category, Collection, Product, Order, Settings, Review, Newsletter, BlogPost } from './types';
-import { sanitizeAttribution } from './attribution';
 
 const DEFAULT_SETTINGS: Settings = {
     profitMargin: 1.0, // Changed from 1.35 to 1.0 (no automatic increase)
@@ -465,19 +464,22 @@ export async function getPublicOrderByToken(token: string): Promise<Order | unde
 export async function getOrderById(id: string): Promise<Order | undefined> {
     const cleanId = id.trim();
 
-    // Orders are created with UUIDv4 external references. Do not accept numeric
-    // database row IDs here: this lookup is also used by API routes, so allowing
-    // row IDs risks exposing orders through predictable identifiers.
-    if (!/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(cleanId)) {
-        return undefined;
-    }
-
     try {
-        const { data } = await supabaseServer
-            .from('orders')
-            .select('*')
-            .eq('external_id', cleanId)
-            .single();
+        const isUUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(cleanId);
+
+        let query = supabaseServer.from('orders').select('*');
+
+        if (isUUID) {
+            query = query.eq('external_id', cleanId);
+        } else {
+            if (/^\d+$/.test(cleanId)) {
+                query = query.eq('id', parseInt(cleanId));
+            } else {
+                query = query.eq('external_id', cleanId);
+            }
+        }
+
+        const { data } = await query.single();
 
         if (data) {
             return {

@@ -93,7 +93,7 @@ export function buildOrganizationJsonLd(settings: { siteName: string; siteDescri
         name: settings.siteName,
         url: SITE_URL,
         logo: absoluteUrl("/icon.png"),
-        description: settings.siteDescription,
+        description: "Catálogo de BoluShop en revisión. Consultá disponibilidad e información por contacto.",
         address: {
             "@type": "PostalAddress",
             addressLocality: "Villa Carlos Paz",
@@ -117,8 +117,7 @@ export function buildOnlineStoreJsonLd(settings: { siteName: string }) {
         name: settings.siteName,
         url: SITE_URL,
         logo: absoluteUrl("/icon.png"),
-        description:
-            "Tienda online de regalos originales y accesorios para el hogar en Argentina.",
+        description: "Catálogo de BoluShop en revisión. Consultá disponibilidad e información por contacto.",
         address: {
             "@type": "PostalAddress",
             addressLocality: "Villa Carlos Paz",
