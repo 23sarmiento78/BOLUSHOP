@@ -15,6 +15,7 @@ const REVIEWS_FILE = path.join(DATA_DIR, 'reviews.json');
 const NEWSLETTER_FILE = path.join(DATA_DIR, 'newsletter.json');
 
 import { Category, Collection, Product, Order, Settings, Review, Newsletter, BlogPost } from './types';
+import { sanitizeAttribution } from './attribution';
 
 const DEFAULT_SETTINGS: Settings = {
     profitMargin: 1.0, // Changed from 1.35 to 1.0 (no automatic increase)
@@ -350,6 +351,7 @@ export async function getAllOrders(): Promise<Order[]> {
                     phone: o.payer_phone
                 },
                 paymentId: o.payment_id,
+                attribution: sanitizeAttribution(o.attribution) || undefined,
                 trackingNumber: o.tracking_number,
                 trackingUrl: o.tracking_url
             }));
@@ -398,6 +400,12 @@ export async function createOrder(order: Order) {
 
         if (order.paymentId) {
             payload.payment_id = order.paymentId;
+        }
+
+        // Keep unset until isolated database schema has the nullable attribution column.
+        if (process.env.ORDER_ATTRIBUTION_DB_ENABLED === "true" && order.attribution) {
+            const attribution = sanitizeAttribution(order.attribution);
+            if (attribution) payload.attribution = attribution;
         }
 
         const { error } = await supabaseServer.from('orders').upsert([payload], { onConflict: 'external_id' });
