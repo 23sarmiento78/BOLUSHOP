@@ -73,7 +73,7 @@ export function buildWebSiteJsonLd() {
         name: SITE_NAME,
         url: SITE_URL,
         description:
-            "Catálogo de BoluShop en revisión. Consultá disponibilidad e información por contacto.",
+            "El catálogo de BoluShop está en revisión. Consultá por email sobre disponibilidad y condiciones actuales.",
         inLanguage: "es-AR",
         potentialAction: {
             "@type": "SearchAction",
@@ -93,7 +93,7 @@ export function buildOrganizationJsonLd(settings: { siteName: string; siteDescri
         name: settings.siteName,
         url: SITE_URL,
         logo: absoluteUrl("/icon.png"),
-        description: "Catálogo de BoluShop en revisión. Consultá disponibilidad e información por contacto.",
+        description: "El catálogo de BoluShop está en revisión. Consultá por email sobre disponibilidad y condiciones actuales.",
         address: {
             "@type": "PostalAddress",
             addressLocality: "Villa Carlos Paz",
@@ -117,7 +117,8 @@ export function buildOnlineStoreJsonLd(settings: { siteName: string }) {
         name: settings.siteName,
         url: SITE_URL,
         logo: absoluteUrl("/icon.png"),
-        description: "Catálogo de BoluShop en revisión. Consultá disponibilidad e información por contacto.",
+        description:
+            "El catálogo de BoluShop está en revisión. Consultá por email sobre disponibilidad y condiciones actuales.",
         address: {
             "@type": "PostalAddress",
             addressLocality: "Villa Carlos Paz",
