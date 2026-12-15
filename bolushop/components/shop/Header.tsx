@@ -1,1 +1,71 @@
-InVzZSBjbGllbnQiOwoKaW1wb3J0IExpbmsgZnJvbSAibmV4dC9saW5rIjsKaW1wb3J0IHsgdXNlRWZmZWN0LCB1c2VTdGF0ZSB9IGZyb20gInJlYWN0IjsKaW1wb3J0IHsgdXNlUGF0aG5hbWUgfSBmcm9tICJuZXh0L25hdmlnYXRpb24iOwppbXBvcnQgeyBTaG9wcGluZ0NhcnQsIE1lbnUsIFgsIEFycm93VXBSaWdodCB9IGZyb20gImx1Y2lkZS1yZWFjdCI7CmltcG9ydCB7IGdldENhcnQgfSBmcm9tICJAL2xpYi9jYXJ0IjsKCmV4cG9ydCBkZWZhdWx0IGZ1bmN0aW9uIEhlYWRlcigpIHsKICAgIGNvbnN0IFtjYXJ0Q291bnQsIHNldENhcnRDb3VudF0gPSB1c2VTdGF0ZSgwKTsKICAgIGNvbnN0IFttZW51T3Blbiwgc2V0TWVudU9wZW5dID0gdXNlU3RhdGUoZmFsc2UpOwogICAgY29uc3QgcGF0aG5hbWUgPSB1c2VQYXRobmFtZSgpOwogICAgY29uc3QgaGVscExpbmtzID0gWwogICAgICAgIHsgbGFiZWw6ICJTZWd1aXIgcGVkaWRvIiwgaHJlZjogIi9yYXN0cmVvIiB9LAogICAgICAgIHsgbGFiZWw6ICJDb250YWN0byIsIGhyZWY6ICIvY29udGFjdG8iIH0sCiAgICBdOwoKICAgIHVzZUVmZmVjdCgoKSA9PiB7CiAgICAgICAgY29uc3QgdXBkYXRlID0gKCkgPT4gc2V0Q2FydENvdW50KGdldENhcnQoKS5yZWR1Y2UoKHRvdGFsLCBpdGVtKSA9PiB0b3RhbCArIGl0ZW0ucXVhbnRpdHksIDApKTsKICAgICAgICB1cGRhdGUoKTsKICAgICAgICB3aW5kb3cuYWRkRXZlbnRMaXN0ZW5lcigiY2FydFVwZGF0ZWQiLCB1cGRhdGUpOwogICAgICAgIHJldHVybiAoKSA9PiB3aW5kb3cucmVtb3ZlRXZlbnRMaXN0ZW5lcigiY2FydFVwZGF0ZWQiLCB1cGRhdGUpOwogICAgfSwgW10pOwoKICAgIHVzZUVmZmVjdCgoKSA9PiBzZXRNZW51T3BlbihmYWxzZSksIFtwYXRobmFtZV0pOwoKICAgIHVzZUVmZmVjdCgoKSA9PiB7CiAgICAgICAgaWYgKCFtZW51T3BlbikgcmV0dXJuOwogICAgICAgIGNvbnN0IHByZXZpb3VzID0gZG9jdW1lbnQuYm9keS5zdHlsZS5vdmVyZmxvdzsKICAgICAgICBjb25zdCBjbG9zZU9uRXNjYXBlID0gKGV2ZW50OiBLZXlib2FyZEV2ZW50KSA9PiBldmVudC5rZXkgPT09ICJFc2NhcGUiICYmIHNldE1lbnVPcGVuKGZhbHNlKTsKICAgICAgICBkb2N1bWVudC5ib2R5LnN0eWxlLm92ZXJmbG93ID0gImhpZGRlbiI7CiAgICAgICAgZG9jdW1lbnQuYWRkRXZlbnRMaXN0ZW5lcigia2V5ZG93biIsIGNsb3NlT25Fc2NhcGUpOwogICAgICAgIHJldHVybiAoKSA9PiB7CiAgICAgICAgICAgIGRvY3VtZW50LmJvZHkuc3R5bGUub3ZlcmZsb3cgPSBwcmV2aW91czsKICAgICAgICAgICAgZG9jdW1lbnQucmVtb3ZlRXZlbnRMaXN0ZW5lcigia2V5ZG93biIsIGNsb3NlT25Fc2NhcGUpOwogICAgICAgIH07CiAgICB9LCBbbWVudU9wZW5dKTsKCiAgICByZXR1cm4gKAogICAgICAgIDw+CiAgICAgICAgICAgIDxoZWFkZXIgY2xhc3NOYW1lPSJuZXctc2l0ZS1oZWFkZXIiPgogICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImNvbnRhaW5lci1zaG9wIG5ldy1oZWFkZXItbWFpbiI+CiAgICAgICAgICAgICAgICAgICAgPExpbmsgaHJlZj0iLyIgY2xhc3NOYW1lPSJuZXctYnJhbmQiIGFyaWEtbGFiZWw9IkJvbHVTaG9wLCBpbmljaW8iPgogICAgICAgICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9Im5ldy1icmFuZC1tYXJrIj5CPC9zcGFuPgogICAgICAgICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9Im5ldy1icmFuZC13b3JkIj5Cb2x1PHNwYW4+U2hvcDwvc3Bhbj48L3NwYW4+CiAgICAgICAgICAgICAgICAgICAgPC9MaW5rPgogICAgICAgICAgICAgICAgICAgIDxuYXYgY2xhc3NOYW1lPSJuZXctaGVhZGVyLW5hdiIgYXJpYS1sYWJlbD0iQXl1ZGEgeSBzZWd1aW1pZW50byI+CiAgICAgICAgICAgICAgICAgICAgICAgIHtoZWxwTGlua3MubWFwKChsaW5rKSA9PiA8TGluayBrZXk9e2xpbmsuaHJlZn0gaHJlZj17bGluay5ocmVmfSBjbGFzc05hbWU9e3BhdGhuYW1lID09PSBsaW5rLmhyZWYgPyAiaXMtYWN0aXZlIiA6ICIifT57bGluay5sYWJlbH08L0xpbms+KX0KICAgICAgICAgICAgICAgICAgICA8L25hdj4KICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ibmV3LWhlYWRlci1hY3Rpb25zIj4KICAgICAgICAgICAgICAgICAgICAgICAgPExpbmsgaHJlZj0iL2NhcnJpdG8iIGNsYXNzTmFtZT0ibmV3LWNhcnQtYnV0dG9uIiBhcmlhLWxhYmVsPXtgQ2Fycml0byR7Y2FydENvdW50ID8gYCwgJHtjYXJ0Q291bnR9IHByb2R1Y3Rvc2AgOiAiIn1gfT4KICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxTaG9wcGluZ0NhcnQgc2l6ZT17MTl9IC8+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB7Y2FydENvdW50ID4gMCAmJiA8c3Bhbj57Y2FydENvdW50fTwvc3Bhbj59CiAgICAgICAgICAgICAgICAgICAgICAgIDwvTGluaz4KICAgICAgICAgICAgICAgICAgICAgICAgPGJ1dHRvbiB0eXBlPSJidXR0b24iIGNsYXNzTmFtZT0ibmV3LW1lbnUtYnV0dG9uIiBvbkNsaWNrPXsoKSA9PiBzZXRNZW51T3Blbigob3BlbikgPT4gIW9wZW4pfSBhcmlhLWV4cGFuZGVkPXttZW51T3Blbn0gYXJpYS1jb250cm9scz0ibmV3LW1vYmlsZS1tZW51IiBhcmlhLWxhYmVsPXttZW51T3BlbiA/ICJDZXJyYXIgbWVuw7oiIDogIkFicmlyIG1lbsO6In0+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB7bWVudU9wZW4gPyA8WCBzaXplPXsyMX0gLz4gOiA8TWVudSBzaXplPXsyMX0gLz59CiAgICAgICAgICAgICAgICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgIDwvaGVhZGVyPgogICAgICAgICAgICB7bWVudU9wZW4gJiYgKAogICAgICAgICAgICAgICAgPGRpdiBpZD0ibmV3LW1vYmlsZS1tZW51IiBjbGFzc05hbWU9Im5ldy1tb2JpbGUtbWVudSIgcm9sZT0iZGlhbG9nIiBhcmlhLW1vZGFsPSJ0cnVlIiBhcmlhLWxhYmVsbGVkYnk9Im5ldy1tb2JpbGUtbWVudS10aXRsZSI+CiAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9Im5ldy1tb2JpbGUtbWVudS1pbm5lciBjb250YWluZXItc2hvcCI+CiAgICAgICAgICAgICAgICAgICAgICAgIDxwIGlkPSJuZXctbW9iaWxlLW1lbnUtdGl0bGUiIGNsYXNzTmFtZT0ibmV3LW1vYmlsZS1raWNrZXIiPkF5dWRhIHkgc2VndWltaWVudG88L3A+CiAgICAgICAgICAgICAgICAgICAgICAgIHtoZWxwTGlua3MubWFwKChsaW5rKSA9PiA8TGluayBrZXk9e2xpbmsuaHJlZn0gaHJlZj17bGluay5ocmVmfT57bGluay5sYWJlbH08QXJyb3dVcFJpZ2h0IHNpemU9ezE4fSAvPjwvTGluaz4pfQogICAgICAgICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICl9CiAgICAgICAgPC8+CiAgICApOwp9Cg==
+"use client";
+
+import Link from "next/link";
+import { useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
+import { ShoppingCart, Menu, X, ArrowUpRight } from "lucide-react";
+import { getCart } from "@/lib/cart";
+
+export default function Header() {
+    const [cartCount, setCartCount] = useState(0);
+    const [menuOpen, setMenuOpen] = useState(false);
+    const pathname = usePathname();
+    const helpLinks = [
+        { label: "Seguir pedido", href: "/rastreo" },
+        { label: "Contacto", href: "/contacto" },
+    ];
+
+    useEffect(() => {
+        const update = () => setCartCount(getCart().reduce((total, item) => total + item.quantity, 0));
+        update();
+        window.addEventListener("cartUpdated", update);
+        return () => window.removeEventListener("cartUpdated", update);
+    }, []);
+
+    useEffect(() => setMenuOpen(false), [pathname]);
+
+    useEffect(() => {
+        if (!menuOpen) return;
+        const previous = document.body.style.overflow;
+        const closeOnEscape = (event: KeyboardEvent) => event.key === "Escape" && setMenuOpen(false);
+        document.body.style.overflow = "hidden";
+        document.addEventListener("keydown", closeOnEscape);
+        return () => {
+            document.body.style.overflow = previous;
+            document.removeEventListener("keydown", closeOnEscape);
+        };
+    }, [menuOpen]);
+
+    return (
+        <>
+            <header className="new-site-header">
+                <div className="container-shop new-header-main">
+                    <Link href="/" className="new-brand" aria-label="BoluShop, inicio">
+                        <span className="new-brand-mark">B</span>
+                        <span className="new-brand-word">Bolu<span>Shop</span></span>
+                    </Link>
+                    <nav className="new-header-nav" aria-label="Ayuda y seguimiento">
+                        {helpLinks.map((link) => <Link key={link.href} href={link.href} className={pathname === link.href ? "is-active" : ""}>{link.label}</Link>)}
+                    </nav>
+                    <div className="new-header-actions">
+                        <Link href="/carrito" className="new-cart-button" aria-label={`Carrito${cartCount ? `, ${cartCount} productos` : ""}`}>
+                            <ShoppingCart size={19} />
+                            {cartCount > 0 && <span>{cartCount}</span>}
+                        </Link>
+                        <button type="button" className="new-menu-button" onClick={() => setMenuOpen((open) => !open)} aria-expanded={menuOpen} aria-controls="new-mobile-menu" aria-label={menuOpen ? "Cerrar menú" : "Abrir menú"}>
+                            {menuOpen ? <X size={21} /> : <Menu size={21} />}
+                        </button>
+                    </div>
+                </div>
+            </header>
+            {menuOpen && (
+                <div id="new-mobile-menu" className="new-mobile-menu" role="dialog" aria-modal="true" aria-labelledby="new-mobile-menu-title">
+                    <div className="new-mobile-menu-inner container-shop">
+                        <p id="new-mobile-menu-title" className="new-mobile-kicker">Ayuda y seguimiento</p>
+                        {helpLinks.map((link) => <Link key={link.href} href={link.href}>{link.label}<ArrowUpRight size={18} /></Link>)}
+                    </div>
+                </div>
+            )}
+        </>
+    );
+}
