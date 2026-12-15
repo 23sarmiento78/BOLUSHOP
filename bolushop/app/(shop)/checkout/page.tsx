@@ -285,9 +285,9 @@ export default function CheckoutPage() {
                                         </div>
                                         <div className="rounded-[2rem] border border-[#deded4] bg-[#eef0e8] p-6 flex flex-col justify-between gap-4">
                                             <div>
-                                                <p className="text-xs uppercase tracking-[0.35em] text-[#6d726a] font-black mb-3">Pago seguro</p>
-                                                <p className="text-sm text-[#11110f] font-semibold">Mercado Pago Pro</p>
-                                                <p className="text-sm text-[#6d726a] leading-relaxed mt-3">Tu pago se procesa en un entorno seguro y protegido.</p>
+                                                <p className="text-xs uppercase tracking-[0.35em] text-[#6d726a] font-black mb-3">Medio de pago</p>
+                                                <p className="text-sm text-[#11110f] font-semibold">Mercado Pago</p>
+                                                <p className="text-sm text-[#6d726a] leading-relaxed mt-3">Vas a continuar en Mercado Pago para completar el pago.</p>
                                             </div>
                                             <p className="text-xs uppercase tracking-[0.35em] text-[#10b981] font-black">Costo de envío calculado según la dirección ingresada</p>
                                         </div>
@@ -327,7 +327,7 @@ export default function CheckoutPage() {
                                     <p className="text-sm font-black uppercase tracking-[0.35em] text-[#6d726a] mb-3">Beneficios</p>
                                     <ul className="mt-4 space-y-3 text-sm text-[#6d726a]">
                                         <li>• Costo de envío calculado según tu dirección</li>
-                                        <li>• Pago 100% seguro con Mercado Pago</li>
+                                        <li>• Pago procesado por Mercado Pago</li>
                                         <li>• Atención al cliente hasta la entrega</li>
                                     </ul>
                                 </div>
