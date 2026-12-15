@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Mail, MapPin, ChevronRight } from "lucide-react";
+import { Mail, ChevronRight } from "lucide-react";
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata = buildPageMetadata({
@@ -11,99 +11,42 @@ export const metadata = buildPageMetadata({
 
 export default function ContactoPage() {
     return (
-            <main className="min-h-screen bg-[#f4f4ed]">
-                <section className="bg-gradient-to-br from-[#11110f] to-[#302f28] text-white py-8 md:py-12 px-4 md:px-6">
-                    <div className="max-w-7xl mx-auto">
-                        <div className="flex items-center gap-2 mb-4 text-xs text-gray-300">
-                            <Link href="/" className="hover:text-white">Inicio</Link>
-                            <ChevronRight size={14} />
-                            <span>Contacto</span>
-                        </div>
-                        <h1 className="text-3xl md:text-4xl font-bold mb-2">Contacto</h1>
-                        <p className="text-sm md:text-base text-gray-300 max-w-2xl">
-                            Estamos aquí para ayudarte. Contáctanos cuando lo necesites y te responderemos rápido.
-                        </p>
+        <main className="min-h-screen bg-[#f4f4ed]">
+            <section className="bg-gradient-to-br from-[#11110f] to-[#302f28] text-white py-8 md:py-12 px-4 md:px-6">
+                <div className="max-w-7xl mx-auto">
+                    <div className="flex items-center gap-2 mb-4 text-xs text-gray-300">
+                        <Link href="/" className="hover:text-white">Inicio</Link>
+                        <ChevronRight size={14} />
+                        <span>Contacto</span>
                     </div>
-                </section>
+                    <h1 className="text-3xl md:text-4xl font-bold mb-2">Contacto</h1>
+                    <p className="text-sm md:text-base text-gray-300 max-w-2xl">
+                        Para consultas, escribinos por email.
+                    </p>
+                </div>
+            </section>
 
-                <section className="max-w-7xl mx-auto px-4 md:px-6 py-12 md:py-16">
-                    <div className="grid grid-cols-1 lg:grid-cols-[1.1fr_0.9fr] gap-10">
-                        <div className="space-y-10">
-                            <div className="rounded-[2rem] border border-[#deded4] bg-[#eef0e8] p-10 shadow-card">
-                                <div className="flex items-start gap-4 mb-8">
-                                    <div className="rounded-3xl bg-[#11110f] p-4 text-white">
-                                        <Mail size={28} />
-                                    </div>
-                                    <div>
-                                        <p className="text-xs uppercase tracking-[0.35em] text-[#6d726a] font-black mb-2">Email</p>
-                                        <p className="text-xl font-black text-[#11110f]">23sarmiento@gmail.com</p>
-                                        <a href="mailto:23sarmiento@gmail.com" className="text-[#6f58d9] font-bold hover:underline">Enviar correo →</a>
-                                    </div>
-                                </div>
-                                <div className="flex flex-col sm:flex-row gap-4">
-                                    <div className="rounded-[2rem] bg-white border border-[#deded4] p-6 flex-1">
-                                        <div className="flex items-center gap-3 mb-4">
-                                            <MapPin size={20} className="text-red-500" />
-                                            <span className="font-bold text-[#11110f]">Modelo de negocio</span>
-                                        </div>
-                                        <p className="text-[#6d726a]">Tienda 100% online</p>
-                                        <p className="text-[#6d726a]">Comercio electrónico</p>
-                                    </div>
-                                </div>
-
-                                <div className="mt-10 rounded-[2rem] bg-[#11110f] p-8 text-white">
-                                    <h2 className="text-xl font-black mb-4">Horario de Atención</h2>
-                                    <p className="text-sm leading-relaxed">Lunes a Viernes: 09:00 - 18:00</p>
-                                    <p className="text-sm leading-relaxed">Sábado: 10:00 - 16:00</p>
-                                </div>
-                            </div>
+            <section className="max-w-3xl mx-auto px-4 md:px-6 py-12 md:py-16">
+                <div className="rounded-[2rem] border border-[#deded4] bg-white p-8 md:p-10 shadow-card">
+                    <div className="flex items-start gap-4">
+                        <div className="rounded-3xl bg-[#11110f] p-4 text-white" aria-hidden="true">
+                            <Mail size={28} />
                         </div>
-
-                        <div className="rounded-[2rem] border border-[#deded4] bg-white p-10 shadow-card">
-                            <h2 className="text-2xl font-black text-[#11110f] mb-6">Envía tu Mensaje</h2>
-                            <form className="space-y-5">
-                                <div>
-                                    <label className="block text-xs uppercase tracking-[0.35em] text-[#6d726a] font-black mb-2">Nombre</label>
-                                    <input
-                                        type="text"
-                                        required
-                                        placeholder="Tu nombre"
-                                        className="w-full rounded-3xl border border-[#deded4] bg-[#eef0e8] px-4 py-4 text-base outline-none transition focus:border-[#11110f]"
-                                    />
-                                </div>
-                                <div>
-                                    <label className="block text-xs uppercase tracking-[0.35em] text-[#6d726a] font-black mb-2">Email</label>
-                                    <input
-                                        type="email"
-                                        required
-                                        placeholder="tu@email.com"
-                                        className="w-full rounded-3xl border border-[#deded4] bg-[#eef0e8] px-4 py-4 text-base outline-none transition focus:border-[#11110f]"
-                                    />
-                                </div>
-                                <div>
-                                    <label className="block text-xs uppercase tracking-[0.35em] text-[#6d726a] font-black mb-2">Asunto</label>
-                                    <input
-                                        type="text"
-                                        placeholder="¿Cómo podemos ayudarte?"
-                                        className="w-full rounded-3xl border border-[#deded4] bg-[#eef0e8] px-4 py-4 text-base outline-none transition focus:border-[#11110f]"
-                                    />
-                                </div>
-                                <div>
-                                    <label className="block text-xs uppercase tracking-[0.35em] text-[#6d726a] font-black mb-2">Mensaje</label>
-                                    <textarea
-                                        required
-                                        rows={5}
-                                        placeholder="Cuéntanos tu consulta..."
-                                        className="w-full rounded-3xl border border-[#deded4] bg-[#eef0e8] px-4 py-4 text-base outline-none transition focus:border-[#11110f] resize-none"
-                                    />
-                                </div>
-                                <button type="submit" className="w-full rounded-3xl bg-[#6f58d9] text-white py-4 text-lg font-black hover:bg-[#5d48c7] transition">
-                                    Enviar Mensaje
-                                </button>
-                            </form>
+                        <div>
+                            <p className="text-xs uppercase tracking-[0.25em] text-[#6d726a] font-black mb-2">Email</p>
+                            <a
+                                href="mailto:23sarmiento@gmail.com"
+                                className="text-lg md:text-xl font-black text-[#6f58d9] hover:underline break-all"
+                            >
+                                23sarmiento@gmail.com
+                            </a>
+                            <p className="mt-3 text-sm text-[#6d726a]">
+                                Se abrirá tu aplicación de correo para que puedas redactar tu consulta.
+                            </p>
                         </div>
                     </div>
-                </section>
-            </main>
+                </div>
+            </section>
+        </main>
     );
 }
