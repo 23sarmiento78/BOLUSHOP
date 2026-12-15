@@ -117,9 +117,9 @@ export default function CheckoutPage() {
                 <section className="bg-gradient-to-r from-[#11110f] via-[#1e3a6b] to-[#11110f] py-16">
                     <div className="max-w-7xl mx-auto px-4">
                         <div className="rounded-[3rem] bg-white/10 border border-white/20 p-10 md:p-14 text-white shadow-xl shadow-[#11110f]/10 backdrop-blur-sm">
-                            <span className="inline-flex items-center gap-3 px-4 py-2 rounded-full bg-white/10 text-[11px] uppercase tracking-[0.35em] font-black text-white/90">Checkout Seguro</span>
+                            <span className="inline-flex items-center gap-3 px-4 py-2 rounded-full bg-white/10 text-[11px] uppercase tracking-[0.35em] font-black text-white/90">Pago con Mercado Pago</span>
                             <h1 className="mt-6 text-4xl md:text-5xl font-black tracking-tight max-w-3xl">Finalizá tu compra con Mercado Pago y envío calculado según tu ubicación.</h1>
-                            <p className="mt-4 max-w-2xl text-sm md:text-base text-white/75 leading-relaxed">Completá tus datos a continuación. Pagá con total seguridad y el costo de envío se calcula según tu provincia y ciudad.</p>
+                            <p className="mt-4 max-w-2xl text-sm md:text-base text-white/75 leading-relaxed">Completá tus datos a continuación. Vas a continuar a Mercado Pago para completar el pago. El costo de envío se muestra según la provincia y ciudad seleccionadas.</p>
                         </div>
                     </div>
                 </section>
