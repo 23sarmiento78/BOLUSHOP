@@ -59,3 +59,6 @@ Cada ejecución de las rutinas diarias debe leer este archivo y el HEAD actual a
 
 
 - 2026-12-15 18:49 AR (cierre): Confirmé por API que `rebuild-storefront` avanzó de `384a921dbe92fad595bf0f4a2a7ee0afa5dac529` a `753027ad842727107e59783fb56c4b2bb4568235` y que el commit de implementación contiene ambos archivos (`bolushop/components/shop/Newsletter.tsx` y este progreso). Ref se actualizó con `force: false` después de comprobar el SHA esperado; HEAD final verificado: `753027ad842727107e59783fb56c4b2bb4568235`. Se conserva el siguiente ítem: prioridad 4 de la cola, pruebas puras de funciones de checkout, SITE_URL/UTM, estados y errores; comenzar verificando runtime Node/npm.
+
+
+- 2026-12-15 18:50 AR (fe de erratas): El cierre anterior consignó por error como HEAD final `753027ad842727107e59783fb56c4b2bb4568235`, que es el commit de implementación+registro, no el HEAD tras el commit documental de cierre. La ref `rebuild-storefront` y el contenido de este archivo fueron consultados de nuevo por GitHub API; el HEAD final actual es `410a72115f27c5989b9e55992702833c5881b61c`, que contiene la actualización de código, el registro y el commit documental. No hay cambios de código adicionales. El siguiente paso continúa siendo prioridad 4: tests puros, verificar primero Node/npm.
