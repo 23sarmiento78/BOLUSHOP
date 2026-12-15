@@ -84,14 +84,14 @@ export default function Newsletter() {
                                     <button
                                         type="submit"
                                         disabled={isLoading}
-                                        className="flex w-full shrink-0 items-center justify-center gap-2 rounded-xl bg-[#c8f31d] px-6 py-3.5 text-sm font-bold text-white transition hover:bg-[#e85a28] disabled:opacity-60 sm:w-auto"
+                                        className="flex w-full shrink-0 items-center justify-center gap-2 rounded-xl bg-[#c8f31d] px-6 py-3.5 text-sm font-bold text-[#11110f] transition hover:bg-[#e85a28] disabled:opacity-60 sm:w-auto"
                                     >
                                         {isLoading ? "Enviando..." : "Suscribirme"}
                                         {!isLoading && <ArrowRight size={16} />}
                                     </button>
                                 </div>
                                 <p className="text-center text-[11px] leading-relaxed text-[#8d9388] sm:text-left">
-                                    Respetamos tu privacidad. Desuscribite cuando quieras.
+                                    <a href="/politica-de-privacidad" className="underline underline-offset-2 hover:text-[#11110f]">Consultá nuestra política de privacidad.</a> Desuscribite cuando quieras.
                                 </p>
                             </form>
                         </div>
