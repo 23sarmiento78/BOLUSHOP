@@ -1,6 +1,6 @@
 import { MetadataRoute } from "next";
 import { getAllProducts, getAllCategories, getAllCollections, getAllPosts } from "@/lib/db";
-import { SITE_URL } from "@/lib/seo";
+import { absoluteUrl } from "@/lib/seo";
 import { LANDING_PAGES, landingPath } from "@/lib/landing-pages";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
@@ -19,7 +19,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ];
 
     const routes = staticRoutes.map(({ path, priority, changeFrequency }) => ({
-        url: `${SITE_URL}${path}`,
+        url: absoluteUrl(path),
         lastModified: new Date(),
         changeFrequency,
         priority,
@@ -29,7 +29,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const productEntries = products
         .filter((p) => p.isActive !== false)
         .map((product) => ({
-            url: `${SITE_URL}/producto/${product.slug}`,
+            url: absoluteUrl(`/producto/${product.slug}`),
             lastModified: new Date(product.createdAt),
             changeFrequency: "weekly" as const,
             priority: 0.8,
@@ -42,7 +42,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const categoryEntries = categories
         .filter((category) => activeCategoryNames.has(category.name.toLowerCase()))
         .map((category) => ({
-        url: `${SITE_URL}/categoria/${category.slug}`,
+        url: absoluteUrl(`/categoria/${category.slug}`),
         lastModified: new Date(),
         changeFrequency: "weekly" as const,
         priority: 0.7,
@@ -50,7 +50,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
     const collections = await getAllCollections();
     const collectionEntries = collections.map((collection) => ({
-        url: `${SITE_URL}/oferta/${collection.slug}`,
+        url: absoluteUrl(`/oferta/${collection.slug}`),
         lastModified: new Date(),
         changeFrequency: "weekly" as const,
         priority: 0.7,
@@ -60,14 +60,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const postEntries = posts
         .filter((p) => p.isPublished)
         .map((post) => ({
-            url: `${SITE_URL}/blog/${post.slug}`,
+            url: absoluteUrl(`/blog/${post.slug}`),
             lastModified: new Date(post.createdAt),
             changeFrequency: "monthly" as const,
             priority: 0.6,
         }));
 
     const landingEntries = LANDING_PAGES.map((landing) => ({
-        url: `${SITE_URL}${landingPath(landing.slug)}`,
+        url: absoluteUrl(landingPath(landing.slug)),
         lastModified: new Date(),
         changeFrequency: "weekly" as const,
         priority: 0.75,
