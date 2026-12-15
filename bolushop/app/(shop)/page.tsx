@@ -1,12 +1,12 @@
-import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/seo";
 
 export const revalidate = 3600;
 
-export const metadata: Metadata = {
-  title: { absolute: "BoluShop | Catálogo en actualización" },
+export const metadata = buildPageMetadata({
+  title: "BoluShop | Catálogo en actualización",
   description: "El catálogo de BoluShop está en revisión. Consultá por email sobre disponibilidad y condiciones actuales.",
-  alternates: { canonical: "https://bolushop.com/" },
-};
+  path: "/",
+});
 
 export default function HomePage() {
   return (
