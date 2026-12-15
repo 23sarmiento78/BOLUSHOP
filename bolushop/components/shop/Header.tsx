@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
 import { ShoppingCart, Menu, X, ArrowUpRight } from "lucide-react";
 import { getCart } from "@/lib/cart";
@@ -9,6 +9,8 @@ import { getCart } from "@/lib/cart";
 export default function Header() {
     const [cartCount, setCartCount] = useState(0);
     const [menuOpen, setMenuOpen] = useState(false);
+    const menuButtonRef = useRef<HTMLButtonElement>(null);
+    const menuDialogRef = useRef<HTMLDivElement>(null);
     const pathname = usePathname();
     const helpLinks = [
         { label: "Seguir pedido", href: "/rastreo" },
@@ -27,12 +29,34 @@ export default function Header() {
     useEffect(() => {
         if (!menuOpen) return;
         const previous = document.body.style.overflow;
-        const closeOnEscape = (event: KeyboardEvent) => event.key === "Escape" && setMenuOpen(false);
+        const focusableSelector = 'a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])';
+        const focusableItems = () => Array.from(menuDialogRef.current?.querySelectorAll<HTMLElement>(focusableSelector) ?? []);
+        focusableItems()[0]?.focus();
+        const keepFocusInDialog = (event: KeyboardEvent) => {
+            if (event.key === "Escape") {
+                setMenuOpen(false);
+                menuButtonRef.current?.focus();
+                return;
+            }
+            if (event.key !== "Tab") return;
+            const items = focusableItems();
+            const first = items[0];
+            const last = items[items.length - 1];
+            if (!first || !last) {
+                event.preventDefault();
+            } else if (event.shiftKey && (document.activeElement === first || !menuDialogRef.current?.contains(document.activeElement))) {
+                event.preventDefault();
+                last.focus();
+            } else if (!event.shiftKey && (document.activeElement === last || !menuDialogRef.current?.contains(document.activeElement))) {
+                event.preventDefault();
+                first.focus();
+            }
+        };
         document.body.style.overflow = "hidden";
-        document.addEventListener("keydown", closeOnEscape);
+        document.addEventListener("keydown", keepFocusInDialog);
         return () => {
             document.body.style.overflow = previous;
-            document.removeEventListener("keydown", closeOnEscape);
+            document.removeEventListener("keydown", keepFocusInDialog);
         };
     }, [menuOpen]);
 
@@ -52,14 +76,14 @@ export default function Header() {
                             <ShoppingCart size={19} />
                             {cartCount > 0 && <span>{cartCount}</span>}
                         </Link>
-                        <button type="button" className="new-menu-button" onClick={() => setMenuOpen((open) => !open)} aria-expanded={menuOpen} aria-controls="new-mobile-menu" aria-label={menuOpen ? "Cerrar menú" : "Abrir menú"}>
+                        <button ref={menuButtonRef} type="button" className="new-menu-button" onClick={() => setMenuOpen((open) => !open)} aria-expanded={menuOpen} aria-controls="new-mobile-menu" aria-label={menuOpen ? "Cerrar menú" : "Abrir menú"}>
                             {menuOpen ? <X size={21} /> : <Menu size={21} />}
                         </button>
                     </div>
                 </div>
             </header>
             {menuOpen && (
-                <div id="new-mobile-menu" className="new-mobile-menu" role="dialog" aria-modal="true" aria-labelledby="new-mobile-menu-title">
+                <div ref={menuDialogRef} id="new-mobile-menu" className="new-mobile-menu" role="dialog" aria-modal="true" aria-labelledby="new-mobile-menu-title">
                     <div className="new-mobile-menu-inner container-shop">
                         <p id="new-mobile-menu-title" className="new-mobile-kicker">Ayuda y seguimiento</p>
                         {helpLinks.map((link) => <Link key={link.href} href={link.href}>{link.label}<ArrowUpRight size={18} /></Link>)}
