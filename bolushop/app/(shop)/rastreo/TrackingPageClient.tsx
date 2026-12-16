@@ -160,7 +160,7 @@ export default function TrackingPageClient() {
                                     ))}
                                 </div>
                                 <div className="flex justify-between items-center mt-6 pt-6 border-t border-gray-100">
-                                    <span className="font-extrabold text-[#8d9388] uppercase text-[10px] tracking-widest">Total Pagado</span>
+                                    <span className="font-extrabold text-[#8d9388] uppercase text-[10px] tracking-widest">Total de la orden</span>
                                     <span className="text-2xl md:text-3xl font-black text-[#c8f31d]">
                                         ${order.total.toLocaleString('es-AR')}
                                     </span>

@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
     title: "Seguí tu Pedido | BoluShop Argentina",
-    description: "Rastreá tu envío de BoluShop. Moto mensajería en CABA/GBA y Correo Argentino al interior. Ingresá tu número de pedido y consultá el estado de tu compra.",
+    description: "Consultá la información disponible sobre tu pedido en BoluShop ingresando el número de orden.",
 };
 
 export default function RastreoPage() {
@@ -20,7 +20,7 @@ export default function RastreoPage() {
                         </div>
                         <h1 className="text-3xl font-semibold tracking-tight md:text-4xl" style={{ fontFamily: "var(--font-display)" }}>Rastreo de Pedidos</h1>
                         <p className="text-sm md:text-base text-gray-300 max-w-2xl">
-                            Consultá el estado de tu envío y recibí información actualizada al instante.
+                            Consultá la información disponible sobre tu envío ingresando el número de pedido.
                         </p>
                     </div>
                 </section>
