@@ -94,19 +94,12 @@ export function buildOrganizationJsonLd(settings: { siteName: string; siteDescri
         url: SITE_URL,
         logo: absoluteUrl("/icon.png"),
         description: "El catálogo de BoluShop está en revisión. Consultá por email sobre disponibilidad y condiciones actuales.",
-        address: {
-            "@type": "PostalAddress",
-            addressLocality: "Villa Carlos Paz",
-            addressRegion: "Córdoba",
-            addressCountry: "AR",
-        },
         contactPoint: {
             "@type": "ContactPoint",
             contactType: "customer service",
             availableLanguage: "Spanish",
             areaServed: "AR",
         },
-        sameAs: ["https://instagram.com/bolushop.arg"],
     };
 }
 
@@ -119,18 +112,11 @@ export function buildOnlineStoreJsonLd(settings: { siteName: string }) {
         logo: absoluteUrl("/icon.png"),
         description:
             "El catálogo de BoluShop está en revisión. Consultá por email sobre disponibilidad y condiciones actuales.",
-        address: {
-            "@type": "PostalAddress",
-            addressLocality: "Villa Carlos Paz",
-            addressRegion: "Córdoba",
-            addressCountry: "AR",
-        },
         contactPoint: {
             "@type": "ContactPoint",
             contactType: "customer service",
             availableLanguage: "Spanish",
         },
-        sameAs: ["https://instagram.com/bolushop.arg"],
     };
 }
 
