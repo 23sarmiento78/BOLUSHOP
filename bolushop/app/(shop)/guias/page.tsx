@@ -6,9 +6,9 @@ import FaqSection from "@/components/shop/FaqSection";
 import JsonLd from "@/components/shop/JsonLd";
 
 export const metadata = buildPageMetadata({
-    title: "Guías de Compra y FAQ",
+    title: "Ayuda y preguntas frecuentes",
     description:
-        "Preguntas frecuentes sobre envíos, reembolsos, garantías y compras en BoluShop. Moto mensajería en CABA/GBA y Correo Argentino al interior.",
+        "Información de ayuda de BoluShop. El catálogo y sus condiciones están en revisión; consultá por los canales de contacto.",
     path: "/guias",
 });
 
@@ -26,10 +26,10 @@ export default function GuiasPage() {
                             className="text-3xl md:text-5xl font-semibold leading-tight mb-4"
                             style={{ fontFamily: "var(--font-display)" }}
                         >
-                            Guías de compra
+                            Ayuda y preguntas frecuentes
                         </h1>
                         <p className="text-base md:text-lg text-white/75 max-w-2xl mx-auto leading-relaxed">
-                            Todo lo que necesitás saber para comprar en BoluShop con tranquilidad.
+                            El catálogo y sus condiciones están en revisión. Escribinos para consultar la información vigente.
                         </p>
                     </div>
                 </section>
@@ -41,13 +41,12 @@ export default function GuiasPage() {
                                 <ShoppingBag size={22} className="text-[#c8f31d]" />
                             </div>
                             <h2 className="text-xl font-semibold text-[#11110f] mb-4" style={{ fontFamily: "var(--font-display)" }}>
-                                ¿Cómo comprar?
+                                Antes de comprar
                             </h2>
                             <ol className="space-y-3 text-sm text-[#6d726a] leading-relaxed">
-                                <li><span className="font-semibold text-[#11110f]">1.</span> Navegá por categorías o colecciones y agregá productos al carrito.</li>
-                                <li><span className="font-semibold text-[#11110f]">2.</span> Andá al checkout e ingresá tus datos de envío.</li>
-                                <li><span className="font-semibold text-[#11110f]">3.</span> Pagá con Mercado Pago de forma segura.</li>
-                                <li><span className="font-semibold text-[#11110f]">4.</span> Recibí la confirmación por email y seguí tu pedido en la página de rastreo.</li>
+                                <li>El catálogo y sus condiciones están en revisión.</li>
+                                <li>Consultá la información vigente antes de avanzar.</li>
+                                <li>Para confirmar disponibilidad o condiciones, escribinos desde Contacto.</li>
                             </ol>
                             <Link href="/productos" className="inline-flex items-center gap-2 mt-6 text-sm font-semibold text-[#c8f31d] hover:gap-3 transition-all">
                                 Ir a la tienda <ArrowRight size={14} />
@@ -60,14 +59,9 @@ export default function GuiasPage() {
                             </h2>
                             <div className="space-y-4 text-sm text-[#6d726a] leading-relaxed">
                                 <p>
-                                    <strong className="text-[#11110f]">CABA y GBA:</strong> moto mensajería express.
-                                    Entrega dentro de las primeras 48 horas hábiles luego del despacho.
+                                    La cobertura, la logística y los plazos de envío están en revisión junto con el catálogo.
+                                    Escribinos para consultar las condiciones vigentes antes de avanzar.
                                 </p>
-                                <p>
-                                    <strong className="text-[#11110f]">Interior de Buenos Aires y resto del país:</strong> Correo Argentino.
-                                    Demora de 2 a 5 días hábiles según la distancia.
-                                </p>
-                                <p>Llegamos a <strong className="text-[#11110f]">toda la República Argentina</strong>.</p>
                             </div>
                             <Link href="/garantias" className="inline-flex items-center gap-2 mt-6 text-sm font-semibold text-[#c8f31d] hover:gap-3 transition-all">
                                 Ver garantías y devoluciones <ArrowRight size={14} />
