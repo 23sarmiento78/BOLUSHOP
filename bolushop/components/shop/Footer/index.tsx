@@ -60,7 +60,6 @@ export default function Footer() {
                     <div className="lg:col-span-3">
                         <h4 className="text-xs font-bold uppercase tracking-widest text-white/40 mb-5">Contacto</h4>
                         <div className="space-y-3 text-sm text-white/60">
-                            <p className="text-xs text-white/40 uppercase tracking-widest mb-2 font-bold">Tienda 100% Online</p>
                             <div className="flex gap-2.5">
                                 <Mail size={15} className="flex-shrink-0 mt-0.5 text-[#c8f31d]" />
                                 <a href="mailto:23sarmiento@gmail.com" className="hover:text-white transition-colors">23sarmiento@gmail.com</a>
@@ -76,7 +75,7 @@ export default function Footer() {
 
                     <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
                         <p className="text-[11px] text-white/30">
-                            © {year} BoluShop — Villa Carlos Paz, Córdoba
+                            © {year} BoluShop
                         </p>
                         <div className="flex gap-4 text-[11px] text-white/30">
                             <Link href="/politica-de-privacidad" className="hover:text-white/60 transition-colors">Privacidad</Link>
