@@ -1,1 +1,74 @@
-InVzZSBjbGllbnQiOwoKaW1wb3J0IHsgU3VzcGVuc2UgfSBmcm9tICJyZWFjdCI7CmltcG9ydCB7IHVzZVNlYXJjaFBhcmFtcyB9IGZyb20gIm5leHQvbmF2aWdhdGlvbiI7CmltcG9ydCBMaW5rIGZyb20gIm5leHQvbGluayI7CmltcG9ydCB7IEFsZXJ0Q2lyY2xlIH0gZnJvbSAibHVjaWRlLXJlYWN0IjsKCmZ1bmN0aW9uIFJlY2hhemFkb0NvbnRlbnQoKSB7CiAgICBjb25zdCBzZWFyY2hQYXJhbXMgPSB1c2VTZWFyY2hQYXJhbXMoKTsKICAgIC8vIFJldHVybi1xdWVyeSB2YWx1ZXMgYXJlIHVudHJ1c3RlZCBhbmQgZG8gbm90IGVzdGFibGlzaCB0aGUgYWN0dWFsIHBheW1lbnQgb3V0Y29tZS4KICAgIGNvbnN0IG9yZGVySWQgPSBzZWFyY2hQYXJhbXMuZ2V0KCdvcmRlcl9pZCcpIHx8IHNlYXJjaFBhcmFtcy5nZXQoJ2V4dGVybmFsX3JlZmVyZW5jZScpOwogICAgY29uc3QgbWVuc2FqZUVycm9yID0gIkxvIHNlbnRpbW9zLCBubyBwdWRpbW9zIGNvbmZpcm1hciBlbCBlc3RhZG8gZGVsIHBhZ28gZGVzZGUgZXN0YSBww6FnaW5hLiI7CiAgICBjb25zdCBzdWdlcmVuY2lhID0gIlZlcmlmaWNhIGVsIGVzdGFkbyBjb24gdHUgbWVkaW8gZGUgcGFnbyBhbnRlcyBkZSB2b2x2ZXIgYSBpbnRlbnRhcmxvLiI7CgogICAgcmV0dXJuICgKICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ibWF4LXctMnhsIHctZnVsbCB0ZXh0LWNlbnRlciBweC00IHB5LTggbWQ6cHktMTIiPgogICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0icm91bmRlZC1bMnJlbV0gYmctd2hpdGUgYm9yZGVyIGJvcmRlci1bI2RlZGVkNF0gcC04IHNoYWRvdy1jYXJkIj4KICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJ3LTI0IGgtMjQgYmctWyNmZWYyZjJdIHRleHQtcmVkLTUwMCByb3VuZGVkLTN4bCBmbGV4IGl0ZW1zLWNlbnRlciBqdXN0aWZ5LWNlbnRlciBteC1hdXRvIG1iLTggc2hhZG93LWxnIj4KICAgICAgICAgICAgICAgICAgICA8QWxlcnRDaXJjbGUgc2l6ZT17NDh9IC8+CiAgICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICAgIDxoMSBjbGFzc05hbWU9InRleHQtM3hsIG1kOnRleHQtNHhsIGZvbnQtYmxhY2sgdGV4dC1bIzExMTEwZl0gdHJhY2tpbmctdGlnaHQgbWItNCI+UGFnbyBObyBQcm9jZXNhZG88L2gxPgogICAgICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJ0ZXh0LWxnIHRleHQtWyMxZTI5M2JdIG1iLTQgZm9udC1ib2xkIj57bWVuc2FqZUVycm9yfTwvcD4KICAgICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0idGV4dC1iYXNlIHRleHQtWyM2ZDcyNmFdIG1iLTgiPntzdWdlcmVuY2lhfTwvcD4KICAgICAgICAgICAgICAgIHtvcmRlcklkICYmICgKICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iYmctWyNlZWYwZThdIHJvdW5kZWQtM3hsIHAtNCBtYi04IGJvcmRlciBib3JkZXItWyNkZWRlZDRdIj4KICAgICAgICAgICAgICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJ0ZXh0LXhzIGZvbnQtYm9sZCB1cHBlcmNhc2UgdHJhY2tpbmctd2lkZXN0IHRleHQtWyM2ZDcyNmFdIG1iLTEiPlJlZmVyZW5jaWEgZGUgSW50ZW50bzwvcD4KICAgICAgICAgICAgICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJ0ZXh0LXNtIGZvbnQtYm9sZCB0ZXh0LVsjMTExMTBmXSBmb250LW1vbm8iPntvcmRlcklkfTwvcD4KICAgICAgICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICAgICl9CiAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ic3BhY2UteS0zIG1iLTgiPgogICAgICAgICAgICAgICAgICAgIDxMaW5rIGhyZWY9Ii9jaGVja291dCIgY2xhc3NOYW1lPSJpbmxpbmUtZmxleCB3LWZ1bGwganVzdGlmeS1jZW50ZXIgcm91bmRlZC0zeGwgYmctWyMxMTExMGZdIHB4LTYgcHktNCB0ZXh0LXNtIGZvbnQtYmxhY2sgdGV4dC13aGl0ZSBob3ZlcjpiZy1bIzBiMTkzOF0gdHJhbnNpdGlvbiI+8J+UhCBJbnRlbnRhciBkZSBOdWV2bzwvTGluaz4KICAgICAgICAgICAgICAgICAgICA8TGluayBocmVmPSIvcHJvZHVjdG9zIiBjbGFzc05hbWU9ImlubGluZS1mbGV4IHctZnVsbCBqdXN0aWZ5LWNlbnRlciByb3VuZGVkLTN4bCBib3JkZXIgYm9yZGVyLVsjZGVkZWQ0XSBiZy13aGl0ZSBweC02IHB5LTQgdGV4dC1zbSBmb250LWJsYWNrIHRleHQtWyMxMTExMGZdIGhvdmVyOmJnLVsjZWVmMGU4XSB0cmFuc2l0aW9uIj5Wb2x2ZXIgYSBsYSBUaWVuZGE8L0xpbms+CiAgICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJwdC02IGJvcmRlci10IGJvcmRlci1bI2RlZGVkNF0iPgogICAgICAgICAgICAgICAgICAgIDxoMyBjbGFzc05hbWU9ImZvbnQtYm9sZCB0ZXh0LWJhc2UgbWItMyB0ZXh0LVsjNmQ3MjZhXSI+wr9OZWNlc2l0YXMgQXl1ZGE/PC9oMz4KICAgICAgICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9InRleHQtc20gdGV4dC1bIzZkNzI2YV0gbWItNCI+U2kgY3JlZXMgcXVlIGVzdG8gZXMgdW4gZXJyb3IsIGNvbnTDoWN0YW5vcyBwYXJhIGFzaXN0aXJ0ZS48L3A+CiAgICAgICAgICAgICAgICAgICAgPGEKICAgICAgICAgICAgICAgICAgICAgICAgaHJlZj17YGh0dHBzOi8vd2EubWUvMzU0MTIzNzk3Mj90ZXh0PSR7ZW5jb2RlVVJJQ29tcG9uZW50KGBIb2xhLCB0dXZlIHVuIHByb2JsZW1hIGNvbiBtaSBwYWdvLiBNaSByZWZlcmVuY2lhIGVzOiAke29yZGVySWR9YCl9YH0KICAgICAgICAgICAgICAgICAgICAgICAgdGFyZ2V0PSJfYmxhbmsiCiAgICAgICAgICAgICAgICAgICAgICAgIHJlbD0ibm9vcGVuZXIgbm9yZWZlcnJlciIKICAgICAgICAgICAgICAgICAgICAgICAgY2xhc3NOYW1lPSJpbmxpbmUtYmxvY2sgcHgtNiBweS0zIGJnLVsjMjVEMzY2XSB0ZXh0LXdoaXRlIHJvdW5kZWQtM3hsIGZvbnQtYm9sZCB0ZXh0LXNtIHVwcGVyY2FzZSB0cmFja2luZy13aWRlc3QgaG92ZXI6c2hhZG93LWxnIHRyYW5zaXRpb24tc2hhZG93IgogICAgICAgICAgICAgICAgICAgID4KICAgICAgICAgICAgICAgICAgICAgICAg8J+TsSBTb3BvcnRlIHBvciBXaGF0c0FwcAogICAgICAgICAgICAgICAgICAgIDwvYT4KICAgICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICA8L2Rpdj4KICAgICAgICA8L2Rpdj4KICAgICk7Cn0KCmV4cG9ydCBkZWZhdWx0IGZ1bmN0aW9uIFJlY2hhemFkb1BhZ2UoKSB7CiAgICByZXR1cm4gKAogICAgICAgIDw+ICAgICAgICAgICAgPG1haW4gY2xhc3NOYW1lPSJtaW4taC1zY3JlZW4gYmctd2hpdGUiPgogICAgICAgICAgICAgICAgPHNlY3Rpb24gY2xhc3NOYW1lPSJiZy1ncmFkaWVudC10by1iciBmcm9tLVsjMTExMTBmXSB0by1bIzMwMmYyOF0gdGV4dC13aGl0ZSBweS0xMCBtZDpweS0xNiBweC00IG1kOnB4LTYgdGV4dC1jZW50ZXIiPgogICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJtYXgtdy0zeGwgbXgtYXV0byI+CiAgICAgICAgICAgICAgICAgICAgICAgIDxoMSBjbGFzc05hbWU9InRleHQtM3hsIG1kOnRleHQtNXhsIGZvbnQtYmxhY2sgbWItNCI+UGFnbyBSZWNoYXphZG88L2gxPgogICAgICAgICAgICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9InRleHQtc20gbWQ6dGV4dC1iYXNlIHRleHQtd2hpdGUvODAiPk5vIHNlIHB1ZG8gY29tcGxldGFyIHR1IGNvbXByYS4gUmV2aXPDoSBsb3MgZGV0YWxsZXMgeSB2b2x2w6kgYSBpbnRlbnRhcmxvLjwvcD4KICAgICAgICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICAgIDwvc2VjdGlvbj4KICAgICAgICAgICAgICAgIDxzZWN0aW9uIGNsYXNzTmFtZT0ibWF4LXctN3hsIG14LWF1dG8gcHgtNCBtZDpweC02IHB5LTEyIG1kOnB5LTE2IGZsZXggaXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyIj4KICAgICAgICAgICAgICAgICAgICA8U3VzcGVuc2UgZmFsbGJhY2s9ewogICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ibWluLWgtWzQwdmhdIGZsZXggaXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyIHRleHQtY2VudGVyIj4KICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXY+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9InctMTIgaC0xMiBib3JkZXItNCBib3JkZXItcmVkLTUwMCBib3JkZXItdC10cmFuc3BhcmVudCByb3VuZGVkLWZ1bGwgYW5pbWF0ZS1zcGluIG14LWF1dG8gbWItNCI+PC9kaXY+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJ0ZXh0LXhzIGZvbnQtYm9sZCB1cHBlcmNhc2UgdHJhY2tpbmctd2lkZXN0IHRleHQtWyM2ZDcyNmFdIj5DYXJnYW5kby4uLjwvcD4KICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICAgICAgICB9PgogICAgICAgICAgICAgICAgICAgICAgICA8UmVjaGF6YWRvQ29udGVudCAvPgogICAgICAgICAgICAgICAgICAgIDwvU3VzcGVuc2U+CiAgICAgICAgICAgICAgICA8L3NlY3Rpb24+CiAgICAgICAgICAgIDwvbWFpbj4gICAgICAgIDwvPgogICAgKTsKfQo=
+"use client";
+
+import { Suspense } from "react";
+import { useSearchParams } from "next/navigation";
+import Link from "next/link";
+import { AlertCircle } from "lucide-react";
+
+function RechazadoContent() {
+    const searchParams = useSearchParams();
+    // Return-query values are untrusted and do not establish the actual payment outcome.
+    const orderId = searchParams.get('order_id') || searchParams.get('external_reference');
+    const mensajeError = "Lo sentimos, no pudimos confirmar el estado del pago desde esta página.";
+    const sugerencia = "Verifica el estado con tu medio de pago antes de volver a intentarlo.";
+
+    return (
+        <div className="max-w-2xl w-full text-center px-4 py-8 md:py-12">
+            <div className="rounded-[2rem] bg-white border border-[#deded4] p-8 shadow-card">
+                <div className="w-24 h-24 bg-[#fef2f2] text-red-500 rounded-3xl flex items-center justify-center mx-auto mb-8 shadow-lg">
+                    <AlertCircle size={48} />
+                </div>
+                <h1 className="text-3xl md:text-4xl font-black text-[#11110f] tracking-tight mb-4">Pago No Procesado</h1>
+                <p className="text-lg text-[#1e293b] mb-4 font-bold">{mensajeError}</p>
+                <p className="text-base text-[#6d726a] mb-8">{sugerencia}</p>
+                {orderId && (
+                    <div className="bg-[#eef0e8] rounded-3xl p-4 mb-8 border border-[#deded4]">
+                        <p className="text-xs font-bold uppercase tracking-widest text-[#6d726a] mb-1">Referencia de Intento</p>
+                        <p className="text-sm font-bold text-[#11110f] font-mono">{orderId}</p>
+                    </div>
+                )}
+                <div className="space-y-3 mb-8">
+                    <Link href="/checkout" className="inline-flex w-full justify-center rounded-3xl bg-[#11110f] px-6 py-4 text-sm font-black text-white hover:bg-[#0b1938] transition">🔄 Intentar de Nuevo</Link>
+                    <Link href="/productos" className="inline-flex w-full justify-center rounded-3xl border border-[#deded4] bg-white px-6 py-4 text-sm font-black text-[#11110f] hover:bg-[#eef0e8] transition">Volver a la Tienda</Link>
+                </div>
+                <div className="pt-6 border-t border-[#deded4]">
+                    <h3 className="font-bold text-base mb-3 text-[#6d726a]">¿Necesitas Ayuda?</h3>
+                    <p className="text-sm text-[#6d726a] mb-4">Si crees que esto es un error, contáctanos para asistirte.</p>
+                    <a
+                        href={`https://wa.me/3541237972?text=${encodeURIComponent(`Hola, tuve un problema con mi pago. Mi referencia es: ${orderId}`)}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-block px-6 py-3 bg-[#25D366] text-white rounded-3xl font-bold text-sm uppercase tracking-widest hover:shadow-lg transition-shadow"
+                    >
+                        📱 Soporte por WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    );
+}
+
+export default function RechazadoPage() {
+    return (
+        <>            <main className="min-h-screen bg-white">
+                <section className="bg-gradient-to-br from-[#11110f] to-[#302f28] text-white py-10 md:py-16 px-4 md:px-6 text-center">
+                    <div className="max-w-3xl mx-auto">
+                        <h1 className="text-3xl md:text-5xl font-black mb-4">Pago Rechazado</h1>
+                        <p className="text-sm md:text-base text-white/80">No se pudo completar tu compra. Revisá los detalles y volvé a intentarlo.</p>
+                    </div>
+                </section>
+                <section className="max-w-7xl mx-auto px-4 md:px-6 py-12 md:py-16 flex items-center justify-center">
+                    <Suspense fallback={
+                        <div className="min-h-[40vh] flex items-center justify-center text-center">
+                            <div>
+                                <div className="w-12 h-12 border-4 border-red-500 border-t-transparent rounded-full animate-spin mx-auto mb-4"></div>
+                                <p className="text-xs font-bold uppercase tracking-widest text-[#6d726a]">Cargando...</p>
+                            </div>
+                        </div>
+                    }>
+                        <RechazadoContent />
+                    </Suspense>
+                </section>
+            </main>        </>
+    );
+}
