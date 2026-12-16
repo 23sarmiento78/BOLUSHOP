@@ -41,27 +41,12 @@ export default function NosotrosPage() {
                             </p>
                         </div>
 
-                        <div className="rounded-[2rem] bg-gradient-to-br from-[#11110f] to-[#302f28] p-8 text-white shadow-lg">
-                            <div className="grid gap-4">
-                                <div className="rounded-[1.5rem] bg-white/10 p-5">
-                                    <p className="text-xs uppercase tracking-[0.35em] text-white/70 mb-3">Estadísticas</p>
-                                    <div className="grid gap-3">
-                                        <div className="rounded-3xl bg-white/10 p-4">
-                                            <p className="text-3xl font-black">+100</p>
-                                            <p className="text-sm text-white/70">Productos vendidos</p>
-                                        </div>
-                                        <div className="rounded-3xl bg-white/10 p-4">
-                                            <p className="text-3xl font-black">4.9★</p>
-                                            <p className="text-sm text-white/70">Calificación promedio</p>
-                                        </div>
-                                        <div className="rounded-3xl bg-white/10 p-4">
-                                            <p className="text-3xl font-black">2024</p>
-                                            <p className="text-sm text-white/70">Año de fundación</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
+                        <aside className="rounded-[2rem] border border-[#deded4] bg-white p-8 shadow-sm" aria-label="Aviso sobre la información del catálogo">
+                            <p className="text-xs uppercase tracking-[0.25em] text-[#6d726a] font-black mb-3">Catálogo en revisión</p>
+                            <p className="text-lg font-semibold text-[#11110f]">Estamos verificando la información de los productos antes de volver a publicarla.</p>
+                            <p className="mt-3 text-sm leading-relaxed text-[#6d726a]">Las consultas sobre disponibilidad y condiciones actuales se pueden realizar por email.</p>
+                            <Link href="/contacto" className="inline-flex mt-5 text-sm font-semibold text-[#6f58d9] hover:underline">Contactar por email →</Link>
+                        </aside>
                     </div>
 
                     <div className="space-y-4">
