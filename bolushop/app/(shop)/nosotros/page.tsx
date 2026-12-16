@@ -132,7 +132,7 @@ export default function NosotrosPage() {
                         <div className="grid gap-6 lg:grid-cols-[1fr_0.9fr] items-center">
                             <div>
                                 <p className="text-base font-semibold text-[#f8fafc] mb-2">¿Tenés alguna pregunta?</p>
-                                <p className="text-sm text-[#dbeafe]">Escribinos y te respondemos en menos de 24 horas.</p>
+                                <p className="text-sm text-[#dbeafe]">Escribinos por el canal que prefieras.</p>
                             </div>
                             <div className="flex flex-col sm:flex-row gap-3">
                                 <Link href="https://wa.me/543541237972" className="inline-flex items-center justify-center rounded-xl bg-white/10 border border-white/20 px-5 py-3 text-sm font-semibold text-white hover:bg-white/20 transition">
