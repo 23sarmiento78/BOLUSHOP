@@ -54,10 +54,10 @@ export default function NosotrosPage() {
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                             <div className="rounded-[1.5rem] bg-white border border-[#deded4] p-6 shadow-sm">
                                 <div className="inline-flex items-center rounded-full bg-[#ecebfd] px-3 py-1 text-[10px] font-semibold text-[#185fa5] uppercase tracking-[0.35em] mb-4">
-                                    Compra protegida
+                                    Garantías y devoluciones
                                 </div>
                                 <p className="text-sm text-[#6d726a] leading-relaxed">
-                                    Si el producto no es lo que esperabas, te devolvemos el dinero. Sin preguntas.
+                                    Las condiciones están en revisión. <Link href="/garantias" className="font-semibold text-[#6f58d9] underline underline-offset-2">Consultá la información vigente.</Link>
                                 </p>
                             </div>
                             <div className="rounded-[1.5rem] bg-white border border-[#deded4] p-6 shadow-sm">
