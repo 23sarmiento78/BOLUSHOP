@@ -38,10 +38,10 @@ function ExitoContent() {
     const isPaymentPending = !orderData || orderData.status === 'pending';
     const isPaymentApproved = orderData?.status === 'paid';
 
-    const title = isPaymentApproved ? '¡Gracias por tu compra!' : 'Tu pago está en revisión';
+    const title = isPaymentApproved ? '¡Gracias por tu compra!' : 'Estado del pedido sin confirmar';
     const subtitle = isPaymentApproved
         ? 'Tu pedido ha sido recibido y ya estamos trabajando en él.'
-        : 'El medio de pago quedó en estado pendiente. Verificá la confirmación de Mercado Pago y en breve te avisamos.';
+        : 'No pudimos confirmar el pago. Consultá el estado directamente en Mercado Pago antes de volver a iniciar un pago.';
 
     return (
         <div className="max-w-3xl mx-auto text-center py-8 md:py-12 px-4">
@@ -76,7 +76,7 @@ function ExitoContent() {
                     </div>
 
                     <div className="py-4 border-t border-[#deded4] border-b mb-8">
-                        <span className="text-xs text-[#6d726a] font-bold uppercase tracking-wider">Total Abonado</span>
+                        <span className="text-xs text-[#6d726a] font-bold uppercase tracking-wider">Total de la orden</span>
                         <p className="text-2xl md:text-3xl font-bold text-[#11110f]">${orderData.total.toLocaleString('es-AR')}</p>
                     </div>
 
