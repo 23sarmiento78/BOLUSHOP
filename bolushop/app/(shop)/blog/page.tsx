@@ -63,7 +63,6 @@ export default async function BlogPage() {
                                     <div className="flex flex-wrap gap-4 text-[11px] text-[#6d726a]">
                                         <span>{featuredPost.author || 'BoluShop'}</span>
                                         <span>{new Date(featuredPost.createdAt).toLocaleDateString('es-AR')}</span>
-                                        <span>5 min de lectura</span>
                                     </div>
                                 </div>
                                 <div className="rounded-[1.75rem] overflow-hidden bg-[#ecebfd] border border-[#deded4] shadow-sm">
