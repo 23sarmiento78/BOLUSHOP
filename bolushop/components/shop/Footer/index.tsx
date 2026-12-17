@@ -27,7 +27,7 @@ export default function Footer() {
                     </div>
 
                     <div className="lg:col-span-2">
-                        <h4 className="text-xs font-bold uppercase tracking-widest text-white/40 mb-5">Tienda</h4>
+                        <h4 className="text-xs font-bold uppercase tracking-widest text-white/55 mb-5">Tienda</h4>
                         <ul className="space-y-3 text-sm text-white/60">
                             {[
                                 { label: "Consultar disponibilidad", href: "/" },
@@ -42,7 +42,7 @@ export default function Footer() {
                     </div>
 
                     <div className="lg:col-span-2">
-                        <h4 className="text-xs font-bold uppercase tracking-widest text-white/40 mb-5">Ayuda</h4>
+                        <h4 className="text-xs font-bold uppercase tracking-widest text-white/55 mb-5">Ayuda</h4>
                         <ul className="space-y-3 text-sm text-white/60">
                             {[
                                 { label: "Rastreo de pedido", href: "/rastreo" },
@@ -58,7 +58,7 @@ export default function Footer() {
                     </div>
 
                     <div className="lg:col-span-3">
-                        <h4 className="text-xs font-bold uppercase tracking-widest text-white/40 mb-5">Contacto</h4>
+                        <h4 className="text-xs font-bold uppercase tracking-widest text-white/55 mb-5">Contacto</h4>
                         <div className="space-y-3 text-sm text-white/60">
                             <div className="flex gap-2.5">
                                 <Mail size={15} className="flex-shrink-0 mt-0.5 text-[#c8f31d]" />
@@ -74,10 +74,10 @@ export default function Footer() {
                     </div>
 
                     <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
-                        <p className="text-[11px] text-white/30">
+                        <p className="text-[11px] text-white/55">
                             © {year} BoluShop
                         </p>
-                        <div className="flex gap-4 text-[11px] text-white/30">
+                        <div className="flex gap-4 text-[11px] text-white/55">
                             <Link href="/politica-de-privacidad" className="hover:text-white/60 transition-colors">Privacidad</Link>
                             <Link href="/terminos-y-condiciones" className="hover:text-white/60 transition-colors">Términos</Link>
                         </div>
