@@ -16,7 +16,7 @@ export default function HeroLanding({ hero, addOn, reviews }: { hero: Product; a
           <div className="bs-price">{money(hero.price)} <span>Precio publicado</span></div>
           <p className="bs-installments">Consultá las opciones de cuotas disponibles al pagar con Mercado Pago.</p>
           <HeroBuyButton product={hero} label="Comprar ahora" />
-          <p className="bs-shipping-note">El costo de envío se calcula según tu dirección en el checkout.</p>
+          <p className="bs-shipping-note">El costo de envío se calcula según la provincia y ciudad seleccionadas en el checkout.</p>
         </div>
         <div className="bs-product-shot">
           <div className="bs-glow" />
@@ -42,11 +42,11 @@ export default function HeroLanding({ hero, addOn, reviews }: { hero: Product; a
 
     <section className="bs-specs"><div className="bs-wrap"><p className="bs-kicker">Ficha del producto</p><h2>Detalles claros, antes de comprar.</h2><ul>{(hero.features || []).map((feature, i) => <li key={`${feature}-${i}`}>{feature}</li>)}</ul></div></section>
 
-    <section className="bs-policy bs-wrap"><div><p className="bs-kicker">Compra protegida</p><h2>Garantía y devoluciones</h2></div><p>La política publicada informa devolución dentro de los 10 días de recibida la compra, con el producto completo y sin uso, y garantía según sus condiciones. Revisá el detalle antes de comprar.</p><Link href="/garantias">Ver condiciones vigentes</Link></section>
+    <section className="bs-policy bs-wrap"><div><p className="bs-kicker">Información</p><h2>Garantía y devoluciones</h2></div><p>Las condiciones de garantías y devoluciones están en revisión. Consultá la información vigente antes de realizar una compra.</p><Link href="/garantias">Consultar condiciones</Link></section>
 
     <section className="bs-addon"><div className="bs-wrap bs-addon-grid"><div><p className="bs-kicker">Sumá otra luz</p><h2>Completá el rincón con una segunda lámpara.</h2><p>{addOn.name}</p><strong>{money(addOn.price)}</strong><HeroBuyButton product={addOn} label="Agregar al carrito" /></div><img src={addOn.image || "/placeholder.png"} alt={addOn.name} loading="lazy" /></div></section>
 
-    <section className="bs-faq bs-wrap"><p className="bs-kicker">Antes de comprar</p><h2>Preguntas frecuentes</h2><details><summary>¿Qué pilas necesita?</summary><p>La ficha del producto indica 3 pilas AAA, que no están incluidas.</p></details><details><summary>¿Cuánto cuesta el envío?</summary><p>Se calcula con tu provincia y ciudad en el checkout; no prometemos envío gratis para este producto.</p></details><details><summary>¿Puedo pagar en cuotas?</summary><p>Las alternativas disponibles aparecen en Mercado Pago al iniciar el pago, según las condiciones vigentes de tu cuenta y del vendedor.</p></details><details><summary>¿Cómo funcionan las devoluciones?</summary><p>La política actual informa un plazo de 10 días desde la recepción, bajo las condiciones publicadas en la página de garantías.</p></details></section>
+    <section className="bs-faq bs-wrap"><p className="bs-kicker">Antes de comprar</p><h2>Preguntas frecuentes</h2><details><summary>¿Qué pilas necesita?</summary><p>La ficha del producto indica 3 pilas AAA, que no están incluidas.</p></details><details><summary>¿Cuánto cuesta el envío?</summary><p>Se calcula con tu provincia y ciudad en el checkout; no prometemos envío gratis para este producto.</p></details><details><summary>¿Puedo pagar en cuotas?</summary><p>Las alternativas disponibles aparecen en Mercado Pago al iniciar el pago, según las condiciones vigentes de tu cuenta y del vendedor.</p></details><details><summary>¿Cómo funcionan las devoluciones?</summary><p>Las condiciones están en revisión. Consultá la información vigente en la página de garantías.</p></details></section>
     <div className="bs-mobile-cta"><span>{money(hero.price)}</span><HeroBuyButton product={hero} label="Comprar" /></div>
   </main>;
 }
