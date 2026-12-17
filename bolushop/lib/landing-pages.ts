@@ -107,24 +107,18 @@ export const LANDING_PAGES: LandingPageConfig[] = [
     },
     {
         slug: "dia-de-la-madre",
-        title: "Regalos para el Día de la Madre",
-        h1: "Regalos para el Día de la Madre",
+        title: "Ideas de regalos",
+        h1: "Ideas de regalos",
         metaDescription:
-            "Regalos para el Día de la Madre con envío gratis en Argentina. Sorprendé a mamá con productos originales de BoluShop.",
-        intro: "Selección especial para el Día de la Madre: regalos con estilo, calidad y envío a todo el país.",
+            "Explorá una selección de productos y consultá la información vigente de BoluShop.",
+        intro: "Explorá los productos disponibles en esta selección.",
         paragraphs: [
-            "El Día de la Madre merece un regalo especial. En BoluShop encontrás productos prácticos y originales que mamá va a usar y disfrutar todos los días.",
-            "Comprá con anticipación para asegurar la entrega antes de la fecha. Cuotas sin interés y envío gratis en Argentina.",
+            "Esta página reúne productos asociados a esta selección. Revisá la ficha de cada artículo para consultar sus detalles.",
+            "Las condiciones comerciales y logísticas pueden consultarse en las páginas de información vigentes de BoluShop.",
         ],
-        keywords: ["regalos dia de la madre", "regalo mama argentina", "ideas regalo madre"],
-        breadcrumbLabel: "Día de la Madre",
-        faq: [
-            ...COMMON_FAQ,
-            {
-                question: "¿Cuándo debería comprar para el Día de la Madre?",
-                answer: "Te recomendamos comprar al menos una semana antes del Día de la Madre para asegurar stock y tiempos de entrega cómodos.",
-            },
-        ],
+        keywords: ["ideas de regalos", "selección de productos", "bolushop"],
+        breadcrumbLabel: "Ideas de regalos",
+        faq: [...COMMON_FAQ],
         filterProducts: (products) =>
             getActiveStoreProducts(products).filter(
                 (p) =>
