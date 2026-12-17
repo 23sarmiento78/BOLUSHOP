@@ -36,7 +36,7 @@ export default function Newsletter() {
                     <div className="relative grid gap-8 p-6 sm:p-8 md:grid-cols-[1.1fr_0.9fr] md:items-center md:gap-10 md:p-10 lg:p-12">
                         {/* Texto */}
                         <div className="min-w-0">
-                            <div className="mb-4 inline-flex items-center gap-2 rounded-full bg-[#fff8f0] px-3 py-1.5 text-[11px] font-bold uppercase tracking-wider text-[#c8f31d]">
+                            <div className="mb-4 inline-flex items-center gap-2 rounded-full bg-[#fff8f0] px-3 py-1.5 text-[11px] font-bold uppercase tracking-wider text-[#526500]">
                                 <Sparkles size={13} />
                                 Novedades del catálogo
                             </div>
