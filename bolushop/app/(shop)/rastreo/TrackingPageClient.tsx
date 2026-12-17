@@ -73,7 +73,7 @@ export default function TrackingPageClient() {
                     <button
                         type="submit"
                         disabled={isLoading}
-                        className="px-8 py-5 bg-[#c8f31d] text-white rounded-2xl font-black uppercase tracking-widest hover:scale-105 active:scale-95 transition-all shadow-lg shadow-[#c8f31d]/20 disabled:opacity-50"
+                        className="px-8 py-5 bg-[#c8f31d] text-[#11110f] rounded-2xl font-black uppercase tracking-widest hover:scale-105 active:scale-95 transition-all shadow-lg shadow-[#c8f31d]/20 disabled:opacity-50"
                     >
                         {isLoading ? '...' : 'Buscar'}
                     </button>
@@ -91,7 +91,7 @@ export default function TrackingPageClient() {
                             <div className="flex flex-col sm:flex-row justify-between items-center sm:items-start mb-10 gap-6 text-center sm:text-left">
                                 <div>
                                     <p className="text-[10px] text-[#8d9388] font-extrabold uppercase tracking-[0.2em] mb-2">ID de Orden</p>
-                                    <p className="font-mono text-xl md:text-2xl font-black text-[#c8f31d]">{order.id}</p>
+                                    <p className="font-mono text-xl md:text-2xl font-black text-[#526500]">{order.id}</p>
                                 </div>
                                 <div className="sm:text-right">
                                     <p className="text-[10px] text-[#8d9388] font-extrabold uppercase tracking-[0.2em] mb-2">Fecha de Compra</p>
@@ -110,7 +110,7 @@ export default function TrackingPageClient() {
                                 <div className="relative mb-14 px-2 sm:px-4">
                                     <div className="absolute top-[20px] left-0 w-full h-1 bg-[#deded4] rounded-full" />
                                     <div
-                                        className="absolute top-[20px] left-0 h-1 bg-green-500 rounded-full transition-all duration-1000 ease-out"
+                                        className="absolute top-[20px] left-0 h-1 bg-green-700 rounded-full transition-all duration-1000 ease-out"
                                         style={{ width: `${((currentStep - 1) / 3) * 100}%` }}
                                     />
 
@@ -123,12 +123,12 @@ export default function TrackingPageClient() {
                                         ].map((s) => (
                                             <div key={s.step} className="flex flex-col items-center gap-3">
                                                 <div className={`w-10 h-10 md:w-12 md:h-12 rounded-full flex items-center justify-center text-lg md:text-xl z-10 transition-all duration-700 ${currentStep >= s.step
-                                                    ? 'bg-green-500 text-white shadow-xl shadow-green-500/30 scale-110'
+                                                    ? 'bg-green-700 text-white shadow-xl shadow-green-700/30 scale-110'
                                                     : 'bg-white border-2 border-gray-100 text-[#8d9388]'
                                                     }`}>
                                                     {s.icon}
                                                 </div>
-                                                <p className={`text-[9px] md:text-[10px] font-black uppercase tracking-tighter sm:tracking-widest ${currentStep >= s.step ? 'text-green-600' : 'text-[#8d9388]'
+                                                <p className={`text-[9px] md:text-[10px] font-black uppercase tracking-tighter sm:tracking-widest ${currentStep >= s.step ? 'text-green-800' : 'text-[#8d9388]'
                                                     }`}>
                                                     {s.label}
                                                 </p>
@@ -153,7 +153,7 @@ export default function TrackingPageClient() {
                                                 <p className="font-bold text-[#11110f]">{item.name}</p>
                                                 <p className="text-sm text-[#6d726a]">Cantidad: {item.quantity}</p>
                                             </div>
-                                            <p className="font-black text-[#c8f31d]">
+                                            <p className="font-black text-[#526500]">
                                                 ${(item.price * item.quantity).toLocaleString('es-AR')}
                                             </p>
                                         </div>
@@ -161,7 +161,7 @@ export default function TrackingPageClient() {
                                 </div>
                                 <div className="flex justify-between items-center mt-6 pt-6 border-t border-gray-100">
                                     <span className="font-extrabold text-[#8d9388] uppercase text-[10px] tracking-widest">Total de la orden</span>
-                                    <span className="text-2xl md:text-3xl font-black text-[#c8f31d]">
+                                    <span className="text-2xl md:text-3xl font-black text-[#526500]">
                                         ${order.total.toLocaleString('es-AR')}
                                     </span>
                                 </div>
@@ -173,12 +173,12 @@ export default function TrackingPageClient() {
                                     href={`https://wa.me/5493541237972?text=Hola,%20quisiera%20saber%20el%20estado%20de%20mi%20pedido%20%23${order.id}`}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-green-500 text-white rounded-xl font-bold uppercase tracking-widest hover:bg-green-600 transition-colors shadow-lg shadow-green-500/30 mx-auto"
+                                    className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-green-700 text-white rounded-xl font-bold uppercase tracking-widest hover:bg-green-800 transition-colors shadow-lg shadow-green-500/30 mx-auto"
                                 >
                                     <span className="text-xl">📱</span>
                                     Consultar estado por WhatsApp
                                 </a>
-                                <Link href="/contacto" className="text-sm text-[#6d726a] hover:text-[#c8f31d] underline">
+                                <Link href="/contacto" className="text-sm text-[#6d726a] hover:text-[#526500] underline">
                                     ¿Tenés algún otro problema? Contactanos
                                 </Link>
                             </div>
