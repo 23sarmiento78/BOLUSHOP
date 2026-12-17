@@ -22,18 +22,16 @@ export async function generateMetadata({ searchParams }: Props): Promise<Metadat
 
     if (coleccion) {
         return buildPageMetadata({
-            title: `Colección ${coleccion}`,
-            description: `Descubrí la colección ${coleccion} en BoluShop y encontrá productos seleccionados para tu hogar.`,
+            title: "Catálogo en revisión",
+            description: "El catálogo y las condiciones comerciales de BoluShop están en revisión. Consultá la información vigente por los canales de contacto.",
             path: "/productos",
-            keywords: ["comprar productos online argentina", "catalogo bolushop", "regalos originales", "envio gratis"],
         });
     }
 
     return buildPageMetadata({
-        title: "Catálogo de productos",
-        description: "Descubrí todos los productos de BoluShop. Comprá regalos originales y accesorios para tu hogar en Argentina.",
+        title: "Catálogo en revisión",
+        description: "El catálogo y las condiciones comerciales de BoluShop están en revisión. Consultá la información vigente por los canales de contacto.",
         path: "/productos",
-        keywords: ["comprar productos online argentina", "catalogo bolushop", "regalos originales", "envio gratis"],
     });
 }
 
