@@ -13,11 +13,11 @@ export default function RastreoPage() {
         <>            <main className="min-h-screen bg-[#f4f4ed]">
                 <section className="hero-mesh text-white py-12 md:py-16">
                     <div className="container-shop">
-                        <div className="flex items-center gap-2 mb-4 text-xs text-gray-300">
+                        <nav aria-label="Ruta de navegación" className="flex items-center gap-2 mb-4 text-xs text-gray-300">
                             <Link href="/" className="hover:text-white">Inicio</Link>
-                            <ChevronRight size={14} />
-                            <span>Rastreo</span>
-                        </div>
+                            <ChevronRight size={14} aria-hidden="true" />
+                            <span aria-current="page">Rastreo</span>
+                        </nav>
                         <h1 className="text-3xl font-semibold tracking-tight md:text-4xl" style={{ fontFamily: "var(--font-display)" }}>Rastreo de Pedidos</h1>
                         <p className="text-sm md:text-base text-gray-300 max-w-2xl">
                             Consultá la información disponible sobre tu envío ingresando el número de pedido.
