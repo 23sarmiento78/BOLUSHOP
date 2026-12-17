@@ -161,6 +161,7 @@ export default function CarritoPage() {
                                             {/* Remove Button */}
                                             <button
                                                 onClick={() => handleRemove(item.productId)}
+                                                aria-label={`Eliminar ${item.name} del carrito`}
                                                 className="text-[#6d726a] hover:text-red-500 transition-colors font-bold text-xs uppercase tracking-wider"
                                             >
                                                 Eliminar
