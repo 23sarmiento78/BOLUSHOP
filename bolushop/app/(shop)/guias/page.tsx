@@ -38,7 +38,7 @@ export default function GuiasPage() {
                     <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
                         <div className="card p-6 md:p-8">
                             <div className="w-12 h-12 bg-[#fff4ee] rounded-xl flex items-center justify-center mb-5">
-                                <ShoppingBag size={22} className="text-[#c8f31d]" />
+                                <ShoppingBag size={22} className="text-[#526500]" />
                             </div>
                             <h2 className="text-xl font-semibold text-[#11110f] mb-4" style={{ fontFamily: "var(--font-display)" }}>
                                 Antes de comprar
@@ -48,7 +48,7 @@ export default function GuiasPage() {
                                 <li>Consultá la información vigente antes de avanzar.</li>
                                 <li>Para confirmar disponibilidad o condiciones, escribinos desde Contacto.</li>
                             </ol>
-                            <Link href="/productos" className="inline-flex items-center gap-2 mt-6 text-sm font-semibold text-[#c8f31d] hover:gap-3 transition-all">
+                            <Link href="/productos" className="inline-flex items-center gap-2 mt-6 text-sm font-semibold text-[#526500] hover:gap-3 transition-all">
                                 Ir a la tienda <ArrowRight size={14} />
                             </Link>
                         </div>
@@ -63,7 +63,7 @@ export default function GuiasPage() {
                                     Escribinos para consultar las condiciones vigentes antes de avanzar.
                                 </p>
                             </div>
-                            <Link href="/garantias" className="inline-flex items-center gap-2 mt-6 text-sm font-semibold text-[#c8f31d] hover:gap-3 transition-all">
+                            <Link href="/garantias" className="inline-flex items-center gap-2 mt-6 text-sm font-semibold text-[#526500] hover:gap-3 transition-all">
                                 Ver garantías y devoluciones <ArrowRight size={14} />
                             </Link>
                         </div>
