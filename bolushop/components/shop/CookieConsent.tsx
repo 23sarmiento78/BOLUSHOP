@@ -38,7 +38,7 @@ export default function CookieConsent() {
                     </div>
 
                     <p className="mb-5 text-sm leading-relaxed text-[#6d726a]">
-                        En BoluShop cuidamos tu experiencia. Utilizamos cookies para personalizar anuncios y analizar nuestro tráfico según nuestra <Link href="/politica-de-privacidad" className="text-[#c8f31d] underline">Política de Privacidad</Link>.
+                        La información sobre privacidad y cookies está en revisión. Consultá el estado actual en nuestra <Link href="/politica-de-privacidad" className="text-[#526500] underline">Política de Privacidad</Link>.
                     </p>
 
                     <div className="flex gap-3">
