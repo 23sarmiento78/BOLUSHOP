@@ -4,8 +4,8 @@ import { ChevronRight } from "lucide-react";
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata = buildPageMetadata({
-    title: "Ofertas y descuentos",
-    description: "Explorá ofertas y descuentos en regalos originales y accesorios para el hogar en BoluShop Argentina.",
+    title: "Colecciones | BoluShop",
+    description: "Consultá la información disponible sobre las colecciones de BoluShop. El catálogo y las condiciones comerciales están en revisión.",
     path: "/ofertas",
 });
 
