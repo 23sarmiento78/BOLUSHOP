@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
     const cleanDescription = product.description
         ? product.description.replace(/<[^>]*>?/gm, "").replace(/\s+/g, " ").trim().slice(0, 160)
-        : `${product.name} — producto para el hogar o regalo original disponible en BoluShop.`;
+        : `Consultá la información disponible de ${product.name} en BoluShop.`;
 
     const adsenseKeywords = product.seoKeywords
         ? product.seoKeywords.split(",").map((k) => k.trim()).filter(Boolean)
@@ -38,12 +38,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         ...adsenseKeywords,
         product.name,
         product.category,
-        "comprar online argentina",
         "bolushop",
     ])];
 
     return buildPageMetadata({
-        title: `Comprar ${product.name}`,
+        title: `Producto: ${product.name}`,
         description: cleanDescription,
         path: `/producto/${product.slug}`,
         image: product.image,
