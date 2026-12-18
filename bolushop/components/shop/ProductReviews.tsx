@@ -129,8 +129,9 @@ export default function ProductReviews({ productId }: Props) {
                     <h4 className="mb-6 text-2xl font-semibold text-[#11110f]">Dejá tu comentario</h4>
                     <form onSubmit={handleSubmit} className="space-y-6">
                         <div>
-                            <label className="text-xs font-bold uppercase tracking-widest text-[#6d726a] mb-2 block">Nombre</label>
+                            <label htmlFor="review-name" className="text-xs font-bold uppercase tracking-widest text-[#6d726a] mb-2 block">Nombre</label>
                             <input
+                                id="review-name"
                                 type="text"
                                 placeholder="Tu nombre"
                                 className="w-full px-6 py-4 rounded-xl border border-[#deded4] bg-white focus:border-[#c8f31d] transition-all outline-none"
@@ -158,8 +159,9 @@ export default function ProductReviews({ productId }: Props) {
                         </div>
 
                         <div>
-                            <label className="text-xs font-bold uppercase tracking-widest text-[#6d726a] mb-2 block">Tu Opinión</label>
+                            <label htmlFor="review-comment" className="text-xs font-bold uppercase tracking-widest text-[#6d726a] mb-2 block">Tu Opinión</label>
                             <textarea
+                                id="review-comment"
                                 placeholder="¿Qué te pareció el producto?"
                                 rows={4}
                                 className="w-full px-6 py-4 rounded-xl border border-[#deded4] bg-white focus:border-[#c8f31d] transition-all outline-none resize-none"
