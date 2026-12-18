@@ -95,7 +95,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                                         <Link href="/blog" className="bg-white/10 backdrop-blur-md border border-white/20 p-3 rounded-full text-white hover:bg-white/20 transition-all">
                                             <ArrowLeft size={20} />
                                         </Link>
-                                        <span className="px-5 py-2 bg-[#c8f31d] text-white rounded-full text-[11px] font-black uppercase tracking-[0.3em] shadow-2xl shadow-primary/20">
+                                        <span className="px-5 py-2 bg-[#c8f31d] text-[#11110f] rounded-full text-[11px] font-black uppercase tracking-[0.3em] shadow-2xl shadow-primary/20">
                                             {post.category}
                                         </span>
                                     </div>
