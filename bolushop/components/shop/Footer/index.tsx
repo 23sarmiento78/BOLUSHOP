@@ -69,7 +69,7 @@ export default function Footer() {
                 </div>
 
                 <div className="border-t border-white/8 pt-10">
-                    <div className="flex flex-wrap items-center justify-center gap-6 md:gap-10 mb-8 text-xs text-white/45">
+                    <div className="flex flex-wrap items-center justify-center gap-6 md:gap-10 mb-8 text-xs text-white/55">
 
                     </div>
 
