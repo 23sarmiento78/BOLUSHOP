@@ -2,6 +2,7 @@
 
 import { CartItem } from "@/lib/cart";
 import Image from "next/image";
+import Link from "next/link";
 import { transformImageUrl } from "@/lib/images";
 import { useHolidayTheme } from "@/lib/hooks/useHolidayTheme";
 
@@ -89,20 +90,12 @@ export default function OrderSummary({ items, subtotal, shippingCost, total }: O
                 </div>
             )}
 
-            {/* Trust Badges */}
-            <div className="mt-6 pt-6 border-t border-gray-100 space-y-2">
-                <div className="flex items-center gap-2 text-xs text-gray-600">
-                    <span className="text-lg">🔒</span>
-                    <span>Pago 100% seguro</span>
-                </div>
-                <div className="flex items-center gap-2 text-xs text-gray-600">
-                    <span className="text-lg">📦</span>
-                    <span>Envío rastreable</span>
-                </div>
-                <div className="flex items-center gap-2 text-xs text-gray-600">
-                    <span className="text-lg">↩️</span>
-                    <span>30 días para devoluciones</span>
-                </div>
+            <div className="mt-6 border-t border-gray-100 pt-6 text-sm text-gray-600">
+                Las condiciones de garantía y devolución están en revisión. Consultá la{" "}
+                <Link href="/garantias" className="font-semibold text-gray-900 underline underline-offset-2">
+                    información vigente
+                </Link>
+                .
             </div>
         </div>
     );
