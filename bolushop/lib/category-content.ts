@@ -3,37 +3,37 @@ import type { Category } from "./types";
 const CATEGORY_PARAGRAPHS: Record<string, string[]> = {
     hogar: [
         "Encontrá accesorios, decoración y soluciones prácticas para cada ambiente de tu casa. Desde la cocina hasta el living, seleccionamos productos que combinan diseño, funcionalidad y precio accesible.",
-        "Todos los productos de hogar en BoluShop incluyen envío gratis a todo el país, cuotas sin interés con Mercado Pago y la garantía de una compra 100% protegida.",
+        "Consultá cada ficha para ver las características del producto y la información vigente sobre la compra.",
     ],
     organizacion: [
         "Organizá tu espacio con cajoneras, organizadores y soluciones inteligentes que maximizan cada metro cuadrado. Ideal para placards, cocina, baño y escritorio.",
-        "Comprá online con envío a domicilio en Argentina y recibí tu pedido en la puerta de tu casa sin costo adicional de envío.",
+        "Revisá la ficha de cada producto para conocer sus características y la información disponible.",
     ],
     oficina: [
         "Equipá tu home office o espacio de trabajo con productos que mejoran tu productividad y comodidad. Soportes, organizadores y accesorios pensados para el día a día.",
-        "En BoluShop encontrás precios en pesos argentinos, múltiples medios de pago y atención personalizada desde Villa Carlos Paz, Córdoba.",
+        "Consultá la ficha de cada producto para conocer sus detalles y la información vigente sobre la compra.",
     ],
     bano: [
         "Transformá tu baño en un espacio más funcional y agradable con accesorios, organizadores y detalles de calidad a precios accesibles.",
-        "Enviamos a todo Argentina con seguimiento de pedido y soporte por WhatsApp para resolver cualquier consulta antes y después de tu compra.",
+        "Consultá la ficha de cada producto y la información vigente disponible antes de comprar.",
     ],
     limpieza: [
         "Productos de limpieza y organización que hacen más fácil el mantenimiento diario de tu hogar. Soluciones prácticas, duraderas y con excelente relación precio-calidad.",
-        "Comprá desde cualquier parte del país con envío gratis y devolución garantizada según nuestras políticas de garantía BoluShop.",
+        "Consultá la información vigente sobre compra, envíos y devoluciones antes de realizar un pedido.",
     ],
     varios: [
         "Descubrí productos únicos y originales que no encajan en una sola categoría pero que merecen un lugar en tu hogar o en tu lista de regalos.",
-        "Ideal para sorprender en cumpleaños, aniversarios o simplemente darte un gusto. Envío gratis y cuotas sin interés en toda Argentina.",
+        "Explorá los productos de esta categoría y consultá sus detalles en cada ficha.",
     ],
     telefonos: [
         "Accesorios y complementos para tu celular: fundas, soportes, cargadores y más. Productos seleccionados con la calidad que esperás de BoluShop.",
-        "Comprá con confianza: envío a todo el país, pagos seguros con Mercado Pago y atención al cliente por WhatsApp.",
+        "Consultá los detalles de cada producto y la información vigente sobre la compra.",
     ],
 };
 
 export function getCategoryMetaDescription(category: Category, productCount: number): string {
     const base = category.seoDescription ||
-        `Comprá ${category.name} online en BoluShop. ${productCount} productos con envío gratis a todo Argentina, cuotas sin interés y compra protegida.`;
+        `Explorá la categoría ${category.name} en BoluShop. ${productCount} productos listados; consultá sus detalles en cada ficha.`;
     const withDesc = category.description?.trim()
         ? `${base} ${category.description.trim()}`
         : base;
@@ -57,8 +57,8 @@ export function getCategoryLongContent(category: Category, productCount: number)
         : [];
 
     const specific = CATEGORY_PARAGRAPHS[category.slug.toLowerCase()] || [
-        `Explorá nuestra selección de ${category.name.toLowerCase()} con ${productCount} productos disponibles en BoluShop. Cada artículo fue elegido por nuestro equipo para ofrecerte calidad, diseño y precios competitivos en pesos argentinos.`,
-        "Comprá con envío gratis a todo el país, pagá en cuotas sin interés con Mercado Pago y contá con la garantía BoluShop en cada pedido. Despachamos desde Córdoba, Argentina.",
+        `Explorá la categoría ${category.name.toLowerCase()} en BoluShop. Se muestran ${productCount} productos; consultá sus características en cada ficha.`,
+        "Consultá cada ficha para conocer los detalles del producto y revisá la información vigente sobre compra, envío y devoluciones.",
     ];
 
     return [...intro, ...specific];

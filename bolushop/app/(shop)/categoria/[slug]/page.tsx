@@ -53,7 +53,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
             category.name,
             `comprar ${category.name.toLowerCase()} online`,
             `${category.name.toLowerCase()} argentina`,
-            "envio gratis",
             "bolushop",
         ],
         image: category.image || "/icon.png",
@@ -82,8 +81,8 @@ export default async function CategoryPage({ params }: Props) {
     const categoryFaqs = [
         ...COMMON_FAQ,
         {
-            question: `¿Cuántos productos de ${category.name.toLowerCase()} tienen disponibles?`,
-            answer: `Actualmente tenemos ${categoryProducts.length} productos de ${category.name.toLowerCase()} disponibles en BoluShop con envío a todo Argentina.`,
+            question: `¿Cuántos productos de ${category.name.toLowerCase()} se muestran?`,
+            answer: `En esta categoría se muestran ${categoryProducts.length} productos. Consultá cada ficha para ver sus detalles.`,
         },
     ];
 
