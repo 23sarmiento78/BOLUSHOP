@@ -1,1 +1,32 @@
-InVzZSBjbGllbnQiOwoKaW1wb3J0IHsgdXNlSG9saWRheVRoZW1lIH0gZnJvbSAiQC9saWIvaG9va3MvdXNlSG9saWRheVRoZW1lIjsKCmludGVyZmFjZSBUcnVzdEJhZGdlUHJvcHMgewogICAgaWNvbjogc3RyaW5nOwogICAgdGl0bGU6IHN0cmluZzsKICAgIGRlc2NyaXB0aW9uOiBzdHJpbmc7Cn0KCmV4cG9ydCBkZWZhdWx0IGZ1bmN0aW9uIFRydXN0QmFkZ2UoeyBpY29uLCB0aXRsZSwgZGVzY3JpcHRpb24gfTogVHJ1c3RCYWRnZVByb3BzKSB7CiAgICBjb25zdCB7IHByaW1hcnkgfSA9IHVzZUhvbGlkYXlUaGVtZSgpOwoKICAgIHJldHVybiAoCiAgICAgICAgPGRpdiBjbGFzc05hbWU9Imdyb3VwIHRleHQtY2VudGVyIHAtOCByb3VuZGVkLTN4bCBob3ZlcjpiZy13aGl0ZS81MCB0cmFuc2l0aW9uLWNvbG9ycyI+CiAgICAgICAgICAgIDxkaXYKICAgICAgICAgICAgICAgIGFyaWEtaGlkZGVuPSJ0cnVlIgogICAgICAgICAgICAgICAgY2xhc3NOYW1lPSJ3LTE2IGgtMTYgcm91bmRlZC0yeGwgZmxleCBpdGVtcy1jZW50ZXIganVzdGlmeS1jZW50ZXIgdGV4dC0zeGwgbXgtYXV0byBtYi02IHRyYW5zaXRpb24tdHJhbnNmb3JtIGR1cmF0aW9uLTUwMCBncm91cC1ob3ZlcjpzY2FsZS0xMTAiCiAgICAgICAgICAgICAgICBzdHlsZT17ewogICAgICAgICAgICAgICAgICAgIGJhY2tncm91bmRDb2xvcjogYCR7cHJpbWFyeX0xNWAsCiAgICAgICAgICAgICAgICAgICAgY29sb3I6IHByaW1hcnkKICAgICAgICAgICAgICAgIH19CiAgICAgICAgICAgID4KICAgICAgICAgICAgICAgIHtpY29ufQogICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgPGgzIGNsYXNzTmFtZT0idGV4dC14bCBmb250LWJvbGQgbWItMyB0cmFja2luZy10aWdodCI+e3RpdGxlfTwvaDM+CiAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0idGV4dC1ncmF5LTUwMCB0ZXh0LXNtIGZvbnQtbWVkaXVtIGxlYWRpbmctcmVsYXhlZCI+CiAgICAgICAgICAgICAgICB7ZGVzY3JpcHRpb259CiAgICAgICAgICAgIDwvcD4KICAgICAgICA8L2Rpdj4KICAgICk7Cn0K
+"use client";
+
+import { useHolidayTheme } from "@/lib/hooks/useHolidayTheme";
+
+interface TrustBadgeProps {
+    icon: string;
+    title: string;
+    description: string;
+}
+
+export default function TrustBadge({ icon, title, description }: TrustBadgeProps) {
+    const { primary } = useHolidayTheme();
+
+    return (
+        <div className="group text-center p-8 rounded-3xl hover:bg-white/50 transition-colors">
+            <div
+                aria-hidden="true"
+                className="w-16 h-16 rounded-2xl flex items-center justify-center text-3xl mx-auto mb-6 transition-transform duration-500 group-hover:scale-110"
+                style={{
+                    backgroundColor: `${primary}15`,
+                    color: primary
+                }}
+            >
+                {icon}
+            </div>
+            <h3 className="text-xl font-bold mb-3 tracking-tight">{title}</h3>
+            <p className="text-gray-500 text-sm font-medium leading-relaxed">
+                {description}
+            </p>
+        </div>
+    );
+}
