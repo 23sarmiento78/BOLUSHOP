@@ -1,5 +1,4 @@
 import { getAllProducts, getAllCategories } from "@/lib/db";
-import { getCurrentHoliday } from "@/lib/holidays";
 import ProductCard from "@/components/shop/ProductCard";
 import ProductSorter from "@/components/shop/ProductSorter";
 import Link from "next/link";
@@ -38,7 +37,6 @@ export async function generateMetadata({ searchParams }: Props): Promise<Metadat
 export default async function ProductosPage({ searchParams }: Props) {
     const allProducts = await getAllProducts();
     const dbCategories = await getAllCategories();
-    const holiday = getCurrentHoliday();
     const { categoria, coleccion, seccion, sort, price } = await searchParams;
 
     const activeProducts = allProducts.filter(product => product.isActive !== false);
@@ -113,9 +111,7 @@ export default async function ProductosPage({ searchParams }: Props) {
         ? 'Imperdibles Mercado Libre'
         : (activeCollectionName ? `Colección ${activeCollectionName}` : 'Nuestra Tienda');
 
-    const displaySubtitle = seccion === 'mercado-libre'
-        ? 'Seleccionamos lo mejor de ML para que compres con la confianza de BoluShop.'
-        : (holiday ? `Celebrá ${holiday.label} con nuestra selección exclusiva.` : 'Descubrí una selección curada de productos únicos.');
+    const displaySubtitle = 'El catálogo y las condiciones comerciales están en revisión. Consultá la información vigente por los canales de contacto.';
 
     const buildProductLink = (params: Partial<{ seccion: string; coleccion: string; price: string; sort: string }>) => {
         const queryParams = new URLSearchParams();
