@@ -88,6 +88,9 @@ export default function NewsletterForm() {
                 </div>
                 {message && (
                     <p
+                        role="status"
+                        aria-live="polite"
+                        aria-atomic="true"
                         className={`text-sm font-medium ${
                             status === "success" ? "text-[#10b981]" : "text-[#ef4444]"
                         }`}
