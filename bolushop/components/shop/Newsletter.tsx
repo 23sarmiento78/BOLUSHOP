@@ -91,7 +91,7 @@ export default function Newsletter() {
                                     </button>
                                 </div>
                                 <p className="text-center text-[11px] leading-relaxed text-[#8d9388] sm:text-left">
-                                    <a href="/politica-de-privacidad" className="underline underline-offset-2 hover:text-[#11110f]">Consultá nuestra política de privacidad.</a> Desuscribite cuando quieras.
+                                    <a href="/politica-de-privacidad" className="underline underline-offset-2 hover:text-[#11110f]">Consultá nuestra política de privacidad.</a> La información sobre suscripción está en revisión.
                                 </p>
                             </form>
                         </div>
