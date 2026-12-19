@@ -27,6 +27,7 @@ export default function CheckoutProgress({ currentStep }: CheckoutProgressProps)
                                 {currentStep > step.num ? '✓' : step.num}
                             </div>
                             <span
+                                aria-current={currentStep === step.num ? "step" : undefined}
                                 className={`mt-2 text-xs font-semibold transition-colors ${currentStep >= step.num ? 'text-blue-600' : 'text-gray-400'
                                     }`}
                             >
