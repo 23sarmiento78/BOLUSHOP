@@ -53,7 +53,7 @@ export default function TerminosPage() {
 
                             <div className="bg-gray-50 p-8 rounded-3xl h-fit border border-gray-100">
                                 <p className="font-bold text-gray-900 mb-4">¿Tenés dudas?</p>
-                                <p className="text-sm text-gray-500 mb-6 font-medium">Si necesitás una aclaración sobre nuestros términos, estamos para ayudarte.</p>
+                                <p className="text-sm text-gray-500 mb-6 font-medium">Podés enviar una consulta desde la página de contacto.</p>
                                 <a href="/contacto" className="block text-center py-4 bg-black text-white rounded-2xl font-black text-xs uppercase tracking-widest hover:scale-105 transition-all">Contactanos</a>
                             </div>
                         </div>
