@@ -23,11 +23,11 @@ export default async function BlogPage() {
             <main className="min-h-screen bg-[#f4f4ed]">
                 <section className="hero-mesh text-white py-16 md:py-20">
                     <div className="container-shop">
-                        <div className="flex items-center gap-2 mb-4 text-xs text-white/70">
+                        <nav aria-label="Ruta de navegación" className="flex items-center gap-2 mb-4 text-xs text-white/70">
                             <Link href="/" className="hover:text-white">Inicio</Link>
-                            <ChevronRight size={14} />
-                            <span>Blog</span>
-                        </div>
+                            <ChevronRight size={14} aria-hidden="true" />
+                            <span aria-current="page">Blog</span>
+                        </nav>
                         <h1 className="text-4xl font-semibold tracking-tight md:text-5xl" style={{ fontFamily: "var(--font-display)" }}>Guías y recomendaciones</h1>
                         <p className="max-w-3xl text-sm md:text-base text-white/80">
                             Consejos de compra, reviews y listas de regalos para cada ocasión.
