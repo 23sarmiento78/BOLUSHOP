@@ -23,16 +23,20 @@ export default function CookieConsent() {
     if (!isVisible) return null;
 
     return (
-        <div className="fixed bottom-4 left-4 right-4 z-[100] animate-in slide-in-from-bottom-10 fade-in duration-700 sm:bottom-6 sm:left-auto sm:right-6 sm:max-w-sm">
+        <div
+            role="region"
+            aria-label="Aviso de privacidad y cookies"
+            className="fixed bottom-4 left-4 right-4 z-[100] animate-in slide-in-from-bottom-10 fade-in duration-700 sm:bottom-6 sm:left-auto sm:right-6 sm:max-w-sm"
+        >
             <div className="group relative overflow-hidden rounded-[1.5rem] border border-[#deded4] bg-white p-5 shadow-[0_20px_50px_rgba(0,0,0,0.15)] md:p-6">
                 <div className="absolute top-0 right-0 p-8 opacity-5 -rotate-12 group-hover:rotate-0 transition-transform">
-                    <Cookie size={100} />
+                    <Cookie size={100} aria-hidden="true" />
                 </div>
 
                 <div className="relative z-10">
                     <div className="flex items-center gap-3 mb-4">
                         <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#fff0ea] text-[#c8f31d]">
-                            <Cookie size={20} />
+                            <Cookie size={20} aria-hidden="true" />
                         </div>
                         <h4 className="text-lg font-semibold tracking-tight text-[#11110f]" style={{ fontFamily: "var(--font-display)" }}>Privacidad y Cookies</h4>
                     </div>
