@@ -41,7 +41,7 @@ export default function GarantiasPage() {
                     </p>
                     <Link href="/contacto" className="btn btn-primary inline-flex items-center gap-2 mt-5">
                         <Mail size={16} aria-hidden="true" />
-                        Consultar por email
+                        Ver contacto
                     </Link>
                 </div>
             </section>
