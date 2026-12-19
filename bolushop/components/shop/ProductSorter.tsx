@@ -15,8 +15,9 @@ export default function ProductSorter() {
 
     return (
         <div className="flex items-center gap-2 bg-white rounded-xl px-4 py-2 shadow-sm border border-gray-100">
-            <span className="text-sm font-bold text-gray-500">Ordenar por:</span>
+            <label htmlFor="product-sort" className="text-sm font-bold text-gray-500">Ordenar por:</label>
             <select
+                id="product-sort"
                 value={currentSort}
                 onChange={handleSortChange}
                 className="bg-transparent font-bold text-gray-900 outline-none cursor-pointer text-sm"
