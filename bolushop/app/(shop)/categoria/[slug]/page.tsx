@@ -128,7 +128,7 @@ export default async function CategoryPage({ params }: Props) {
                             </p>
                         )}
                         <p className="mt-4 text-sm text-white/50">
-                            {categoryProducts.length} producto{categoryProducts.length !== 1 ? "s" : ""} disponible{categoryProducts.length !== 1 ? "s" : ""}
+                            {categoryProducts.length} producto{categoryProducts.length !== 1 ? "s" : ""} listado{categoryProducts.length !== 1 ? "s" : ""}
                         </p>
                     </div>
                 </section>
