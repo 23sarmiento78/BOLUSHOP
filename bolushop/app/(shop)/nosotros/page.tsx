@@ -13,11 +13,11 @@ export default function NosotrosPage() {
         <main className="min-h-screen bg-[#f4f4ed]">
             <section className="bg-gradient-to-br from-[#11110f] to-[#302f28] text-white py-10 md:py-14 px-4 md:px-6">
                 <div className="max-w-7xl mx-auto">
-                    <div className="flex items-center gap-2 mb-4 text-xs text-white/70">
+                    <nav aria-label="Ruta de navegación" className="flex items-center gap-2 mb-4 text-xs text-white/70">
                         <Link href="/" className="hover:text-white">Inicio</Link>
                         <ChevronRight size={14} aria-hidden="true" />
-                        <span>Nosotros</span>
-                    </div>
+                        <span aria-current="page">Nosotros</span>
+                    </nav>
                     <h1 className="text-3xl md:text-5xl font-black mb-3">Sobre nosotros</h1>
                     <p className="max-w-3xl text-sm md:text-base text-white/75">
                         La información de BoluShop está en revisión.
