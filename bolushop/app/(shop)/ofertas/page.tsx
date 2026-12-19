@@ -32,7 +32,7 @@ export default async function OfertasPage() {
                     </div>
                     <h1 className="text-4xl font-semibold tracking-tight md:text-5xl" style={{ fontFamily: "var(--font-display)" }}>Ofertas y descuentos</h1>
                     <p className="max-w-3xl text-sm md:text-base text-white/80">
-                        Selecciones curadas para cada estilo y ocasión, con descuentos definidos en cada colección.
+                        Consultá la información disponible de cada colección. Las condiciones comerciales están en revisión.
                     </p>
                 </div>
             </section>
@@ -70,7 +70,7 @@ export default async function OfertasPage() {
                                                         WebkitBoxOrient: "vertical",
                                                     }}
                                                 >
-                                                    {coll.description || "Selección exclusiva con descuento especial."}
+                                                    {coll.description || "Información de esta colección en revisión."}
                                                 </p>
                                             </div>
                                         </div>
