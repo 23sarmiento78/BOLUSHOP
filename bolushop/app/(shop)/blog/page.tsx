@@ -36,16 +36,11 @@ export default async function BlogPage() {
                 </section>
 
                 <section className="container-shop py-12 md:py-16">
-                    <div className="flex flex-wrap gap-3 mb-8">
-                        <span className="inline-flex items-center rounded-full bg-[#11110f] px-4 py-2 text-[10px] font-semibold uppercase tracking-[0.35em] text-white">
-                            Todos
-                        </span>
-                        {categories.map(category => (
-                            <span key={category} className="inline-flex items-center rounded-full bg-[#ecebfd] px-4 py-2 text-[10px] font-semibold uppercase tracking-[0.35em] text-[#185fa5]">
-                                {category}
-                            </span>
-                        ))}
-                    </div>
+                    {categories.length > 0 && (
+                        <p className="mb-8 text-sm text-[#6d726a]">
+                            <span className="font-semibold text-[#11110f]">Categorías:</span> {categories.join(" · ")}
+                        </p>
+                    )}
 
                     {featuredPost && (
                         <Link href={`/blog/${featuredPost.slug}`} className="group block mb-8">
