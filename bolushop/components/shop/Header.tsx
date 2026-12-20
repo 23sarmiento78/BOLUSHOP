@@ -77,7 +77,7 @@ export default function Header() {
                             {cartCount > 0 && <span>{cartCount}</span>}
                         </Link>
                         <button ref={menuButtonRef} type="button" className="new-menu-button" onClick={() => setMenuOpen((open) => !open)} aria-expanded={menuOpen} aria-controls="new-mobile-menu" aria-label={menuOpen ? "Cerrar menú" : "Abrir menú"}>
-                            {menuOpen ? <X size={21} /> : <Menu size={21} />}
+                            {menuOpen ? <X size={21} aria-hidden="true" /> : <Menu size={21} aria-hidden="true" />}
                         </button>
                     </div>
                 </div>
@@ -86,7 +86,7 @@ export default function Header() {
                 <div ref={menuDialogRef} id="new-mobile-menu" className="new-mobile-menu" role="dialog" aria-modal="true" aria-labelledby="new-mobile-menu-title">
                     <div className="new-mobile-menu-inner container-shop">
                         <p id="new-mobile-menu-title" className="new-mobile-kicker">Ayuda y seguimiento</p>
-                        {helpLinks.map((link) => <Link key={link.href} href={link.href}>{link.label}<ArrowUpRight size={18} /></Link>)}
+                        {helpLinks.map((link) => <Link key={link.href} href={link.href}>{link.label}<ArrowUpRight size={18} aria-hidden="true" /></Link>)}
                     </div>
                 </div>
             )}
