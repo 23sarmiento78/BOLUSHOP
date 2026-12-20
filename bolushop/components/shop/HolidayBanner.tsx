@@ -26,7 +26,7 @@ export default function HolidayBanner({
             }}
         >
             {/* Background Pattern */}
-            <div className="absolute inset-0 opacity-10">
+            <div aria-hidden="true" className="absolute inset-0 opacity-10">
                 {Array.from({ length: 10 }).map((_, i) => (
                     <span
                         key={i}
@@ -45,11 +45,11 @@ export default function HolidayBanner({
 
             <div className="relative z-10 flex flex-col md:flex-row items-center justify-center gap-4">
                 <div className="flex items-center gap-3">
-                    <span className="text-2xl">{icon}</span>
+                    <span aria-hidden="true" className="text-2xl">{icon}</span>
                     <p className="text-white font-bold text-sm md:text-base">
                         {message}
                     </p>
-                    <span className="text-2xl">{icon}</span>
+                    <span aria-hidden="true" className="text-2xl">{icon}</span>
                 </div>
 
                 {showCTA && (
