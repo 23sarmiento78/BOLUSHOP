@@ -42,7 +42,7 @@ export default async function BuscarPage({ searchParams }: Props) {
                     </div>
                 ) : (
                     <div className="rounded-[2rem] border border-dashed border-[#deded4] bg-white px-6 py-16 text-center shadow-sm md:px-12">
-                        <div className="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-[#fff0ea] text-[#526500]"><Search size={24} /></div>
+                        <div className="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-[#fff0ea] text-[#526500]"><Search size={24} aria-hidden="true" /></div>
                         <h2 className="text-2xl font-semibold text-[#11110f]" style={{ fontFamily: "var(--font-display)" }}>
                             {query ? "No encontramos ese producto" : "¿Qué estás buscando?"}
                         </h2>
@@ -50,7 +50,7 @@ export default async function BuscarPage({ searchParams }: Props) {
                             {query ? `No hay productos que coincidan con “${query}”. Probá con otros términos o explorá el catálogo.` : "Escribí una búsqueda desde el encabezado para encontrar productos rápidamente."}
                         </p>
                         <Link href="/productos" className="btn btn-primary mt-8">
-                            Ver catálogo <ArrowRight size={16} />
+                            Ver catálogo <ArrowRight size={16} aria-hidden="true" />
                         </Link>
                     </div>
                 )}
