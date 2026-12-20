@@ -109,10 +109,10 @@ export default async function CategoryPage({ params }: Props) {
                     <div className="container-shop">
                         <nav aria-label="Breadcrumb" className="flex items-center gap-2 mb-6 text-xs text-white/60">
                             <Link href="/" className="hover:text-white transition-colors">Inicio</Link>
-                            <ChevronRight size={12} className="text-white/30" />
+                            <ChevronRight size={12} className="text-white/30" aria-hidden="true" />
                             <Link href="/productos" className="hover:text-white transition-colors">Productos</Link>
-                            <ChevronRight size={12} className="text-white/30" />
-                            <span className="text-white/90">{category.name}</span>
+                            <ChevronRight size={12} className="text-white/30" aria-hidden="true" />
+                            <span className="text-white/90" aria-current="page">{category.name}</span>
                         </nav>
 
                         <p className="text-xs uppercase tracking-[0.3em] text-[#d7d9cf] mb-3">Categoría</p>
