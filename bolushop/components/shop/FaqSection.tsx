@@ -29,6 +29,7 @@ export default function FaqSection({
                         <summary className="flex items-center justify-between gap-4 cursor-pointer list-none px-5 py-4 text-sm font-semibold text-[#11110f]">
                             {item.question}
                             <ChevronDown
+                                aria-hidden="true"
                                 size={16}
                                 className="text-[#8d9388] shrink-0 transition-transform group-open:rotate-180"
                             />
