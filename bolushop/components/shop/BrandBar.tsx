@@ -8,7 +8,7 @@ export default function BrandBar() {
       <nav aria-label="Ayuda y seguimiento" className="flex items-center gap-4">
         <Link href="/rastreo">Seguir pedido</Link>
         <Link href="/contacto">Contacto</Link>
-        <Link href="/carrito" className="bs-cart-link"><ShoppingBag size={18}/> Carrito</Link>
+        <Link href="/carrito" className="bs-cart-link"><ShoppingBag size={18} aria-hidden="true" /> Carrito</Link>
       </nav>
     </header>
   );
