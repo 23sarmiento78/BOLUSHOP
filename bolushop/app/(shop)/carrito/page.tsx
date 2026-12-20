@@ -84,11 +84,11 @@ export default function CarritoPage() {
                 {/* Page Header */}
                 <section className="hero-mesh text-white py-12 md:py-16">
                     <div className="container-shop">
-                        <div className="flex items-center gap-2 mb-4 text-xs text-gray-300">
+                        <nav aria-label="Ruta de navegación" className="flex items-center gap-2 mb-4 text-xs text-gray-300">
                             <Link href="/" className="hover:text-white">Inicio</Link>
-                            <ChevronRight size={14} />
-                            <span>Carrito</span>
-                        </div>
+                            <ChevronRight size={14} aria-hidden="true" />
+                            <span aria-current="page">Carrito</span>
+                        </nav>
                         <h1 className="text-3xl font-semibold tracking-tight md:text-4xl" style={{ fontFamily: "var(--font-display)" }}>Tu Carrito de Compras</h1>
                         <p className="text-sm md:text-base text-gray-300">
                             {cart.length} producto{cart.length !== 1 ? 's' : ''} en tu carrito
