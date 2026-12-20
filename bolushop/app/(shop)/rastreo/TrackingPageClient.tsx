@@ -80,7 +80,7 @@ export default function TrackingPageClient() {
                 </form>
 
                 {error && (
-                    <div className="bg-red-50 text-red-600 p-4 rounded-xl text-center mb-6 font-medium border border-red-100">
+                    <div role="alert" className="bg-red-50 text-red-600 p-4 rounded-xl text-center mb-6 font-medium border border-red-100">
                         {error}
                     </div>
                 )}
