@@ -26,7 +26,7 @@ export default function Footer() {
                         </div>
                     </div>
 
-                    <div className="lg:col-span-2">
+                    <nav aria-label="Tienda" className="lg:col-span-2">
                         <h4 className="text-xs font-bold uppercase tracking-widest text-white/55 mb-5">Tienda</h4>
                         <ul className="space-y-3 text-sm text-white/60">
                             {[
@@ -39,9 +39,9 @@ export default function Footer() {
                                 </li>
                             ))}
                         </ul>
-                    </div>
+                    </nav>
 
-                    <div className="lg:col-span-2">
+                    <nav aria-label="Ayuda" className="lg:col-span-2">
                         <h4 className="text-xs font-bold uppercase tracking-widest text-white/55 mb-5">Ayuda</h4>
                         <ul className="space-y-3 text-sm text-white/60">
                             {[
@@ -55,7 +55,7 @@ export default function Footer() {
                                 </li>
                             ))}
                         </ul>
-                    </div>
+                    </nav>
 
                     <div className="lg:col-span-3">
                         <h4 className="text-xs font-bold uppercase tracking-widest text-white/55 mb-5">Contacto</h4>
