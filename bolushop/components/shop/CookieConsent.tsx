@@ -50,7 +50,7 @@ export default function CookieConsent() {
                             onClick={handleAccept}
                             className="flex-1 rounded-xl bg-[#11110f] py-3 text-[10px] font-bold uppercase tracking-widest text-white transition-all hover:bg-[#25251f] active:scale-95"
                         >
-                            Aceptar Todo
+                            Aceptar
                         </button>
                         <button
                             onClick={() => setIsVisible(false)}
