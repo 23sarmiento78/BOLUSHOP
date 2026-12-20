@@ -20,7 +20,7 @@ export default function GuiasPage() {
                 <section className="hero-mesh text-white py-10 md:py-14">
                     <div className="container-shop text-center">
                         <div className="w-16 h-16 bg-white/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
-                            <BookOpen size={28} />
+                            <BookOpen size={28} aria-hidden="true" />
                         </div>
                         <h1
                             className="text-3xl md:text-5xl font-semibold leading-tight mb-4"
@@ -38,7 +38,7 @@ export default function GuiasPage() {
                     <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
                         <div className="card p-6 md:p-8">
                             <div className="w-12 h-12 bg-[#fff4ee] rounded-xl flex items-center justify-center mb-5">
-                                <ShoppingBag size={22} className="text-[#526500]" />
+                                <ShoppingBag size={22} className="text-[#526500]" aria-hidden="true" />
                             </div>
                             <h2 className="text-xl font-semibold text-[#11110f] mb-4" style={{ fontFamily: "var(--font-display)" }}>
                                 Antes de comprar
@@ -49,7 +49,7 @@ export default function GuiasPage() {
                                 <li>Para confirmar disponibilidad o condiciones, escribinos desde Contacto.</li>
                             </ol>
                             <Link href="/productos" className="inline-flex items-center gap-2 mt-6 text-sm font-semibold text-[#526500] hover:gap-3 transition-all">
-                                Ir a la tienda <ArrowRight size={14} />
+                                Ir a la tienda <ArrowRight size={14} aria-hidden="true" />
                             </Link>
                         </div>
 
@@ -64,7 +64,7 @@ export default function GuiasPage() {
                                 </p>
                             </div>
                             <Link href="/garantias" className="inline-flex items-center gap-2 mt-6 text-sm font-semibold text-[#526500] hover:gap-3 transition-all">
-                                Ver garantías y devoluciones <ArrowRight size={14} />
+                                Ver garantías y devoluciones <ArrowRight size={14} aria-hidden="true" />
                             </Link>
                         </div>
                     </div>
