@@ -24,13 +24,13 @@ export default function Breadcrumbs({ items }: Props) {
             <nav aria-label="Breadcrumb" className="flex items-center gap-1.5 text-xs text-white/60">
                 {items.map((item, index) => (
                     <span key={index} className="flex items-center gap-1.5">
-                        {index > 0 && <ChevronRight size={12} className="text-white/30" />}
+                        {index > 0 && <ChevronRight size={12} className="text-white/30" aria-hidden="true" />}
                         {item.href ? (
                             <Link href={item.href} className="hover:text-white transition-colors">
                                 {item.label}
                             </Link>
                         ) : (
-                            <span className="text-white/90">{item.label}</span>
+                            <span aria-current={index === items.length - 1 ? "page" : undefined} className="text-white/90">{item.label}</span>
                         )}
                     </span>
                 ))}
