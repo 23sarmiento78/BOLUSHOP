@@ -102,7 +102,7 @@ export default function TrackingPageClient() {
                             {/* Status Steps */}
                             {currentStep === -1 ? (
                                 <div className="bg-red-50 border-2 border-red-100 rounded-3xl p-8 text-center mb-12 animate-in zoom-in duration-500">
-                                    <div className="text-6xl mb-4">🚫</div>
+                                    <div aria-hidden="true" className="text-6xl mb-4">🚫</div>
                                     <h3 className="text-2xl font-black text-red-600 mb-2 uppercase tracking-tight">Pedido Cancelado</h3>
                                     <p className="text-red-500 font-medium">Esta orden ha sido cancelada. Si creés que es un error, por favor contactanos.</p>
                                 </div>
@@ -122,7 +122,7 @@ export default function TrackingPageClient() {
                                             { label: 'Entregado', icon: '✨', step: 4 }
                                         ].map((s) => (
                                             <div key={s.step} className="flex flex-col items-center gap-3">
-                                                <div className={`w-10 h-10 md:w-12 md:h-12 rounded-full flex items-center justify-center text-lg md:text-xl z-10 transition-all duration-700 ${currentStep >= s.step
+                                                <div aria-hidden="true" className={`w-10 h-10 md:w-12 md:h-12 rounded-full flex items-center justify-center text-lg md:text-xl z-10 transition-all duration-700 ${currentStep >= s.step
                                                     ? 'bg-green-700 text-white shadow-xl shadow-green-700/30 scale-110'
                                                     : 'bg-white border-2 border-gray-100 text-[#8d9388]'
                                                     }`}>
@@ -175,7 +175,7 @@ export default function TrackingPageClient() {
                                     rel="noopener noreferrer"
                                     className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-green-700 text-white rounded-xl font-bold uppercase tracking-widest hover:bg-green-800 transition-colors shadow-lg shadow-green-500/30 mx-auto"
                                 >
-                                    <span className="text-xl">📱</span>
+                                    <span aria-hidden="true" className="text-xl">📱</span>
                                     Consultar estado por WhatsApp
                                 </a>
                                 <Link href="/contacto" className="text-sm text-[#6d726a] hover:text-[#526500] underline">
