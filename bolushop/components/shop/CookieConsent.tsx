@@ -57,7 +57,7 @@ export default function CookieConsent() {
                             className="rounded-xl bg-[#f5f3f0] px-4 text-[#6d726a] transition-colors hover:bg-[#deded4]"
                             aria-label="Cerrar aviso de cookies"
                         >
-                            <X size={20} />
+                            <X size={20} aria-hidden="true" />
                         </button>
                     </div>
                 </div>
