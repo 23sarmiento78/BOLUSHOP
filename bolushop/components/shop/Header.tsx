@@ -73,7 +73,7 @@ export default function Header() {
                     </nav>
                     <div className="new-header-actions">
                         <Link href="/carrito" className="new-cart-button" aria-label={`Carrito${cartCount ? `, ${cartCount} productos` : ""}`}>
-                            <ShoppingCart size={19} />
+                            <ShoppingCart size={19} aria-hidden="true" />
                             {cartCount > 0 && <span>{cartCount}</span>}
                         </Link>
                         <button ref={menuButtonRef} type="button" className="new-menu-button" onClick={() => setMenuOpen((open) => !open)} aria-expanded={menuOpen} aria-controls="new-mobile-menu" aria-label={menuOpen ? "Cerrar menú" : "Abrir menú"}>
