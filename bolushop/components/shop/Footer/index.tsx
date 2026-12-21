@@ -22,7 +22,7 @@ export default function Footer() {
                             Estamos revisando la disponibilidad y la información del catálogo.
                         </p>
                         <div className="flex gap-3">
-                            <a href="mailto:23sarmiento@gmail.com" aria-label="Escribir a BoluShop por email" className="w-10 h-10 bg-white/8 rounded-xl flex items-center justify-center hover:bg-[#c8f31d] transition-colors"><Mail size={18} /></a>
+                            <a href="mailto:23sarmiento@gmail.com" aria-label="Escribir a BoluShop por email" className="w-10 h-10 bg-white/8 rounded-xl flex items-center justify-center hover:bg-[#c8f31d] transition-colors"><Mail size={18} aria-hidden="true" /></a>
                         </div>
                     </div>
 
