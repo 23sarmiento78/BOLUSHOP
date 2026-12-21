@@ -48,7 +48,7 @@ export default function HolidayCountdown({ holiday }: CountdownProps) {
                 }}
             >
                 <div className="flex items-center gap-4">
-                    <span className="text-4xl animate-bounce">{holiday.icon}</span>
+                    <span aria-hidden="true" className="text-4xl animate-bounce">{holiday.icon}</span>
                     <div>
                         <h3 className="text-white font-black uppercase tracking-widest text-sm opacity-90">
                             Tiempo Restante para
