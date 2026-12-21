@@ -77,11 +77,11 @@ export default function NewsletterForm() {
                             "Enviando..."
                         ) : status === "success" ? (
                             <>
-                                <CheckCircle2 size={16} /> ¡Listo!
+                                <CheckCircle2 size={16} aria-hidden="true" /> ¡Listo!
                             </>
                         ) : (
                             <>
-                                Unirme <ArrowRight size={16} />
+                                Unirme <ArrowRight size={16} aria-hidden="true" />
                             </>
                         )}
                     </button>
