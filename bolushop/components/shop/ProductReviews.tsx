@@ -149,6 +149,7 @@ export default function ProductReviews({ productId }: Props) {
                                         key={num}
                                         type="button"
                                         aria-label={`${num} estrella${num === 1 ? "" : "s"}`}
+                                        aria-pressed={num === newReview.rating}
                                         onClick={() => setNewReview({ ...newReview, rating: num })}
                                         className={`transition-colors ${num <= newReview.rating ? 'text-[#bca7ff]' : 'text-[#deded4]'}`}
                                     >
