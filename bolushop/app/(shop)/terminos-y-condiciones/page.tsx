@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ChevronRight } from "lucide-react";
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata = buildPageMetadata({
@@ -11,6 +12,11 @@ export default function TerminosPage() {
     return (
         <>            <main className="min-h-screen bg-white pt-32 pb-24">
                 <div className="container mx-auto px-6">
+                    <nav aria-label="Ruta de navegación" className="mb-8 flex items-center gap-2 text-xs text-gray-500">
+                        <Link href="/" className="hover:text-gray-900">Inicio</Link>
+                        <ChevronRight size={14} aria-hidden="true" />
+                        <span aria-current="page">Términos y Condiciones</span>
+                    </nav>
                     <div className="max-w-4xl mx-auto">
                         <h1 className="text-4xl md:text-6xl font-black text-gray-900 mb-12 tracking-tighter">Términos y Condiciones</h1>
 

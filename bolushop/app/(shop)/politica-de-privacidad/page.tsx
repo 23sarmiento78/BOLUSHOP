@@ -1,3 +1,5 @@
+import Link from "next/link";
+import { ChevronRight } from "lucide-react";
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata = buildPageMetadata({
@@ -10,6 +12,11 @@ export default function PrivacidadPage() {
     return (
         <>            <main className="min-h-screen bg-gray-50 pt-32 pb-24">
                 <div className="container mx-auto px-6">
+                    <nav aria-label="Ruta de navegación" className="mb-8 flex items-center gap-2 text-xs text-gray-500">
+                        <Link href="/" className="hover:text-gray-900">Inicio</Link>
+                        <ChevronRight size={14} aria-hidden="true" />
+                        <span aria-current="page">Política de Privacidad</span>
+                    </nav>
                     <div className="max-w-3xl mx-auto bg-white p-12 md:p-20 rounded-[3rem] shadow-xl shadow-gray-200/50 border border-gray-100">
                         <h1 className="text-4xl font-black text-gray-900 mb-8 tracking-tight">Política de Privacidad</h1>
                         <div className="prose prose-gray max-w-none space-y-6 text-gray-600">
