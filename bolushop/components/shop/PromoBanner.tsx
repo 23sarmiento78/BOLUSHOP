@@ -27,8 +27,8 @@ export default function PromoBanner() {
             <div className="container-shop new-promo-inner">
                 <span className="new-promo-dot" aria-hidden="true" />
                 <span className="new-promo-message">{MESSAGES[index]}</span>
-                <Link href="/ofertas" className="new-promo-link">Ver ofertas <ArrowUpRight size={14} /></Link>
-                <button type="button" onClick={() => setHidden(true)} aria-label="Cerrar anuncio" className="new-promo-close"><X size={15} /></button>
+                <Link href="/ofertas" className="new-promo-link">Ver ofertas <ArrowUpRight size={14} aria-hidden="true" /></Link>
+                <button type="button" onClick={() => setHidden(true)} aria-label="Cerrar anuncio" className="new-promo-close"><X size={15} aria-hidden="true" /></button>
             </div>
         </div>
     );
