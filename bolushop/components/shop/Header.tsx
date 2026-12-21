@@ -69,7 +69,7 @@ export default function Header() {
                         <span className="new-brand-word">Bolu<span>Shop</span></span>
                     </Link>
                     <nav className="new-header-nav" aria-label="Ayuda y seguimiento">
-                        {helpLinks.map((link) => <Link key={link.href} href={link.href} className={pathname === link.href ? "is-active" : ""}>{link.label}</Link>)}
+                        {helpLinks.map((link) => <Link key={link.href} href={link.href} className={pathname === link.href ? "is-active" : ""} aria-current={pathname === link.href ? "page" : undefined}>{link.label}</Link>)}
                     </nav>
                     <div className="new-header-actions">
                         <Link href="/carrito" className="new-cart-button" aria-label={`Carrito${cartCount ? `, ${cartCount} productos` : ""}`}>
@@ -86,7 +86,7 @@ export default function Header() {
                 <div ref={menuDialogRef} id="new-mobile-menu" className="new-mobile-menu" role="dialog" aria-modal="true" aria-labelledby="new-mobile-menu-title">
                     <div className="new-mobile-menu-inner container-shop">
                         <p id="new-mobile-menu-title" className="new-mobile-kicker">Ayuda y seguimiento</p>
-                        {helpLinks.map((link) => <Link key={link.href} href={link.href}>{link.label}<ArrowUpRight size={18} aria-hidden="true" /></Link>)}
+                        {helpLinks.map((link) => <Link key={link.href} href={link.href} aria-current={pathname === link.href ? "page" : undefined}>{link.label}<ArrowUpRight size={18} aria-hidden="true" /></Link>)}
                     </div>
                 </div>
             )}
