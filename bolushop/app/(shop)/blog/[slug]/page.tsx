@@ -5,7 +5,7 @@ import JsonLd from "@/components/shop/JsonLd";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Calendar, ArrowLeft, Share2, ShoppingBag, Clock, Instagram, Facebook } from "lucide-react";
+import { Calendar, ArrowLeft, Share2, ShoppingBag, Clock, Instagram } from "lucide-react";
 import Logo from "@/components/shop/Logo";
 import { transformImageUrl } from "@/lib/images";
 import Script from "next/script";
@@ -190,9 +190,6 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                                     <div className="flex justify-center md:justify-start gap-4">
                                         <a href="https://instagram.com/bolushop.arg" target="_blank" className="w-10 h-10 bg-white rounded-2xl flex items-center justify-center text-gray-400 hover:bg-black hover:text-white transition-all shadow-sm border border-gray-100">
                                             <Instagram size={18} />
-                                        </a>
-                                        <a href="#" className="w-10 h-10 bg-white rounded-2xl flex items-center justify-center text-gray-400 hover:bg-black hover:text-white transition-all shadow-sm border border-gray-100">
-                                            <Facebook size={18} />
                                         </a>
                                     </div>
                                 </div>
