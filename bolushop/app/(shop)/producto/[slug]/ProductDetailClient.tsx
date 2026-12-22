@@ -186,15 +186,15 @@ export default function ProductDetailClient({ product, relatedProducts, reviews,
                                 <div className="flex items-center gap-3 mb-6">
                                     <div className="rounded-3xl bg-[#ecebfd] p-3 text-[#185fa5]" aria-hidden="true"><Truck size={20} /></div>
                                     <div>
-                                        <h3 className="text-lg font-bold text-[#11110f]">Envío rápido y seguro</h3>
+                                        <h3 className="text-lg font-bold text-[#11110f]">Información de envío</h3>
                                         <p className="text-sm text-[#6d726a]">Los plazos y el costo se calculan según tu zona durante la compra.</p>
                                     </div>
                                 </div>
                                 <div className="flex items-center gap-3">
                                     <div className="rounded-3xl bg-[#ecfdf5] p-3 text-[#10b981]" aria-hidden="true"><ShieldCheck size={20} /></div>
                                     <div>
-                                        <h3 className="text-lg font-bold text-[#11110f]">Atención postventa</h3>
-                                        <p className="text-sm text-[#6d726a]">Estamos disponibles para ayudarte con tu compra y resolver cualquier consulta.</p>
+                                        <h3 className="text-lg font-bold text-[#11110f]">Consultas sobre tu compra</h3>
+                                        <Link href="/contacto" className="text-sm text-[#6d726a] underline hover:text-[#526500]">Escribinos desde Contacto si tenés una consulta.</Link>
                                     </div>
                                 </div>
                             </div>
