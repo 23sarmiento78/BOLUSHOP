@@ -12,7 +12,7 @@ export default function WhatsAppButton() {
             href={whatsappUrl}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Contactar a BoluShop por WhatsApp"
+            aria-label="Contactar a BoluShop por WhatsApp (se abre en una pestaña nueva)"
             className="fixed bottom-8 right-8 z-50 bg-green-500 text-white p-4 rounded-full shadow-2xl hover:scale-110 active:scale-95 transition-all group flex items-center gap-2 overflow-hidden max-w-[60px] hover:max-w-[200px] duration-500"
         >
             <MessageCircle size={28} className="shrink-0" aria-hidden="true" />
