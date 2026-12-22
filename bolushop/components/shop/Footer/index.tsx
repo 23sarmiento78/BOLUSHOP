@@ -61,7 +61,7 @@ export default function Footer() {
                         <h4 className="text-xs font-bold uppercase tracking-widest text-white/55 mb-5">Contacto</h4>
                         <div className="space-y-3 text-sm text-white/60">
                             <div className="flex gap-2.5">
-                                <Mail size={15} className="flex-shrink-0 mt-0.5 text-[#c8f31d]" />
+                                <Mail size={15} aria-hidden="true" className="flex-shrink-0 mt-0.5 text-[#c8f31d]" />
                                 <a href="mailto:23sarmiento@gmail.com" className="hover:text-white transition-colors">23sarmiento@gmail.com</a>
                             </div>
                         </div>
