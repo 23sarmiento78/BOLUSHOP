@@ -100,9 +100,9 @@ export default function ProductReviews({ productId }: Props) {
                                                 </p>
                                             </div>
                                         </div>
-                                        <div className="flex text-[#bca7ff]">
+                                        <div role="img" aria-label={`Calificación: ${review.rating} de 5 estrellas`} className="flex text-[#bca7ff]">
                                             {[...Array(5)].map((_, i) => (
-                                                <Star key={i} size={14} fill={i < review.rating ? "currentColor" : "none"} />
+                                                <Star key={i} size={14} fill={i < review.rating ? "currentColor" : "none"} aria-hidden="true" />
                                             ))}
                                         </div>
                                     </div>
