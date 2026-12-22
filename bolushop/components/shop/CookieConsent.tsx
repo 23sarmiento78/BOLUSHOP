@@ -47,12 +47,14 @@ export default function CookieConsent() {
 
                     <div className="flex gap-3">
                         <button
+                            type="button"
                             onClick={handleAccept}
                             className="flex-1 rounded-xl bg-[#11110f] py-3 text-[10px] font-bold uppercase tracking-widest text-white transition-all hover:bg-[#25251f] active:scale-95"
                         >
                             Aceptar
                         </button>
                         <button
+                            type="button"
                             onClick={() => setIsVisible(false)}
                             className="rounded-xl bg-[#f5f3f0] px-4 text-[#6d726a] transition-colors hover:bg-[#deded4]"
                             aria-label="Cerrar aviso de cookies"
