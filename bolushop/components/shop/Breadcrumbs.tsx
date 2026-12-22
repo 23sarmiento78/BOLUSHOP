@@ -21,7 +21,7 @@ export default function Breadcrumbs({ items }: Props) {
     return (
         <>
             <JsonLd data={buildBreadcrumbJsonLd(jsonLdItems.filter((i) => i.path))} />
-            <nav aria-label="Breadcrumb" className="flex items-center gap-1.5 text-xs text-white/60">
+            <nav aria-label="Ruta de navegación" className="flex items-center gap-1.5 text-xs text-white/60">
                 {items.map((item, index) => (
                     <span key={index} className="flex items-center gap-1.5">
                         {index > 0 && <ChevronRight size={12} className="text-white/30" aria-hidden="true" />}
