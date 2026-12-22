@@ -33,7 +33,7 @@ export default function HeroLanding({ hero, addOn, reviews }: { hero: Product; a
 
     <section className="bs-proof bs-wrap" aria-labelledby="proof-title">
       <p className="bs-kicker">Opiniones</p><h2 id="proof-title">Lo que dicen quienes ya la probaron</h2>
-      {reviews.length ? <div className="bs-review-grid">{reviews.slice(0, 3).map((r) => <blockquote key={r.id}><div aria-label={`${r.rating} de 5 estrellas`}>{"★".repeat(Math.max(0, Math.min(5, r.rating)))}</div><p>“{r.comment}”</p><cite>{r.userName}</cite></blockquote>)}</div> : <p className="bs-missing">Todavía no hay reseñas verificadas para este producto. No mostramos testimonios inventados.</p>}
+      {reviews.length ? <div className="bs-review-grid">{reviews.slice(0, 3).map((r) => <blockquote key={r.id}><div role="img" aria-label={`${r.rating} de 5 estrellas`}>{"★".repeat(Math.max(0, Math.min(5, r.rating)))}</div><p>“{r.comment}”</p><cite>{r.userName}</cite></blockquote>)}</div> : <p className="bs-missing">Todavía no hay reseñas verificadas para este producto. No mostramos testimonios inventados.</p>}
     </section>
 
     <section className="bs-demo"><div className="bs-wrap bs-demo-grid"><div><p className="bs-kicker">La protagonista</p><h2>Un efecto visual que llama la atención.</h2><p>El diseño espejado crea una sensación de profundidad luminosa. Funciona con 3 pilas AAA (no incluidas), según la ficha actual del producto.</p></div><img src={image} alt={`Detalle de ${hero.name}`} loading="lazy" /></div></section>
