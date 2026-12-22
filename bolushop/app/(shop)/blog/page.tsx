@@ -71,7 +71,7 @@ export default async function BlogPage() {
                                             />
                                         </div>
                                     ) : (
-                                        <div className="h-full min-h-[280px] flex items-center justify-center text-4xl text-[#11110f]">
+                                        <div aria-hidden="true" className="h-full min-h-[280px] flex items-center justify-center text-4xl text-[#11110f]">
                                             📰
                                         </div>
                                     )}
@@ -97,7 +97,7 @@ export default async function BlogPage() {
                                                 className="object-cover group-hover:scale-105 transition-transform"
                                             />
                                         ) : (
-                                            <div className="w-full h-full bg-gradient-to-br from-[#ecebfd] to-[#dfddf5] flex items-center justify-center text-3xl">
+                                            <div aria-hidden="true" className="w-full h-full bg-gradient-to-br from-[#ecebfd] to-[#dfddf5] flex items-center justify-center text-3xl">
                                                 📰
                                             </div>
                                         )}
