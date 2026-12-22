@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { BookOpen, ShoppingBag, ArrowRight } from "lucide-react";
+import { BookOpen, ShoppingBag, ArrowRight, ChevronRight } from "lucide-react";
 import { buildPageMetadata, buildFaqJsonLd } from "@/lib/seo";
 import { SHOP_FAQ } from "@/lib/faqs";
 import FaqSection from "@/components/shop/FaqSection";
@@ -19,6 +19,11 @@ export default function GuiasPage() {
             <main className="min-h-screen bg-[#f4f4ed]">
                 <section className="hero-mesh text-white py-10 md:py-14">
                     <div className="container-shop text-center">
+                        <nav aria-label="Ruta de navegación" className="mb-6 flex items-center justify-center gap-2 text-xs text-white/60">
+                            <Link href="/" className="hover:text-white transition-colors">Inicio</Link>
+                            <ChevronRight size={12} className="text-white/30" aria-hidden="true" />
+                            <span aria-current="page" className="text-white/90">Ayuda y preguntas frecuentes</span>
+                        </nav>
                         <div className="w-16 h-16 bg-white/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
                             <BookOpen size={28} aria-hidden="true" />
                         </div>
