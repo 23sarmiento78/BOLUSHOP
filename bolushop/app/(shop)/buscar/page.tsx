@@ -6,7 +6,7 @@ import { ArrowRight, Search } from "lucide-react";
 
 export const metadata = buildPageMetadata({
     title: "Buscar productos",
-    description: "Encontrá regalos originales y accesorios para el hogar en BoluShop.",
+    description: "El catálogo de BoluShop está en revisión. Consultá por email sobre disponibilidad y condiciones actuales.",
     path: "/buscar",
     noIndex: true,
 });
