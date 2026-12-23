@@ -12,7 +12,7 @@ export default function Logo({ className = "", size = 40, variant = 'full' }: Lo
         <div className={`flex items-center gap-3 ${className}`}>
             <Image
                 src="/icon.png"
-                alt="BoluShop: Regalos Originales y Tecnología"
+                alt={variant === 'full' ? "" : "BoluShop"}
                 width={size}
                 height={size}
                 className="shadow-lg shadow-primary/20 transition-transform group-hover:rotate-6 rounded-xl"
