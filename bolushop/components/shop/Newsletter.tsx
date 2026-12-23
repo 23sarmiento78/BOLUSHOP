@@ -37,7 +37,7 @@ export default function Newsletter() {
                         {/* Texto */}
                         <div className="min-w-0">
                             <div className="mb-4 inline-flex items-center gap-2 rounded-full bg-[#fff8f0] px-3 py-1.5 text-[11px] font-bold uppercase tracking-wider text-[#526500]">
-                                <Sparkles size={13} />
+                                <Sparkles size={13} aria-hidden="true" />
                                 Novedades del catálogo
                             </div>
 
@@ -87,7 +87,7 @@ export default function Newsletter() {
                                         className="flex w-full shrink-0 items-center justify-center gap-2 rounded-xl bg-[#c8f31d] px-6 py-3.5 text-sm font-bold text-[#11110f] transition hover:bg-[#e85a28] disabled:opacity-60 sm:w-auto"
                                     >
                                         {isLoading ? "Enviando..." : "Suscribirme"}
-                                        {!isLoading && <ArrowRight size={16} />}
+                                        {!isLoading && <ArrowRight size={16} aria-hidden="true" />}
                                     </button>
                                 </div>
                                 <p className="text-center text-[11px] leading-relaxed text-[#8d9388] sm:text-left">
