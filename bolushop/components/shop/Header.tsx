@@ -64,7 +64,7 @@ export default function Header() {
         <>
             <header className="new-site-header">
                 <div className="container-shop new-header-main">
-                    <Link href="/" className="new-brand" aria-label="BoluShop, inicio">
+                    <Link href="/" className="new-brand" aria-label="BoluShop, inicio" aria-current={pathname === "/" ? "page" : undefined}>
                         <span className="new-brand-mark">B</span>
                         <span className="new-brand-word">Bolu<span>Shop</span></span>
                     </Link>
