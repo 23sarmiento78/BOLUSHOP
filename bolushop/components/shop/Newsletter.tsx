@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { subscribeToNewsletterAction } from "@/app/actions/shop";
 import { toast } from "sonner";
 import { Mail, ArrowRight, Sparkles } from "lucide-react";
@@ -91,7 +92,7 @@ export default function Newsletter() {
                                     </button>
                                 </div>
                                 <p className="text-center text-[11px] leading-relaxed text-[#8d9388] sm:text-left">
-                                    <a href="/politica-de-privacidad" className="underline underline-offset-2 hover:text-[#11110f]">Consultá nuestra política de privacidad.</a> La información sobre suscripción está en revisión.
+                                    <Link href="/politica-de-privacidad" className="underline underline-offset-2 hover:text-[#11110f]">Consultá nuestra política de privacidad.</Link> La información sobre suscripción está en revisión.
                                 </p>
                             </form>
                         </div>
