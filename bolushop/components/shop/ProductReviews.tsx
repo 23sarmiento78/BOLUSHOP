@@ -91,7 +91,7 @@ export default function ProductReviews({ productId }: Props) {
                                     <div className="flex justify-between items-start mb-4">
                                         <div className="flex items-center gap-3">
                                             <div className="w-10 h-10 bg-gray-50 rounded-full flex items-center justify-center text-[#8d9388]">
-                                                <User size={20} />
+                                                <User size={20} aria-hidden="true" />
                                             </div>
                                             <div>
                                                 <p className="font-black text-[#11110f] leading-none mb-1">{review.userName}</p>
@@ -153,7 +153,7 @@ export default function ProductReviews({ productId }: Props) {
                                         onClick={() => setNewReview({ ...newReview, rating: num })}
                                         className={`transition-colors ${num <= newReview.rating ? 'text-[#bca7ff]' : 'text-[#deded4]'}`}
                                     >
-                                        <Star fill={num <= newReview.rating ? "currentColor" : "none"} size={24} />
+                                        <Star fill={num <= newReview.rating ? "currentColor" : "none"} size={24} aria-hidden="true" />
                                     </button>
                                 ))}
                             </div>
@@ -178,7 +178,7 @@ export default function ProductReviews({ productId }: Props) {
                             className="w-full py-5 bg-[#11110f] text-white rounded-xl font-black uppercase tracking-widest text-sm hover:scale-105 transition-transform shadow-lg shadow-[#11110f]/15 flex items-center justify-center gap-3 disabled:opacity-50"
                         >
                             {isSubmitting ? "Enviando..." : "Publicar Comentario"}
-                            <Send size={18} />
+                            <Send size={18} aria-hidden="true" />
                         </button>
                     </form>
                 </div>
