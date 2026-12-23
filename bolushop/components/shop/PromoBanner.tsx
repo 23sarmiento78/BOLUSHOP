@@ -7,7 +7,7 @@ import { ArrowUpRight, X } from "lucide-react";
 const MESSAGES = [
     "Envíos según las condiciones vigentes",
     "Productos elegidos para tu casa",
-    "Pago online durante el checkout",
+    "El catálogo y sus condiciones están en revisión",
 ];
 
 export default function PromoBanner() {
