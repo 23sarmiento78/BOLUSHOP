@@ -26,7 +26,7 @@ export default function ProductCard({ product }: { product: Product }) {
         <article className="new-product-card">
             <Link href={`/producto/${product.slug}`} className="new-product-link">
                 <div className="new-product-image">
-                    <Image src={transformImageUrl(product.image)} alt={product.name} fill sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw" />
+                    <Image src={transformImageUrl(product.image)} alt="" fill sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw" />
                     <span className="new-product-tag">{product.category}</span>
                 </div>
                 <div className="new-product-info">
