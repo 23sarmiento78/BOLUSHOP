@@ -188,7 +188,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                                         Apasionados por la tecnología, las tendencias internacionales y la curaduría de productos únicos. Nuestro equipo recorre el mercado global para traerte solo lo que vale la pena tener.
                                     </p>
                                     <div className="flex justify-center md:justify-start gap-4">
-                                        <a href="https://instagram.com/bolushop.arg" target="_blank" className="w-10 h-10 bg-white rounded-2xl flex items-center justify-center text-gray-400 hover:bg-black hover:text-white transition-all shadow-sm border border-gray-100">
+                                        <a href="https://instagram.com/bolushop.arg" target="_blank" rel="noopener noreferrer" aria-label="Instagram de BoluShop (abre en una pestaña nueva)" className="w-10 h-10 bg-white rounded-2xl flex items-center justify-center text-gray-400 hover:bg-black hover:text-white transition-all shadow-sm border border-gray-100">
                                             <Instagram size={18} />
                                         </a>
                                     </div>
