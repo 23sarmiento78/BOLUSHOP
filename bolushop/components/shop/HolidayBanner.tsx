@@ -32,10 +32,10 @@ export default function HolidayBanner({
                         key={i}
                         className="absolute text-4xl animate-pulse"
                         style={{
-                            top: `${Math.random() * 100}%`,
-                            left: `${Math.random() * 100}%`,
-                            animationDuration: `${3 + Math.random() * 4}s`,
-                            animationDelay: `${Math.random() * 2}s`
+                            top: `${(i * 37) % 100}%`,
+                            left: `${(i * 61) % 100}%`,
+                            animationDuration: `${3 + (i % 4)}s`,
+                            animationDelay: `${i % 2}s`
                         }}
                     >
                         {icon}
