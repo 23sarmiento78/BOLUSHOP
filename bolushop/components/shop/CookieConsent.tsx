@@ -26,7 +26,7 @@ export default function CookieConsent() {
         <div
             role="region"
             aria-label="Aviso de privacidad y cookies"
-            className="fixed bottom-4 left-4 right-4 z-[100] animate-in slide-in-from-bottom-10 fade-in duration-700 sm:bottom-6 sm:left-auto sm:right-6 sm:max-w-sm"
+            className="fixed bottom-4 left-4 right-4 z-[100] animate-in slide-in-from-bottom-10 fade-in duration-700 motion-reduce:animate-none sm:bottom-6 sm:left-auto sm:right-6 sm:max-w-sm"
         >
             <div className="group relative overflow-hidden rounded-[1.5rem] border border-[#deded4] bg-white p-5 shadow-[0_20px_50px_rgba(0,0,0,0.15)] md:p-6">
                 <div className="absolute top-0 right-0 p-8 opacity-5 -rotate-12 group-hover:rotate-0 transition-transform">
