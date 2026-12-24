@@ -30,7 +30,7 @@ export default function HolidayBanner({
                 {Array.from({ length: 10 }).map((_, i) => (
                     <span
                         key={i}
-                        className="absolute text-4xl animate-pulse"
+                        className="absolute text-4xl animate-pulse motion-reduce:animate-none"
                         style={{
                             top: `${(i * 37) % 100}%`,
                             left: `${(i * 61) % 100}%`,
