@@ -172,7 +172,7 @@ export default async function CategoryPage({ params }: Props) {
                                 { icon: ShieldCheck, label: "Atención", desc: "Te ayudamos con tu compra" },
                             ].map(({ icon: Icon, label, desc }) => (
                                 <div key={label} className="flex items-center gap-3 p-4 rounded-2xl bg-[#f4f4ed] border border-[#deded4]">
-                                    <Icon size={20} className="text-[#c8f31d] shrink-0" />
+                                    <Icon size={20} aria-hidden="true" className="text-[#c8f31d] shrink-0" />
                                     <div>
                                         <p className="text-sm font-semibold text-[#11110f]">{label}</p>
                                         <p className="text-xs text-[#8d9388]">{desc}</p>
