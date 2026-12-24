@@ -86,7 +86,7 @@ export default function TrackingPageClient() {
                 )}
 
                 {order && (
-                    <div className="animate-in fade-in slide-in-from-bottom-4 duration-500">
+                    <div className="animate-in fade-in slide-in-from-bottom-4 duration-500 motion-reduce:animate-none">
                         <div className="border-t border-gray-100 pt-10">
                             <div className="flex flex-col sm:flex-row justify-between items-center sm:items-start mb-10 gap-6 text-center sm:text-left">
                                 <div>
@@ -101,7 +101,7 @@ export default function TrackingPageClient() {
 
                             {/* Status Steps */}
                             {currentStep === -1 ? (
-                                <div className="bg-red-50 border-2 border-red-100 rounded-3xl p-8 text-center mb-12 animate-in zoom-in duration-500">
+                                <div className="bg-red-50 border-2 border-red-100 rounded-3xl p-8 text-center mb-12 animate-in zoom-in duration-500 motion-reduce:animate-none">
                                     <div aria-hidden="true" className="text-6xl mb-4">🚫</div>
                                     <h3 className="text-2xl font-black text-red-600 mb-2 uppercase tracking-tight">Pedido Cancelado</h3>
                                     <p className="text-red-500 font-medium">Esta orden ha sido cancelada. Si creés que es un error, por favor contactanos.</p>
@@ -110,7 +110,7 @@ export default function TrackingPageClient() {
                                 <div className="relative mb-14 px-2 sm:px-4">
                                     <div className="absolute top-[20px] left-0 w-full h-1 bg-[#deded4] rounded-full" />
                                     <div
-                                        className="absolute top-[20px] left-0 h-1 bg-green-700 rounded-full transition-all duration-1000 ease-out"
+                                        className="absolute top-[20px] left-0 h-1 bg-green-700 rounded-full transition-all duration-1000 ease-out motion-reduce:transition-none"
                                         style={{ width: `${((currentStep - 1) / 3) * 100}%` }}
                                     />
 
@@ -122,7 +122,7 @@ export default function TrackingPageClient() {
                                             { label: 'Entregado', icon: '✨', step: 4 }
                                         ].map((s) => (
                                             <div key={s.step} className="flex flex-col items-center gap-3">
-                                                <div aria-hidden="true" className={`w-10 h-10 md:w-12 md:h-12 rounded-full flex items-center justify-center text-lg md:text-xl z-10 transition-all duration-700 ${currentStep >= s.step
+                                                <div aria-hidden="true" className={`w-10 h-10 md:w-12 md:h-12 rounded-full flex items-center justify-center text-lg md:text-xl z-10 transition-all duration-700 motion-reduce:transition-none ${currentStep >= s.step
                                                     ? 'bg-green-700 text-white shadow-xl shadow-green-700/30 scale-110'
                                                     : 'bg-white border-2 border-gray-100 text-[#8d9388]'
                                                     }`}>
