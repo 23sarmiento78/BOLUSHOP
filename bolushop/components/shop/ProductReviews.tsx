@@ -79,7 +79,7 @@ export default function ProductReviews({ productId }: Props) {
                     </h3>
 
                     {isLoading ? (
-                        <div className="space-y-4 animate-pulse">
+                        <div className="space-y-4 animate-pulse motion-reduce:animate-none">
                             {[1, 2, 3].map((i) => (
                                 <div key={i} className="h-24 rounded-2xl bg-[#f4f4ed]" />
                             ))}
