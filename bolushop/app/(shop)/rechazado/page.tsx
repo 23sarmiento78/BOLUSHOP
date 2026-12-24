@@ -61,7 +61,7 @@ export default function RechazadoPage() {
                     <Suspense fallback={
                         <div className="min-h-[40vh] flex items-center justify-center text-center">
                             <div>
-                                <div className="w-12 h-12 border-4 border-red-500 border-t-transparent rounded-full animate-spin mx-auto mb-4"></div>
+                                <div className="w-12 h-12 border-4 border-red-500 border-t-transparent rounded-full animate-spin motion-reduce:animate-none mx-auto mb-4"></div>
                                 <p className="text-xs font-bold uppercase tracking-widest text-[#6d726a]">Cargando...</p>
                             </div>
                         </div>
