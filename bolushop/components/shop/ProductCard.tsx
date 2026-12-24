@@ -34,7 +34,7 @@ export default function ProductCard({ product }: { product: Product }) {
                     <strong>${product.price.toLocaleString("es-AR")}</strong>
                 </div>
             </Link>
-            <button type="button" onClick={add} disabled={Boolean(product.isMlReferral && !product.mlAffiliateUrl)} aria-label={product.isMlReferral ? `Ver ${product.name} en Mercado Libre` : `${added ? "Agregado al carrito" : "Sumar al carrito"}: ${product.name}`} className="new-product-action">
+            <button type="button" onClick={add} disabled={Boolean(product.isMlReferral && !product.mlAffiliateUrl)} aria-label={product.isMlReferral ? `Ver ${product.name} en Mercado Libre (se abre en una pestaña nueva)` : `${added ? "Agregado al carrito" : "Sumar al carrito"}: ${product.name}`} className="new-product-action">
                 {product.isMlReferral ? <><ExternalLink size={15} aria-hidden="true" /> Ver en ML</> : <><ShoppingCart size={15} aria-hidden="true" /> {added ? "Agregado" : "Sumar"}</>}
             </button>
         </article>
