@@ -168,8 +168,8 @@ export default async function CategoryPage({ params }: Props) {
                         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-10 max-w-3xl">
                             {[
                                 { icon: Truck, label: "Envíos", desc: "Según tu zona" },
-                                { icon: CreditCard, label: "Pago online", desc: "Durante el checkout" },
-                                { icon: ShieldCheck, label: "Atención", desc: "Te ayudamos con tu compra" },
+                                { icon: CreditCard, label: "Condiciones", desc: "En revisión" },
+                                { icon: ShieldCheck, label: "Consultas", desc: "Contactanos para confirmar" },
                             ].map(({ icon: Icon, label, desc }) => (
                                 <div key={label} className="flex items-center gap-3 p-4 rounded-2xl bg-[#f4f4ed] border border-[#deded4]">
                                     <Icon size={20} aria-hidden="true" className="text-[#c8f31d] shrink-0" />
