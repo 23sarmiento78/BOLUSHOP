@@ -27,16 +27,6 @@ export default function ProductDetailClient({ product, relatedProducts, reviews,
     }, []);
     const [activeImage, setActiveImage] = useState(imageSources[0]);
 
-    const getImageAlt = (index: number) => {
-        if (index === 0) return `${product.name} - vista frontal`;
-        if (index === 1) return `${product.name} - vista lateral`;
-        if (index === 2) return `${product.name} - detalle`;
-        return `${product.name} - vista adicional ${index + 1}`;
-    };
-
-    const activeImageIndex = imageSources.findIndex((img) => img === activeImage);
-    const activeImageAlt = getImageAlt(activeImageIndex === -1 ? 0 : activeImageIndex);
-
     const handleAddToCart = () => {
         if (product.stock <= 0) return;
         setIsAdding(true);
@@ -87,7 +77,7 @@ export default function ProductDetailClient({ product, relatedProducts, reviews,
                                         <div className="relative w-full overflow-hidden rounded-[2rem] bg-white shadow-card aspect-[4/3] max-h-[520px] md:max-h-[560px]">
                                             <Image
                                                 src={transformImageUrl(activeImage)}
-                                                alt={activeImageAlt}
+                                                alt={product.name}
                                                 fill
                                                 className="object-contain p-4"
                                                 priority
@@ -106,7 +96,7 @@ export default function ProductDetailClient({ product, relatedProducts, reviews,
                                                         aria-pressed={activeImage === img}
                                                         className={`relative rounded-2xl overflow-hidden h-20 aspect-square border transition ${activeImage === img ? 'border-[#11110f] shadow-lg shadow-[#11110f]/10' : 'border-[#deded4]'}`}
                                                     >
-                                                        <Image src={transformImageUrl(img)} alt={getImageAlt(idx)} fill className="object-cover" />
+                                                        <Image src={transformImageUrl(img)} alt="" fill className="object-cover" />
                                                     </button>
                                                 ))}
                                             </div>
