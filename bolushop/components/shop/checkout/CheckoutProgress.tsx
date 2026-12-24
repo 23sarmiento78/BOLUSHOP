@@ -19,8 +19,8 @@ export default function CheckoutProgress({ currentStep }: CheckoutProgressProps)
                         {/* Step Circle */}
                         <div className="flex flex-col items-center">
                             <div
-                                className={`w-10 h-10 rounded-full flex items-center justify-center font-bold text-sm transition-all ${currentStep >= step.num
-                                        ? 'bg-blue-600 text-white shadow-lg scale-110'
+                                className={`w-10 h-10 rounded-full flex items-center justify-center font-bold text-sm transition-all motion-reduce:transition-none ${currentStep >= step.num
+                                        ? 'bg-blue-600 text-white shadow-lg scale-110 motion-reduce:scale-100'
                                         : 'bg-gray-200 text-gray-500'
                                     }`}
                             >
@@ -28,7 +28,7 @@ export default function CheckoutProgress({ currentStep }: CheckoutProgressProps)
                             </div>
                             <span
                                 aria-current={currentStep === step.num ? "step" : undefined}
-                                className={`mt-2 text-xs font-semibold transition-colors ${currentStep >= step.num ? 'text-blue-600' : 'text-gray-400'
+                                className={`mt-2 text-xs font-semibold transition-colors motion-reduce:transition-none ${currentStep >= step.num ? 'text-blue-600' : 'text-gray-400'
                                     }`}
                             >
                                 {step.label}
@@ -38,7 +38,7 @@ export default function CheckoutProgress({ currentStep }: CheckoutProgressProps)
                         {/* Connector Line */}
                         {index < steps.length - 1 && (
                             <div
-                                className={`w-16 md:w-24 h-1 mx-2 transition-colors ${currentStep > step.num ? 'bg-blue-600' : 'bg-gray-200'
+                                className={`w-16 md:w-24 h-1 mx-2 transition-colors motion-reduce:transition-none ${currentStep > step.num ? 'bg-blue-600' : 'bg-gray-200'
                                     }`}
                             />
                         )}
