@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { buildPageMetadata } from "@/lib/seo";
 
 export const revalidate = 3600;
@@ -20,9 +21,9 @@ export default function HomePage() {
             Para consultar por las condiciones actuales, escribinos por email.
           </p>
           <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 12, marginTop: 24 }}>
-            <a href="/contacto" className="bs-buy">
+            <Link href="/contacto" className="bs-buy">
               Consultar por email
-            </a>
+            </Link>
           </div>
           <p style={{ margin: "28px auto 0", maxWidth: 520, fontSize: 14, opacity: 0.72 }}>
             La información de productos y condiciones de compra se publicará nuevamente cuando termine la revisión.
