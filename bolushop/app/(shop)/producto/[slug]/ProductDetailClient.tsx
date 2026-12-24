@@ -156,7 +156,7 @@ export default function ProductDetailClient({ product, relatedProducts, reviews,
                                 <div className="rounded-[2rem] border border-[#deded4] bg-[#eef0e8] p-8">
                                     <h2 className="text-2xl font-bold text-[#11110f] mb-6">Especificaciones</h2>
                                     <p className="text-sm text-[#6d726a] leading-7 mb-6">
-                                        {`${product.name} es una opción ideal para quienes buscan ${product.category ? product.category.toLowerCase() : 'productos de calidad'} con diseño práctico y acabados confiables. Perfecto para usar todos los días o regalar en ocasiones especiales.`}
+                                        Consultá las especificaciones disponibles para conocer los detalles informados de este producto.
                                     </p>
                                     <div className="grid gap-3">
                                         {product.features.map((feature, index) => {
