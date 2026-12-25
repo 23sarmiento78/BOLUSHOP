@@ -65,7 +65,7 @@ export default function NewsletterForm() {
                             placeholder="tu@email.com"
                             required
                             disabled={status === "loading" || status === "success"}
-                            className="w-full min-w-0 rounded-xl border border-[#deded4] bg-white py-3.5 pl-11 pr-4 text-sm text-[#11110f] outline-none transition placeholder:text-[#8d9388] focus:border-[#c8f31d] focus:ring-2 focus:ring-[#c8f31d]/20 disabled:opacity-60"
+                            className="w-full min-w-0 rounded-xl border border-[#deded4] bg-white py-3.5 pl-11 pr-4 text-sm text-[#11110f] outline-none transition placeholder:text-[#8d9388] focus:border-[#c8f31d] focus:ring-2 focus:ring-[#c8f31d]/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#526500] disabled:opacity-60"
                         />
                     </div>
                     <button
