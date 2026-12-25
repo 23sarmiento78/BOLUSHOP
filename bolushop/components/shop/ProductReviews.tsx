@@ -175,7 +175,7 @@ export default function ProductReviews({ productId }: Props) {
                         <button
                             type="submit"
                             disabled={isSubmitting}
-                            className="w-full py-5 bg-[#11110f] text-white rounded-xl font-black uppercase tracking-widest text-sm hover:scale-105 transition-transform shadow-lg shadow-[#11110f]/15 flex items-center justify-center gap-3 disabled:opacity-50"
+                            className="w-full py-5 bg-[#11110f] text-white rounded-xl font-black uppercase tracking-widest text-sm hover:scale-105 transition-transform motion-reduce:transition-none motion-reduce:hover:scale-100 shadow-lg shadow-[#11110f]/15 flex items-center justify-center gap-3 disabled:opacity-50"
                         >
                             {isSubmitting ? "Enviando..." : "Publicar Comentario"}
                             <Send size={18} aria-hidden="true" />
