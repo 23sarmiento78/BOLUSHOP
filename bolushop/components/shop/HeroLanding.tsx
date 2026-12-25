@@ -20,7 +20,7 @@ export default function HeroLanding({ hero, addOn, reviews }: { hero: Product; a
         </div>
         <div className="bs-product-shot">
           <div className="bs-glow" />
-          <img src={image} alt={hero.name} fetchPriority="high" />
+          <img src={image} alt="" fetchPriority="high" />
           <span className="bs-shot-caption">{hero.name}</span>
         </div>
       </div>
