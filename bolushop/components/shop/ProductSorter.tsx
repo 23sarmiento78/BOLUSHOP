@@ -23,7 +23,7 @@ export default function ProductSorter() {
                 id="product-sort"
                 value={currentSort}
                 onChange={handleSortChange}
-                className="bg-transparent font-bold text-gray-900 outline-none cursor-pointer text-sm"
+                className="bg-transparent font-bold text-gray-900 outline-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#526500] cursor-pointer text-sm"
             >
                 <option value="newest">Más Recientes</option>
                 <option value="price_asc">Menor Precio</option>
