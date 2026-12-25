@@ -68,7 +68,7 @@ export default function TrackingPageClient() {
                         value={orderId}
                         onChange={(e) => setOrderId(e.target.value)}
                         placeholder="Número de orden"
-                        className="flex-grow px-6 py-4 rounded-2xl bg-white border border-[#deded4] focus:border-[#c8f31d] focus:bg-white transition-all outline-none font-mono text-center sm:text-left"
+                        className="flex-grow px-6 py-4 rounded-2xl bg-white border border-[#deded4] focus:border-[#c8f31d] focus:bg-white transition-all outline-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#526500] font-mono text-center sm:text-left"
                     />
                     <button
                         type="submit"
