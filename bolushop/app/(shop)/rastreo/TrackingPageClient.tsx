@@ -73,7 +73,7 @@ export default function TrackingPageClient() {
                     <button
                         type="submit"
                         disabled={isLoading}
-                        className="px-8 py-5 bg-[#c8f31d] text-[#11110f] rounded-2xl font-black uppercase tracking-widest hover:scale-105 active:scale-95 transition-all shadow-lg shadow-[#c8f31d]/20 disabled:opacity-50"
+                        className="px-8 py-5 bg-[#c8f31d] text-[#11110f] rounded-2xl font-black uppercase tracking-widest hover:scale-105 active:scale-95 transition-all motion-reduce:transition-none motion-reduce:hover:scale-100 motion-reduce:active:scale-100 shadow-lg shadow-[#c8f31d]/20 disabled:opacity-50"
                     >
                         {isLoading ? 'Buscando...' : 'Buscar'}
                     </button>
