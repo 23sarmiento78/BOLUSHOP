@@ -29,7 +29,7 @@ export default function CookieConsent() {
             className="fixed bottom-4 left-4 right-4 z-[100] animate-in slide-in-from-bottom-10 fade-in duration-700 motion-reduce:animate-none sm:bottom-6 sm:left-auto sm:right-6 sm:max-w-sm"
         >
             <div className="group relative overflow-hidden rounded-[1.5rem] border border-[#deded4] bg-white p-5 shadow-[0_20px_50px_rgba(0,0,0,0.15)] md:p-6">
-                <div className="absolute top-0 right-0 p-8 opacity-5 -rotate-12 group-hover:rotate-0 transition-transform">
+                <div className="absolute top-0 right-0 p-8 opacity-5 -rotate-12 group-hover:rotate-0 transition-transform motion-reduce:transition-none motion-reduce:group-hover:rotate-[-12deg]">
                     <Cookie size={100} aria-hidden="true" />
                 </div>
 
@@ -49,7 +49,7 @@ export default function CookieConsent() {
                         <button
                             type="button"
                             onClick={handleAccept}
-                            className="flex-1 rounded-xl bg-[#11110f] py-3 text-[10px] font-bold uppercase tracking-widest text-white transition-all hover:bg-[#25251f] active:scale-95"
+                            className="flex-1 rounded-xl bg-[#11110f] py-3 text-[10px] font-bold uppercase tracking-widest text-white transition-all hover:bg-[#25251f] active:scale-95 motion-reduce:transition-none motion-reduce:active:scale-100"
                         >
                             Aceptar
                         </button>
