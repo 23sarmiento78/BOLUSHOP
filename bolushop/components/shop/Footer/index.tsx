@@ -69,10 +69,6 @@ export default function Footer() {
                 </div>
 
                 <div className="border-t border-white/8 pt-10">
-                    <div className="flex flex-wrap items-center justify-center gap-6 md:gap-10 mb-8 text-xs text-white/55">
-
-                    </div>
-
                     <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
                         <p className="text-[11px] text-white/55">
                             © {year} BoluShop
