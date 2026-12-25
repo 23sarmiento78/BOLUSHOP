@@ -5,7 +5,10 @@ import { useRouter, useSearchParams } from "next/navigation";
 export default function ProductSorter() {
     const router = useRouter();
     const searchParams = useSearchParams();
-    const currentSort = searchParams.get("sort") || "newest";
+    const requestedSort = searchParams.get("sort");
+    const currentSort = requestedSort === "price_asc" || requestedSort === "price_desc" || requestedSort === "newest"
+        ? requestedSort
+        : "newest";
 
     const handleSortChange = (e: React.ChangeEvent<HTMLSelectElement>) => {
         const params = new URLSearchParams(searchParams.toString());

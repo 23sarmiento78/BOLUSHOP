@@ -93,7 +93,7 @@ export default async function ProductosPage({ searchParams }: Props) {
                 case 'newest':
                     return new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime();
                 default:
-                    return 0;
+                    return new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime();
             }
         });
     } else {
