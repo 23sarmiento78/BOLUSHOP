@@ -141,8 +141,8 @@ export default function ProductReviews({ productId }: Props) {
                             />
                         </div>
 
-                        <div>
-                            <label className="text-xs font-bold uppercase tracking-widest text-[#6d726a] mb-2 block">Calificación</label>
+                        <fieldset className="min-w-0">
+                            <legend className="text-xs font-bold uppercase tracking-widest text-[#6d726a] mb-2">Calificación</legend>
                             <div className="flex gap-2">
                                 {[1, 2, 3, 4, 5].map((num) => (
                                     <button
@@ -157,7 +157,7 @@ export default function ProductReviews({ productId }: Props) {
                                     </button>
                                 ))}
                             </div>
-                        </div>
+                        </fieldset>
 
                         <div>
                             <label htmlFor="review-comment" className="text-xs font-bold uppercase tracking-widest text-[#6d726a] mb-2 block">Tu Opinión</label>
