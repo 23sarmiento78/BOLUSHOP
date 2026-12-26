@@ -55,7 +55,7 @@ export default function HolidayBanner({
                 {showCTA && (
                     <Link
                         href={ctaLink}
-                        className="px-6 py-2 bg-white/20 hover:bg-white/30 backdrop-blur-sm text-white rounded-full text-xs font-bold uppercase tracking-wider transition-all border border-white/30"
+                        className="px-6 py-2 bg-white/20 hover:bg-white/30 backdrop-blur-sm text-white rounded-full text-xs font-bold uppercase tracking-wider transition-all motion-reduce:transition-none border border-white/30"
                     >
                         {ctaText}
                     </Link>
