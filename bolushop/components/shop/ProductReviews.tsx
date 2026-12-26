@@ -134,7 +134,7 @@ export default function ProductReviews({ productId }: Props) {
                                 id="review-name"
                                 type="text"
                                 placeholder="Tu nombre"
-                                className="w-full px-6 py-4 rounded-xl border border-[#deded4] bg-white focus:border-[#c8f31d] transition-all outline-none"
+                                className="w-full px-6 py-4 rounded-xl border border-[#deded4] bg-white focus:border-[#c8f31d] transition-all outline-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#526500]"
                                 maxLength={80}
                                 value={newReview.userName}
                                 onChange={(e) => setNewReview({ ...newReview, userName: e.target.value })}
@@ -165,7 +165,7 @@ export default function ProductReviews({ productId }: Props) {
                                 id="review-comment"
                                 placeholder="¿Qué te pareció el producto?"
                                 rows={4}
-                                className="w-full px-6 py-4 rounded-xl border border-[#deded4] bg-white focus:border-[#c8f31d] transition-all outline-none resize-none"
+                                className="w-full px-6 py-4 rounded-xl border border-[#deded4] bg-white focus:border-[#c8f31d] transition-all outline-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#526500] resize-none"
                                 maxLength={1000}
                                 value={newReview.comment}
                                 onChange={(e) => setNewReview({ ...newReview, comment: e.target.value })}
