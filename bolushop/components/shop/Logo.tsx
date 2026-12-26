@@ -15,7 +15,7 @@ export default function Logo({ className = "", size = 40, variant = 'full' }: Lo
                 alt={variant === 'full' ? "" : "BoluShop"}
                 width={size}
                 height={size}
-                className="shadow-lg shadow-primary/20 transition-transform group-hover:rotate-6 rounded-xl"
+                className="shadow-lg shadow-primary/20 transition-transform group-hover:rotate-6 motion-reduce:transition-none motion-reduce:group-hover:rotate-0 rounded-xl"
             />
 
             {variant === 'full' && (
