@@ -94,7 +94,7 @@ export default async function BlogPage() {
                                                 src={transformImageUrl(post.image)}
                                                 alt={post.title}
                                                 fill
-                                                className="object-cover group-hover:scale-105 transition-transform"
+                                                className="object-cover group-hover:scale-105 transition-transform motion-reduce:transition-none motion-reduce:group-hover:scale-100"
                                             />
                                         ) : (
                                             <div aria-hidden="true" className="w-full h-full bg-gradient-to-br from-[#ecebfd] to-[#dfddf5] flex items-center justify-center text-3xl">
