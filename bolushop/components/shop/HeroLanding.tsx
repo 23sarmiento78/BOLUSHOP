@@ -36,7 +36,7 @@ export default function HeroLanding({ hero, addOn, reviews }: { hero: Product; a
       {reviews.length ? <div className="bs-review-grid">{reviews.slice(0, 3).map((r) => <blockquote key={r.id}><div role="img" aria-label={`${r.rating} de 5 estrellas`}>{"★".repeat(Math.max(0, Math.min(5, r.rating)))}</div><p>“{r.comment}”</p><cite>{r.userName}</cite></blockquote>)}</div> : <p className="bs-missing">Todavía no hay reseñas verificadas para este producto. No mostramos testimonios inventados.</p>}
     </section>
 
-    <section className="bs-demo"><div className="bs-wrap bs-demo-grid"><div><p className="bs-kicker">La protagonista</p><h2>Un efecto visual que llama la atención.</h2><p>El diseño espejado crea una sensación de profundidad luminosa. Funciona con 3 pilas AAA (no incluidas), según la ficha actual del producto.</p></div><img src={image} alt={`Detalle de ${hero.name}`} loading="lazy" /></div></section>
+    <section className="bs-demo"><div className="bs-wrap bs-demo-grid"><div><p className="bs-kicker">La protagonista</p><h2>Un efecto visual que llama la atención.</h2><p>El diseño espejado crea una sensación de profundidad luminosa. Funciona con 3 pilas AAA (no incluidas), según la ficha actual del producto.</p></div><img src={image} alt="" loading="lazy" /></div></section>
 
     <section className="bs-gallery bs-wrap"><p className="bs-kicker">En tu casa</p><h2>Una luz distinta para tus rincones</h2><p className="bs-missing">Las fotos propias en ambientes todavía están pendientes; por ahora mostramos solo la imagen disponible del producto.</p><div className="bs-gallery-image"><img src={image} alt={hero.name} loading="lazy" /></div></section>
 
