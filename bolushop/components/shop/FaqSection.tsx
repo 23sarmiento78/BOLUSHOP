@@ -31,7 +31,7 @@ export default function FaqSection({
                             <ChevronDown
                                 aria-hidden="true"
                                 size={16}
-                                className="text-[#8d9388] shrink-0 transition-transform group-open:rotate-180"
+                                className="text-[#8d9388] shrink-0 transition-transform motion-reduce:transition-none group-open:rotate-180 motion-reduce:group-open:rotate-0"
                             />
                         </summary>
                         <div className="px-5 pb-4 text-sm text-[#6d726a] leading-relaxed border-t border-[#deded4] pt-3">
