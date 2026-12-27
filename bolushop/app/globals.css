@@ -531,3 +531,8 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 800; letter-spac
   outline: 3px solid #526500;
   outline-offset: 3px;
 }
+
+/* The card clips overflow; keep the link indicator inside its bounds. */
+.new-product-link:focus-visible {
+  outline-offset: -3px;
+}
