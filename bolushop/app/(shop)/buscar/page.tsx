@@ -36,6 +36,16 @@ export default async function BuscarPage({ searchParams }: Props) {
                     </p>
                 </div>
 
+                <form action="/buscar" method="get" role="search" aria-label="Buscar en el catálogo" className="mb-10 flex max-w-2xl items-end gap-3">
+                    <div className="min-w-0 flex-1">
+                        <label htmlFor="q" className="mb-2 block text-sm font-semibold text-[#11110f]">Buscar productos</label>
+                        <input id="q" name="q" type="search" defaultValue={query} className="w-full rounded-xl border border-[#deded4] bg-white px-4 py-3 text-[#11110f] outline-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#526500]" />
+                    </div>
+                    <button type="submit" className="btn btn-primary shrink-0" aria-label="Buscar">
+                        <Search size={16} aria-hidden="true" /> Buscar
+                    </button>
+                </form>
+
                 {results.length > 0 ? (
                     <div className="grid grid-cols-2 gap-4 md:grid-cols-3 md:gap-5 lg:grid-cols-4">
                         {results.map((product) => <ProductCard key={product.id} product={product} />)}
