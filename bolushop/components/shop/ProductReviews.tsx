@@ -96,7 +96,7 @@ export default function ProductReviews({ productId }: Props) {
                                             <div>
                                                 <p className="font-black text-[#11110f] leading-none mb-1">{review.userName}</p>
                                                 <p className="text-[10px] text-[#8d9388] font-bold uppercase tracking-widest">
-                                                    {new Date(review.date).toLocaleDateString()}
+                                                    {new Date(review.date).toLocaleDateString("es-AR", { timeZone: "America/Argentina/Buenos_Aires" })}
                                                 </p>
                                             </div>
                                         </div>
