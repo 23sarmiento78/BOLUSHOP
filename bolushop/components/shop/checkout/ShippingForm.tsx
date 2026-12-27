@@ -34,10 +34,15 @@ export default function ShippingForm({ formData, onChange }: ShippingFormProps) 
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div>
-                    <label className="block text-sm font-bold mb-2">
+                    <label htmlFor="shipping-name" className="block text-sm font-bold mb-2">
                         Nombre Completo *
                     </label>
                     <input
+                        id="shipping-address"
+                        id="shipping-dni"
+                        id="shipping-phone"
+                        id="shipping-email"
+                        id="shipping-name"
                         type="text"
                         required
                         value={formData.name}
@@ -48,7 +53,7 @@ export default function ShippingForm({ formData, onChange }: ShippingFormProps) 
                 </div>
 
                 <div>
-                    <label className="block text-sm font-bold mb-2">
+                    <label htmlFor="shipping-email" className="block text-sm font-bold mb-2">
                         Email *
                     </label>
                     <input
@@ -62,7 +67,7 @@ export default function ShippingForm({ formData, onChange }: ShippingFormProps) 
                 </div>
 
                 <div>
-                    <label className="block text-sm font-bold mb-2">
+                    <label htmlFor="shipping-phone" className="block text-sm font-bold mb-2">
                         Teléfono *
                     </label>
                     <input
@@ -76,7 +81,7 @@ export default function ShippingForm({ formData, onChange }: ShippingFormProps) 
                 </div>
 
                 <div>
-                    <label className="block text-sm font-bold mb-2">
+                    <label htmlFor="shipping-dni" className="block text-sm font-bold mb-2">
                         DNI *
                     </label>
                     <input
@@ -90,7 +95,7 @@ export default function ShippingForm({ formData, onChange }: ShippingFormProps) 
                 </div>
 
                 <div className="md:col-span-2">
-                    <label className="block text-sm font-bold mb-2">
+                    <label htmlFor="shipping-address" className="block text-sm font-bold mb-2">
                         Dirección *
                     </label>
                     <input
@@ -104,10 +109,12 @@ export default function ShippingForm({ formData, onChange }: ShippingFormProps) 
                 </div>
 
                 <div>
-                    <label className="block text-sm font-bold mb-2">
+                    <label htmlFor="shipping-province" className="block text-sm font-bold mb-2">
                         Provincia *
                     </label>
                     <select
+                        id="shipping-locality"
+                        id="shipping-province"
                         required
                         value={formData.province}
                         onChange={handleProvinceChange}
@@ -123,7 +130,7 @@ export default function ShippingForm({ formData, onChange }: ShippingFormProps) 
                 </div>
 
                 <div>
-                    <label className="block text-sm font-bold mb-2">
+                    <label htmlFor="shipping-locality" className="block text-sm font-bold mb-2">
                         Localidad *
                     </label>
                     <select
