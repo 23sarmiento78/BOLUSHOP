@@ -60,11 +60,11 @@ export default function TrackingPageClient() {
             <div className="rounded-[1.75rem] border border-[#deded4] bg-white p-6 shadow-sm md:p-10 mb-12">
                 <h1 className="text-3xl font-semibold tracking-tight md:text-5xl text-center mb-10 tracking-tighter">Seguí tu Pedido</h1>
 
-                <form onSubmit={handleSearch} className="flex flex-col sm:flex-row gap-4 max-w-lg mx-auto mb-10">
+                <form onSubmit={handleSearch} role="search" aria-label="Buscar pedido" className="flex flex-col sm:flex-row gap-4 max-w-lg mx-auto mb-10">
                     <label htmlFor="tracking-order-id" className="sr-only">Número de pedido</label>
                     <input
                         id="tracking-order-id"
-                        type="text"
+                        type="search"
                         value={orderId}
                         onChange={(e) => setOrderId(e.target.value)}
                         placeholder="Número de orden"
