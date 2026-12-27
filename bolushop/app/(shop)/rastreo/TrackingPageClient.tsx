@@ -95,7 +95,7 @@ export default function TrackingPageClient() {
                                 </div>
                                 <div className="sm:text-right">
                                     <p className="text-[10px] text-[#8d9388] font-extrabold uppercase tracking-[0.2em] mb-2">Fecha de Compra</p>
-                                    <p className="font-bold text-lg">{new Date(order.date).toLocaleDateString()}</p>
+                                    <p className="font-bold text-lg">{new Date(order.date).toLocaleDateString("es-AR", { timeZone: "America/Argentina/Buenos_Aires" })}</p>
                                 </div>
                             </div>
 
