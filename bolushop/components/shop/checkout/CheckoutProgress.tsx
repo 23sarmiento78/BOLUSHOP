@@ -12,7 +12,7 @@ export default function CheckoutProgress({ currentStep }: CheckoutProgressProps)
     ];
 
     return (
-        <div className="mb-12">
+        <div role="group" aria-label="Progreso del checkout" className="mb-12">
             <div className="flex items-center justify-center">
                 {steps.map((step, index) => (
                     <div key={step.num} className="flex items-center">
