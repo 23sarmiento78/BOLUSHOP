@@ -72,7 +72,7 @@ export default function Header() {
                         {helpLinks.map((link) => <Link key={link.href} href={link.href} className={pathname === link.href ? "is-active" : ""} aria-current={pathname === link.href ? "page" : undefined}>{link.label}</Link>)}
                     </nav>
                     <div className="new-header-actions">
-                        <Link href="/carrito" className="new-cart-button" aria-label={`Carrito${cartCount ? `, ${cartCount} productos` : ""}`}>
+                        <Link href="/carrito" className="new-cart-button" aria-label={`Carrito${cartCount ? `, ${cartCount} ${cartCount === 1 ? "producto" : "productos"}` : ""}`}>
                             <ShoppingCart size={19} aria-hidden="true" />
                             {cartCount > 0 && <span>{cartCount}</span>}
                         </Link>
