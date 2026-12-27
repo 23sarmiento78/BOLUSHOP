@@ -56,7 +56,7 @@ export default function CookieConsent() {
                         <button
                             type="button"
                             onClick={() => setIsVisible(false)}
-                            className="rounded-xl bg-[#f5f3f0] px-4 text-[#6d726a] transition-colors hover:bg-[#deded4]"
+                            className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#f5f3f0] text-[#6d726a] transition-colors hover:bg-[#deded4]"
                             aria-label="Cerrar aviso de cookies"
                         >
                             <X size={20} aria-hidden="true" />
