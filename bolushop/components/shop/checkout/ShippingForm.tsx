@@ -38,10 +38,6 @@ export default function ShippingForm({ formData, onChange }: ShippingFormProps) 
                         Nombre Completo *
                     </label>
                     <input
-                        id="shipping-address"
-                        id="shipping-dni"
-                        id="shipping-phone"
-                        id="shipping-email"
                         id="shipping-name"
                         type="text"
                         required
@@ -58,6 +54,7 @@ export default function ShippingForm({ formData, onChange }: ShippingFormProps) 
                     </label>
                     <input
                         type="email"
+                        id="shipping-email"
                         required
                         value={formData.email}
                         onChange={(e) => onChange('email', e.target.value)}
@@ -72,6 +69,7 @@ export default function ShippingForm({ formData, onChange }: ShippingFormProps) 
                     </label>
                     <input
                         type="tel"
+                        id="shipping-phone"
                         required
                         value={formData.phone}
                         onChange={(e) => onChange('phone', e.target.value)}
@@ -88,6 +86,7 @@ export default function ShippingForm({ formData, onChange }: ShippingFormProps) 
                         type="text"
                         required
                         value={formData.dni}
+                        id="shipping-dni"
                         onChange={(e) => onChange('dni', e.target.value)}
                         className="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all"
                         placeholder="12345678"
@@ -102,6 +101,7 @@ export default function ShippingForm({ formData, onChange }: ShippingFormProps) 
                         type="text"
                         required
                         value={formData.address}
+                        id="shipping-address"
                         onChange={(e) => onChange('address', e.target.value)}
                         className="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all"
                         placeholder="Av. Corrientes 1234, Piso 5, Depto A"
@@ -113,7 +113,6 @@ export default function ShippingForm({ formData, onChange }: ShippingFormProps) 
                         Provincia *
                     </label>
                     <select
-                        id="shipping-locality"
                         id="shipping-province"
                         required
                         value={formData.province}
@@ -134,6 +133,7 @@ export default function ShippingForm({ formData, onChange }: ShippingFormProps) 
                         Localidad *
                     </label>
                     <select
+                        id="shipping-locality"
                         required
                         value={formData.locality}
                         onChange={(e) => onChange('locality', e.target.value)}
