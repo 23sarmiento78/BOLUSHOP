@@ -133,6 +133,7 @@ export default function ProductReviews({ productId }: Props) {
                             <input
                                 id="review-name"
                                 type="text"
+                                required
                                 placeholder="Tu nombre"
                                 className="w-full px-6 py-4 rounded-xl border border-[#deded4] bg-white focus:border-[#c8f31d] transition-all outline-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#526500]"
                                 maxLength={80}
@@ -163,6 +164,8 @@ export default function ProductReviews({ productId }: Props) {
                             <label htmlFor="review-comment" className="text-xs font-bold uppercase tracking-widest text-[#6d726a] mb-2 block">Tu Opinión</label>
                             <textarea
                                 id="review-comment"
+                                required
+                                minLength={8}
                                 placeholder="¿Qué te pareció el producto?"
                                 rows={4}
                                 className="w-full px-6 py-4 rounded-xl border border-[#deded4] bg-white focus:border-[#c8f31d] transition-all outline-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#526500] resize-none"
