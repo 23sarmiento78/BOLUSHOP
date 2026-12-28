@@ -144,6 +144,7 @@ export default async function ProductosPage({ searchParams }: Props) {
                         <div className="flex flex-wrap gap-3">
                             <Link
                                 href={buildProductLink({ sort, price })}
+                                aria-current={!seccion && !coleccion ? "page" : undefined}
                                 className={`rounded-full px-5 py-3 text-xs font-black uppercase tracking-[0.35em] transition ${!seccion && !coleccion ? 'bg-white text-[#11110f]' : 'bg-[#eef0e8] text-[#6d726a] hover:bg-white'}`}
                             >
                                 Tienda Local
@@ -151,6 +152,7 @@ export default async function ProductosPage({ searchParams }: Props) {
                             {hasMlProducts && (
                                 <Link
                                     href={buildProductLink({ seccion: 'mercado-libre', sort, price })}
+                                    aria-current={seccion === 'mercado-libre' ? "page" : undefined}
                                     className={`rounded-full px-5 py-3 text-xs font-black uppercase tracking-[0.35em] transition ${seccion === 'mercado-libre' ? 'bg-[#3483FA] text-white' : 'bg-[#eef0e8] text-[#6d726a] hover:bg-white'}`}
                                 >
                                     Imperdibles ML
