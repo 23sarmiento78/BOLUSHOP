@@ -152,7 +152,7 @@ export default function ProductReviews({ productId }: Props) {
                                         aria-label={`${num} estrella${num === 1 ? "" : "s"}`}
                                         aria-pressed={num === newReview.rating}
                                         onClick={() => setNewReview({ ...newReview, rating: num })}
-                                        className={`review-rating-button transition-colors ${num <= newReview.rating ? 'text-[#bca7ff]' : 'text-[#deded4]'}`}
+                                        className={`review-rating-button inline-flex min-h-11 min-w-11 items-center justify-center transition-colors ${num <= newReview.rating ? 'text-[#bca7ff]' : 'text-[#deded4]'}`}
                                     >
                                         <Star fill={num <= newReview.rating ? "currentColor" : "none"} size={24} aria-hidden="true" />
                                     </button>
