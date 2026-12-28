@@ -107,7 +107,7 @@ export default async function CategoryPage({ params }: Props) {
             <main className="min-h-screen bg-[#f4f4ed]">
                 <section className="hero-mesh text-white py-10 md:py-14">
                     <div className="container-shop">
-                        <nav aria-label="Breadcrumb" className="flex items-center gap-2 mb-6 text-xs text-white/60">
+                        <nav aria-label="Ruta de navegación" className="flex items-center gap-2 mb-6 text-xs text-white/60">
                             <Link href="/" className="hover:text-white transition-colors">Inicio</Link>
                             <ChevronRight size={12} className="text-white/30" aria-hidden="true" />
                             <Link href="/productos" className="hover:text-white transition-colors">Productos</Link>
