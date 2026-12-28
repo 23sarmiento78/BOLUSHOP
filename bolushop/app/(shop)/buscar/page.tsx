@@ -57,7 +57,7 @@ export default async function BuscarPage({ searchParams }: Props) {
                             {query ? "No encontramos ese producto" : "¿Qué estás buscando?"}
                         </h2>
                         <p className="mx-auto mt-3 max-w-md text-sm leading-relaxed text-[#6d726a]">
-                            {query ? `No hay productos que coincidan con “${query}”. Probá con otros términos o explorá el catálogo.` : "Escribí una búsqueda desde el encabezado para encontrar productos rápidamente."}
+                            {query ? `No hay productos que coincidan con “${query}”. Probá con otros términos o explorá el catálogo.` : "Ingresá un término arriba para buscar en el catálogo."}
                         </p>
                         <Link href="/productos" className="btn btn-primary mt-8">
                             Ver catálogo <ArrowRight size={16} aria-hidden="true" />
