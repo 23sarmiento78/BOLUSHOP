@@ -26,7 +26,7 @@ export default function FaqSection({
                         key={i}
                         className="group rounded-2xl border border-[#deded4] bg-[#f4f4ed] overflow-hidden"
                     >
-                        <summary className="flex items-center justify-between gap-4 cursor-pointer list-none px-5 py-4 text-sm font-semibold text-[#11110f]">
+                        <summary className="flex items-center justify-between gap-4 cursor-pointer list-none px-5 py-4 text-sm font-semibold text-[#11110f] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-[#526500]">
                             {item.question}
                             <ChevronDown
                                 aria-hidden="true"
