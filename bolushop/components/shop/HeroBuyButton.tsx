@@ -8,7 +8,7 @@ import { addToCart } from "@/lib/cart";
 export function HeroBuyButton({ product, label }: { product: Product; label: string }) {
   const [busy, setBusy] = useState(false);
   const router = useRouter();
-  return <button className="bs-buy" disabled={busy} onClick={() => {
+  return <button type="button" className="bs-buy" disabled={busy} onClick={() => {
     setBusy(true);
     addToCart(product, 1);
     router.push("/carrito");
