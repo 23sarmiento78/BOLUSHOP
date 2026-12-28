@@ -94,7 +94,7 @@ export default function ProductDetailClient({ product, relatedProducts, reviews,
                                                         onClick={() => setActiveImage(img)}
                                                         aria-label={`Ver imagen ${idx + 1} de ${imageSources.length}`}
                                                         aria-pressed={activeImage === img}
-                                                        className={`relative rounded-2xl overflow-hidden h-20 aspect-square border transition ${activeImage === img ? 'border-[#11110f] shadow-lg shadow-[#11110f]/10' : 'border-[#deded4]'}`}
+                                                        className={`relative rounded-2xl overflow-hidden h-20 aspect-square border transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#526500] ${activeImage === img ? 'border-[#11110f] shadow-lg shadow-[#11110f]/10' : 'border-[#deded4]'}`}
                                                     >
                                                         <Image src={transformImageUrl(img)} alt="" fill className="object-cover" />
                                                     </button>
