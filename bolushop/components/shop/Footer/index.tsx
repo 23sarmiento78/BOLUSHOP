@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Mail } from "lucide-react";
 
 export default function Footer() {
-    const year = new Date().getFullYear();
+    const year = Number(new Intl.DateTimeFormat("en", { year: "numeric", timeZone: "America/Argentina/Buenos_Aires" }).format(new Date()));
 
     return (
         <footer className="bg-[#11110f] text-white mt-auto">
