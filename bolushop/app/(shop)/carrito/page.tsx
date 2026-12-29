@@ -140,9 +140,10 @@ export default function CarritoPage() {
                                             {/* Quantity Controls */}
                                             <div className="flex items-center gap-2 bg-[#eef0e8] rounded-lg px-3 py-1.5 border border-[#deded4]">
                                                 <button
+                                                    type="button"
                                                     onClick={() => handleQuantityChange(item.productId, item.quantity - 1)}
                                                     aria-label={`Disminuir cantidad de ${item.name}`}
-                                                    className="text-base font-bold text-[#6d726a] hover:text-[#11110f] transition-colors"
+                                                    className="min-h-11 min-w-11 shrink-0 flex items-center justify-center text-base font-bold text-[#6d726a] hover:text-[#11110f] transition-colors"
                                                 >
                                                     −
                                                 </button>
@@ -150,9 +151,10 @@ export default function CarritoPage() {
                                                     {item.quantity}
                                                 </span>
                                                 <button
+                                                    type="button"
                                                     onClick={() => handleQuantityChange(item.productId, item.quantity + 1)}
                                                     aria-label={`Aumentar cantidad de ${item.name}`}
-                                                    className="text-base font-bold text-[#6d726a] hover:text-[#11110f] transition-colors"
+                                                    className="min-h-11 min-w-11 shrink-0 flex items-center justify-center text-base font-bold text-[#6d726a] hover:text-[#11110f] transition-colors"
                                                 >
                                                     +
                                                 </button>
@@ -160,9 +162,10 @@ export default function CarritoPage() {
 
                                             {/* Remove Button */}
                                             <button
+                                                type="button"
                                                 onClick={() => handleRemove(item.productId)}
                                                 aria-label={`Eliminar ${item.name} del carrito`}
-                                                className="text-[#6d726a] hover:text-red-500 transition-colors font-bold text-xs uppercase tracking-wider"
+                                                className="min-h-11 min-w-11 px-2 inline-flex items-center justify-center text-[#6d726a] hover:text-red-500 transition-colors font-bold text-xs uppercase tracking-wider"
                                             >
                                                 Eliminar
                                             </button>
