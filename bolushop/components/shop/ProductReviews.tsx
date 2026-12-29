@@ -32,8 +32,8 @@ export default function ProductReviews({ productId }: Props) {
 
     const handleSubmit = async (e: React.FormEvent) => {
         e.preventDefault();
-        if (!newReview.userName || !newReview.comment) {
-            toast.error("Por favor completá todos los campos");
+        if (!newReview.userName.trim() || newReview.comment.trim().length < 8) {
+            toast.error("Completá tu nombre y escribí una opinión de al menos 8 caracteres");
             return;
         }
 
