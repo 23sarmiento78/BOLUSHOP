@@ -49,14 +49,14 @@ export default function CookieConsent() {
                         <button
                             type="button"
                             onClick={handleAccept}
-                            className="flex min-h-11 flex-1 items-center justify-center rounded-xl bg-[#11110f] py-3 text-[10px] font-bold uppercase tracking-widest text-white transition-all hover:bg-[#25251f] active:scale-95 motion-reduce:transition-none motion-reduce:active:scale-100"
+                            className="flex min-h-11 flex-1 items-center justify-center rounded-xl bg-[#11110f] py-3 text-[10px] font-bold uppercase tracking-widest text-white transition-all hover:bg-[#25251f] active:scale-95 motion-reduce:transition-none motion-reduce:active:scale-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#526500]"
                         >
                             Aceptar
                         </button>
                         <button
                             type="button"
                             onClick={() => setIsVisible(false)}
-                            className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#f5f3f0] text-[#6d726a] transition-colors hover:bg-[#deded4]"
+                            className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#f5f3f0] text-[#6d726a] transition-colors hover:bg-[#deded4] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#526500]"
                             aria-label="Cerrar aviso de cookies"
                         >
                             <X size={20} aria-hidden="true" />
