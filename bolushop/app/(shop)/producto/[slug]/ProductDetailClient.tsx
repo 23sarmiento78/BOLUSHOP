@@ -216,14 +216,14 @@ export default function ProductDetailClient({ product, relatedProducts, reviews,
                                                 type="button"
                                                 onClick={() => setQuantity(Math.max(1, quantity - 1))}
                                                 aria-label="Disminuir cantidad"
-                                                className="h-12 w-12 rounded-2xl border border-[#deded4] bg-white text-[#11110f] font-black"
+                                                className="h-12 w-12 rounded-2xl border border-[#deded4] bg-white text-[#11110f] font-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#526500]"
                                             >-</button>
                                             <span className="text-lg font-bold text-[#11110f]" aria-live="polite">{quantity}</span>
                                             <button
                                                 type="button"
                                                 onClick={() => setQuantity(Math.min(product.stock || 1, quantity + 1))}
                                                 aria-label="Aumentar cantidad"
-                                                className="h-12 w-12 rounded-2xl border border-[#deded4] bg-white text-[#11110f] font-black"
+                                                className="h-12 w-12 rounded-2xl border border-[#deded4] bg-white text-[#11110f] font-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#526500]"
                                             >+</button>
                                         </div>
                                     </div>
