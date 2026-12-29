@@ -15,7 +15,7 @@ export default function PromoBanner() {
                 <span className="new-promo-dot" aria-hidden="true" />
                 <span className="new-promo-message">El catálogo y sus condiciones están en revisión</span>
                 <Link href="/ofertas" className="new-promo-link">Ver ofertas <ArrowUpRight size={14} aria-hidden="true" /></Link>
-                <button type="button" onClick={() => setHidden(true)} aria-label="Cerrar anuncio" className="new-promo-close min-h-8 min-w-8 justify-center"><X size={15} aria-hidden="true" /></button>
+                <button type="button" onClick={() => setHidden(true)} aria-label="Cerrar anuncio" className="new-promo-close min-h-11 min-w-11 justify-center"><X size={15} aria-hidden="true" /></button>
             </div>
         </div>
     );
