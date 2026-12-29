@@ -49,7 +49,7 @@ export default function CookieConsent() {
                         <button
                             type="button"
                             onClick={handleAccept}
-                            className="flex-1 rounded-xl bg-[#11110f] py-3 text-[10px] font-bold uppercase tracking-widest text-white transition-all hover:bg-[#25251f] active:scale-95 motion-reduce:transition-none motion-reduce:active:scale-100"
+                            className="flex min-h-11 flex-1 items-center justify-center rounded-xl bg-[#11110f] py-3 text-[10px] font-bold uppercase tracking-widest text-white transition-all hover:bg-[#25251f] active:scale-95 motion-reduce:transition-none motion-reduce:active:scale-100"
                         >
                             Aceptar
                         </button>
