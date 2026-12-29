@@ -36,7 +36,7 @@ export default function ContactoPage() {
                             <p className="text-xs uppercase tracking-[0.25em] text-[#6d726a] font-black mb-2">Email</p>
                             <a
                                 href="mailto:23sarmiento@gmail.com"
-                                className="text-lg md:text-xl font-black text-[#6f58d9] hover:underline break-all"
+                                className="inline-flex min-h-11 items-center text-lg md:text-xl font-black text-[#6f58d9] hover:underline break-all"
                             >
                                 23sarmiento@gmail.com
                             </a>
