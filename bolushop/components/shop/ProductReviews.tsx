@@ -17,17 +17,24 @@ export default function ProductReviews({ productId }: Props) {
     const [isLoading, setIsLoading] = useState(true);
 
     useEffect(() => {
+        let isCurrentProduct = true;
+        setIsLoading(true);
+        setReviews([]);
+
         const fetchReviews = async () => {
             try {
                 const data = await getProductReviewsAction(productId);
-                setReviews(data);
+                if (isCurrentProduct) setReviews(data);
             } catch (error) {
-                console.error("Error fetching reviews:", error);
+                if (isCurrentProduct) console.error("Error fetching reviews:", error);
             } finally {
-                setIsLoading(false);
+                if (isCurrentProduct) setIsLoading(false);
             }
         };
         fetchReviews();
+        return () => {
+            isCurrentProduct = false;
+        };
     }, [productId]);
 
     const handleSubmit = async (e: React.FormEvent) => {
