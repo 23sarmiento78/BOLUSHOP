@@ -71,7 +71,7 @@ function ExitoContent() {
                         </div>
                         <div className="text-right">
                             <p className="text-xs text-[#6d726a] font-bold uppercase tracking-wider mb-1">Fecha</p>
-                            <p className="text-lg md:text-xl font-bold text-[#11110f]">{new Date(orderData.date).toLocaleDateString('es-AR')}</p>
+                            <p className="text-lg md:text-xl font-bold text-[#11110f]">{new Date(orderData.date).toLocaleDateString('es-AR', { timeZone: 'America/Argentina/Buenos_Aires' })}</p>
                         </div>
                     </div>
 
