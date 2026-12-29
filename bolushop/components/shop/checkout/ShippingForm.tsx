@@ -40,6 +40,7 @@ export default function ShippingForm({ formData, onChange }: ShippingFormProps) 
                     <input
                         id="shipping-name"
                         type="text"
+                        autoComplete="name"
                         required
                         value={formData.name}
                         onChange={(e) => onChange('name', e.target.value)}
@@ -55,6 +56,7 @@ export default function ShippingForm({ formData, onChange }: ShippingFormProps) 
                     <input
                         type="email"
                         id="shipping-email"
+                        autoComplete="email"
                         required
                         value={formData.email}
                         onChange={(e) => onChange('email', e.target.value)}
@@ -70,6 +72,7 @@ export default function ShippingForm({ formData, onChange }: ShippingFormProps) 
                     <input
                         type="tel"
                         id="shipping-phone"
+                        autoComplete="tel"
                         required
                         value={formData.phone}
                         onChange={(e) => onChange('phone', e.target.value)}
@@ -99,6 +102,7 @@ export default function ShippingForm({ formData, onChange }: ShippingFormProps) 
                     </label>
                     <input
                         type="text"
+                        autoComplete="street-address"
                         required
                         value={formData.address}
                         id="shipping-address"
@@ -114,6 +118,7 @@ export default function ShippingForm({ formData, onChange }: ShippingFormProps) 
                     </label>
                     <select
                         id="shipping-province"
+                        autoComplete="address-level1"
                         required
                         value={formData.province}
                         onChange={handleProvinceChange}
@@ -134,6 +139,7 @@ export default function ShippingForm({ formData, onChange }: ShippingFormProps) 
                     </label>
                     <select
                         id="shipping-locality"
+                        autoComplete="address-level2"
                         required
                         value={formData.locality}
                         onChange={(e) => onChange('locality', e.target.value)}
