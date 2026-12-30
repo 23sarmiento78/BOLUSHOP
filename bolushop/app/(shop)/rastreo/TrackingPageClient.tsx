@@ -121,7 +121,7 @@ export default function TrackingPageClient() {
                                             { label: 'Enviado', icon: '🚚', step: 3 },
                                             { label: 'Entregado', icon: '✨', step: 4 }
                                         ].map((s) => (
-                                            <div key={s.step} className="flex flex-col items-center gap-3">
+                                            <div key={s.step} aria-current={currentStep === s.step ? "step" : undefined} className="flex flex-col items-center gap-3">
                                                 <div aria-hidden="true" className={`w-10 h-10 md:w-12 md:h-12 rounded-full flex items-center justify-center text-lg md:text-xl z-10 transition-all duration-700 motion-reduce:transition-none ${currentStep >= s.step
                                                     ? 'bg-green-700 text-white shadow-xl shadow-green-700/30 scale-110'
                                                     : 'bg-white border-2 border-gray-100 text-[#8d9388]'
