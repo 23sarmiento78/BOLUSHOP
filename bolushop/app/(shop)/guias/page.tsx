@@ -77,7 +77,7 @@ export default function GuiasPage() {
                     <FaqSection faqs={SHOP_FAQ} />
 
                     <div className="text-center mt-10">
-                        <Link href="/contacto" className="btn btn-primary">
+                        <Link href="/contacto" className="btn btn-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#526500]">
                             ¿Tenés otra consulta? Escribinos
                         </Link>
                     </div>
