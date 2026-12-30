@@ -168,6 +168,7 @@ export default async function ProductosPage({ searchParams }: Props) {
                     <div className="flex flex-wrap gap-3 mb-6">
                         <Link
                             href={buildProductLink({ seccion, sort, price })}
+                            aria-current={!coleccion ? "page" : undefined}
                             className={`inline-flex rounded-full border px-4 py-2 text-[11px] font-semibold uppercase tracking-[0.35em] transition ${!coleccion ? 'bg-[#11110f] text-white border-[#11110f]' : 'bg-white text-[#6d726a] border-[#deded4] hover:border-[#11110f]'}`}
                         >
                             Todos
