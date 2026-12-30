@@ -475,6 +475,7 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 800; letter-spac
 .new-cart-button,.new-menu-button { display:inline-flex; align-items:center; justify-content:center; width:42px; height:42px; border:1px solid #11110f; border-radius:12px; background:#11110f; color:#fff; position:relative; }
 .new-cart-button span { position:absolute; top:-7px; right:-7px; display:grid; place-items:center; width:19px; height:19px; border-radius:50%; background:#c8f31d; color:#11110f; border:2px solid #f4f4ed; font-size:10px; font-weight:900; }
 .new-menu-button { display:none; background:transparent; color:#11110f; border-color:#deded4; }
+.new-cart-button:focus-visible,.new-menu-button:focus-visible { outline:2px solid #526500; outline-offset:2px; }
 .new-header-search-mobile-wrap { display:none; padding-bottom:12px; }
 .new-mobile-menu { position:fixed; inset:118px 0 0; z-index:45; background:#f4f4ed; border-top:1px solid #deded4; overflow:auto; animation:shop-menu-in 180ms ease-out both; }
 .new-mobile-menu-inner { padding-top:28px; padding-bottom:40px; }
