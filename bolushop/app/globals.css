@@ -464,7 +464,7 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 800; letter-spac
 .new-brand-word { font-size:20px; line-height:1; font-weight:900; letter-spacing:-.07em; }
 .new-brand-word span { font-weight:400; }
 .new-header-nav { display:flex; align-items:center; gap:5px; }
-.new-header-nav a { padding:8px 13px; border-radius:8px; color:#6d726a; font-size:12px; font-weight:800; }
+.new-header-nav a { display:inline-flex; align-items:center; min-height:44px; padding:8px 13px; border-radius:8px; color:#6d726a; font-size:12px; font-weight:800; }
 .new-header-nav a:hover,.new-header-nav a.is-active { background:#11110f; color:#fff; }
 .new-header-search { min-width:0; display:flex; align-items:center; gap:9px; padding:0 13px; height:42px; background:#fff; border:1px solid #deded4; border-radius:12px; color:#8d9388; }
 .new-header-search input { min-width:0; flex:1; border:0; outline:0; background:transparent; color:#11110f; font:inherit; font-size:12px; }
