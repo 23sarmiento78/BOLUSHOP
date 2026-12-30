@@ -33,7 +33,7 @@ export default function Footer() {
                                 { label: "Consultar disponibilidad", href: "/" },
                             ].map((link) => (
                                 <li key={link.href}>
-                                    <Link href={link.href} className="hover:text-[#c8f31d] transition-colors inline-flex items-center gap-1 group">
+                                    <Link href={link.href} className="hover:text-[#c8f31d] transition-colors inline-flex min-h-11 items-center gap-1 group">
                                         {link.label}
                                     </Link>
                                 </li>
@@ -51,7 +51,7 @@ export default function Footer() {
                                 { label: "Política de Privacidad", href: "/politica-de-privacidad" },
                             ].map((link) => (
                                 <li key={link.href}>
-                                    <Link href={link.href} className="hover:text-[#c8f31d] transition-colors">{link.label}</Link>
+                                    <Link href={link.href} className="hover:text-[#c8f31d] transition-colors inline-flex min-h-11 items-center">{link.label}</Link>
                                 </li>
                             ))}
                         </ul>
