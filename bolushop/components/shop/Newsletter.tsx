@@ -85,7 +85,7 @@ export default function Newsletter() {
                                     <button
                                         type="submit"
                                         disabled={isLoading}
-                                        className="flex w-full shrink-0 items-center justify-center gap-2 rounded-xl bg-[#c8f31d] px-6 py-3.5 text-sm font-bold text-[#11110f] transition hover:bg-[#e85a28] disabled:opacity-60 sm:w-auto"
+                                        className="flex w-full shrink-0 items-center justify-center gap-2 rounded-xl bg-[#c8f31d] px-6 py-3.5 text-sm font-bold text-[#11110f] transition hover:bg-[#e85a28] disabled:opacity-60 sm:w-auto focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#526500]"
                                     >
                                         {isLoading ? "Enviando..." : "Suscribirme"}
                                         {!isLoading && <ArrowRight size={16} aria-hidden="true" />}
