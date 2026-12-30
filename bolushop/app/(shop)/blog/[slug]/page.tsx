@@ -111,7 +111,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                                         </div>
                                         <div className="w-px h-4 bg-white/20 hidden md:block"></div>
                                         <div className="flex items-center gap-2">
-                                            <Calendar size={16} className="text-[#c8f31d]" /> {new Date(post.createdAt).toLocaleDateString('es-AR', { day: 'numeric', month: 'long', year: 'numeric' })}
+                                            <Calendar size={16} className="text-[#c8f31d]" /> {new Date(post.createdAt).toLocaleDateString('es-AR', { timeZone: 'America/Argentina/Buenos_Aires', day: 'numeric', month: 'long', year: 'numeric' })}
                                         </div>
                                         <div className="w-px h-4 bg-white/20 hidden md:block"></div>
                                         <div className="flex items-center gap-2">
