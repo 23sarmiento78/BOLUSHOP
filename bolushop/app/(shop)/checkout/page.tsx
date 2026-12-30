@@ -141,6 +141,7 @@ export default function CheckoutPage() {
                                         <label className="space-y-3">
                                             <span className="text-xs uppercase tracking-[0.35em] text-[#6d726a] font-bold">Nombre completo</span>
                                             <input
+autoComplete="name"
                                                 type="text"
                                                 required
                                                 value={formData.name}
@@ -166,6 +167,7 @@ export default function CheckoutPage() {
                                         <label className="space-y-3">
                                             <span className="text-xs uppercase tracking-[0.35em] text-[#6d726a] font-bold">Email</span>
                                             <input
+autoComplete="email"
                                                 type="email"
                                                 required
                                                 value={formData.email}
@@ -177,6 +179,7 @@ export default function CheckoutPage() {
                                         <label className="space-y-3">
                                             <span className="text-xs uppercase tracking-[0.35em] text-[#6d726a] font-bold">Teléfono</span>
                                             <input
+autoComplete="tel"
                                                 type="tel"
                                                 required
                                                 value={formData.phone}
@@ -191,6 +194,7 @@ export default function CheckoutPage() {
                                         <label className="space-y-3">
                                             <span className="text-xs uppercase tracking-[0.35em] text-[#6d726a] font-bold">Provincia</span>
                                             <select
+autoComplete="address-level1"
                                                 required
                                                 value={formData.province}
                                                 onChange={handleProvinceChange}
@@ -205,6 +209,7 @@ export default function CheckoutPage() {
                                         <label className="space-y-3">
                                             <span className="text-xs uppercase tracking-[0.35em] text-[#6d726a] font-bold">Ciudad</span>
                                             <select
+autoComplete="address-level2"
                                                 required
                                                 value={formData.city}
                                                 onChange={(e) => setFormData({ ...formData, city: e.target.value })}
@@ -219,6 +224,7 @@ export default function CheckoutPage() {
                                         <label className="space-y-3">
                                             <span className="text-xs uppercase tracking-[0.35em] text-[#6d726a] font-bold">Código Postal</span>
                                             <input
+autoComplete="postal-code"
                                                 type="text"
                                                 required
                                                 value={formData.zipCode}
