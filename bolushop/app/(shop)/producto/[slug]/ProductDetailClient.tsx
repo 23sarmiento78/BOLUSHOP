@@ -258,10 +258,6 @@ export default function ProductDetailClient({ product, relatedProducts, reviews,
                                         </div>
                                     )}
 
-                                    <div className="mt-6 rounded-3xl bg-[#f8fafc] border border-[#deded4] p-4 text-sm text-[#6d726a]">
-                                        <p className="font-bold text-[#11110f] mb-2">Atención BoluShop</p>
-                                        <p>Estamos disponibles para ayudarte con tu compra y resolver consultas.</p>
-                                    </div>
                                 </div>
                             </div>
                         </aside>
