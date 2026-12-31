@@ -21,7 +21,7 @@ export default function HomePage() {
             Para consultar por las condiciones actuales, escribinos por email.
           </p>
           <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 12, marginTop: 24 }}>
-            <Link href="/contacto" className="bs-buy">
+            <Link href="/contacto" className="bs-buy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#526500]">
               Consultar por email
             </Link>
           </div>
