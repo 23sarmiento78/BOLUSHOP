@@ -191,7 +191,7 @@ export default async function CategoryPage({ params }: Props) {
                                         <Link
                                             key={cat.id}
                                             href={categoryPath(cat.slug)}
-                                            className="inline-flex px-4 py-2 rounded-full text-sm font-medium bg-[#f4f4ed] border border-[#deded4] text-[#11110f] hover:border-[#c8f31d]/40 hover:text-[#c8f31d] transition-colors"
+                                            className="inline-flex min-h-11 items-center px-4 py-2 rounded-full text-sm font-medium bg-[#f4f4ed] border border-[#deded4] text-[#11110f] hover:border-[#c8f31d]/40 hover:text-[#c8f31d] transition-colors"
                                         >
                                             {cat.name}
                                         </Link>
