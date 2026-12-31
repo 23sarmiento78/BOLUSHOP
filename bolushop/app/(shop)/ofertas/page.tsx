@@ -40,7 +40,7 @@ export default async function OfertasPage() {
             <section className="container-shop py-12 md:py-16">
                 {collections.length === 0 ? (
                     <div className="text-center py-16 rounded-[1.5rem] bg-white border border-[#deded4]">
-                        <p className="text-[#6d726a] font-medium">Próximamente nuevas ofertas.</p>
+                        <p className="text-[#6d726a] font-medium">No hay colecciones para mostrar en este momento.</p>
                     </div>
                 ) : (
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
