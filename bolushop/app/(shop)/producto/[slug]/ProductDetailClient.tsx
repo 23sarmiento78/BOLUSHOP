@@ -200,7 +200,6 @@ export default function ProductDetailClient({ product, relatedProducts, reviews,
                                 <div className="rounded-[2rem] border border-[#deded4] bg-white p-8 shadow-card">
                                     <div className="flex items-center justify-between mb-6">
                                         <span className="text-xs uppercase tracking-[0.3em] text-[#6d726a]">Tu compra</span>
-                                        <span className="text-sm text-[#10b981] font-bold">{product.stock > 0 ? 'Disponible' : 'Agotado'}</span>
                                     </div>
                                     <div className="mb-6">
                                         <div className="text-xl font-black text-[#11110f]">$ {product.price.toLocaleString('es-AR')}</div>
