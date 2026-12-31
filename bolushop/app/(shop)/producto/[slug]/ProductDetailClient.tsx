@@ -62,7 +62,7 @@ export default function ProductDetailClient({ product, relatedProducts, reviews,
                                 <div className="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-[#eef0e8] text-xs uppercase tracking-[0.3em] font-black">
                                     <Sparkles size={16} aria-hidden="true" /> Destacado
                                 </div>
-                                <p className="leading-relaxed text-[#deded4]">{isFreeShipping ? 'Envío gratis a todo Argentina.' : 'Envío calculado según tu zona.'} Atención personalizada durante tu compra.</p>
+                                <p className="leading-relaxed text-[#deded4]">{isFreeShipping ? 'Envío gratis a todo Argentina.' : 'Envío calculado según tu zona.'}</p>
                             </div>
                         </div>
                     </div>
