@@ -1,8 +1,8 @@
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata = buildPageMetadata({
-    title: "Pago Rechazado",
-    description: "El pago de tu compra en BoluShop no pudo procesarse. Intentá nuevamente.",
+    title: "Estado del pago",
+    description: "Consultá el estado del pago de tu compra en BoluShop con tu medio de pago antes de volver a intentarlo.",
     path: "/rechazado",
     noIndex: true,
 });

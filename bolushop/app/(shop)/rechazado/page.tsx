@@ -18,7 +18,7 @@ function RechazadoContent() {
                 <div className="w-24 h-24 bg-[#fef2f2] text-red-500 rounded-3xl flex items-center justify-center mx-auto mb-8 shadow-lg">
                     <AlertCircle size={48} />
                 </div>
-                <h1 className="text-3xl md:text-4xl font-black text-[#11110f] tracking-tight mb-4">Pago No Procesado</h1>
+                <h1 className="text-3xl md:text-4xl font-black text-[#11110f] tracking-tight mb-4">Estado del pago</h1>
                 <p className="text-lg text-[#1e293b] mb-4 font-bold">{mensajeError}</p>
                 <p className="text-base text-[#6d726a] mb-8">{sugerencia}</p>
                 {orderId && (
@@ -53,8 +53,8 @@ export default function RechazadoPage() {
         <>            <main className="min-h-screen bg-white">
                 <section className="bg-gradient-to-br from-[#11110f] to-[#302f28] text-white py-10 md:py-16 px-4 md:px-6 text-center">
                     <div className="max-w-3xl mx-auto">
-                        <h1 className="text-3xl md:text-5xl font-black mb-4">Pago Rechazado</h1>
-                        <p className="text-sm md:text-base text-white/80">No se pudo completar tu compra. Revisá los detalles y volvé a intentarlo.</p>
+                        <h1 className="text-3xl md:text-5xl font-black mb-4">Verificá el estado de tu pago</h1>
+                        <p className="text-sm md:text-base text-white/80">No pudimos confirmar el estado del pago en esta página. Consultá tu medio de pago antes de volver a intentarlo.</p>
                     </div>
                 </section>
                 <section className="max-w-7xl mx-auto px-4 md:px-6 py-12 md:py-16 flex items-center justify-center">
