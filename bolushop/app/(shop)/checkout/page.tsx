@@ -146,7 +146,7 @@ autoComplete="name"
                                                 required
                                                 value={formData.name}
                                                 onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                                                className="w-full rounded-3xl border border-[#deded4] bg-[#eef0e8] px-4 py-4 text-base outline-none transition focus:border-[#11110f]"
+                                                className="w-full rounded-3xl border border-[#deded4] bg-[#eef0e8] px-4 py-4 text-base outline-none transition focus:border-[#11110f] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#526500]"
                                                 placeholder="Como figura en tu DNI"
                                             />
                                         </label>
@@ -157,7 +157,7 @@ autoComplete="name"
                                                 required
                                                 value={formData.dni}
                                                 onChange={(e) => setFormData({ ...formData, dni: e.target.value })}
-                                                className="w-full rounded-3xl border border-[#deded4] bg-[#eef0e8] px-4 py-4 text-base outline-none transition focus:border-[#11110f]"
+                                                className="w-full rounded-3xl border border-[#deded4] bg-[#eef0e8] px-4 py-4 text-base outline-none transition focus:border-[#11110f] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#526500]"
                                                 placeholder="Número sin puntos ni guiones"
                                             />
                                         </label>
@@ -172,7 +172,7 @@ autoComplete="email"
                                                 required
                                                 value={formData.email}
                                                 onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                                                className="w-full rounded-3xl border border-[#deded4] bg-[#eef0e8] px-4 py-4 text-base outline-none transition focus:border-[#11110f]"
+                                                className="w-full rounded-3xl border border-[#deded4] bg-[#eef0e8] px-4 py-4 text-base outline-none transition focus:border-[#11110f] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#526500]"
                                                 placeholder="tu@email.com"
                                             />
                                         </label>
@@ -184,7 +184,7 @@ autoComplete="tel"
                                                 required
                                                 value={formData.phone}
                                                 onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                                                className="w-full rounded-3xl border border-[#deded4] bg-[#eef0e8] px-4 py-4 text-base outline-none transition focus:border-[#11110f]"
+                                                className="w-full rounded-3xl border border-[#deded4] bg-[#eef0e8] px-4 py-4 text-base outline-none transition focus:border-[#11110f] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#526500]"
                                                 placeholder="Cod. área + número"
                                             />
                                         </label>
@@ -198,7 +198,7 @@ autoComplete="address-level1"
                                                 required
                                                 value={formData.province}
                                                 onChange={handleProvinceChange}
-                                                className="w-full rounded-3xl border border-[#deded4] bg-[#eef0e8] px-4 py-4 text-base outline-none transition focus:border-[#11110f]"
+                                                className="w-full rounded-3xl border border-[#deded4] bg-[#eef0e8] px-4 py-4 text-base outline-none transition focus:border-[#11110f] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#526500]"
                                             >
                                                 <option value="">Seleccioná tu provincia</option>
                                                 {LOCATION_DATA.map((location) => (
@@ -213,7 +213,7 @@ autoComplete="address-level2"
                                                 required
                                                 value={formData.city}
                                                 onChange={(e) => setFormData({ ...formData, city: e.target.value })}
-                                                className="w-full rounded-3xl border border-[#deded4] bg-[#eef0e8] px-4 py-4 text-base outline-none transition focus:border-[#11110f]"
+                                                className="w-full rounded-3xl border border-[#deded4] bg-[#eef0e8] px-4 py-4 text-base outline-none transition focus:border-[#11110f] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#526500]"
                                             >
                                                 <option value="">Seleccioná tu ciudad</option>
                                                 {availableCities.map((city) => (
@@ -229,7 +229,7 @@ autoComplete="postal-code"
                                                 required
                                                 value={formData.zipCode}
                                                 onChange={(e) => setFormData({ ...formData, zipCode: e.target.value })}
-                                                className="w-full rounded-3xl border border-[#deded4] bg-[#eef0e8] px-4 py-4 text-base outline-none transition focus:border-[#11110f]"
+                                                className="w-full rounded-3xl border border-[#deded4] bg-[#eef0e8] px-4 py-4 text-base outline-none transition focus:border-[#11110f] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#526500]"
                                                 placeholder="Ej. 5000"
                                             />
                                         </label>
@@ -243,7 +243,7 @@ autoComplete="postal-code"
                                                 required
                                                 value={formData.street}
                                                 onChange={(e) => setFormData({ ...formData, street: e.target.value })}
-                                                className="w-full rounded-3xl border border-[#deded4] bg-[#eef0e8] px-4 py-4 text-base outline-none transition focus:border-[#11110f]"
+                                                className="w-full rounded-3xl border border-[#deded4] bg-[#eef0e8] px-4 py-4 text-base outline-none transition focus:border-[#11110f] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#526500]"
                                                 placeholder="Nombre de la calle"
                                             />
                                         </label>
@@ -254,7 +254,7 @@ autoComplete="postal-code"
                                                 required
                                                 value={formData.streetNumber}
                                                 onChange={(e) => setFormData({ ...formData, streetNumber: e.target.value })}
-                                                className="w-full rounded-3xl border border-[#deded4] bg-[#eef0e8] px-4 py-4 text-base outline-none transition focus:border-[#11110f]"
+                                                className="w-full rounded-3xl border border-[#deded4] bg-[#eef0e8] px-4 py-4 text-base outline-none transition focus:border-[#11110f] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#526500]"
                                                 placeholder="Número"
                                             />
                                         </label>
@@ -266,7 +266,7 @@ autoComplete="postal-code"
                                             type="text"
                                             value={formData.apartment}
                                             onChange={(e) => setFormData({ ...formData, apartment: e.target.value })}
-                                            className="w-full rounded-3xl border border-[#deded4] bg-[#eef0e8] px-4 py-4 text-base outline-none transition focus:border-[#11110f]"
+                                            className="w-full rounded-3xl border border-[#deded4] bg-[#eef0e8] px-4 py-4 text-base outline-none transition focus:border-[#11110f] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#526500]"
                                             placeholder="Opcional"
                                         />
                                     </label>
