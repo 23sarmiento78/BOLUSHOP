@@ -228,7 +228,7 @@ export default function ProductDetailClient({ product, relatedProducts, reviews,
                                             type="button"
                                             onClick={() => product.mlAffiliateUrl && window.open(product.mlAffiliateUrl, '_blank', 'noopener,noreferrer')}
                                             disabled={!product.mlAffiliateUrl}
-                                            className="w-full rounded-3xl bg-[#f1efff] text-[#2d3277] font-bold py-4 transition hover:bg-[#e5e0ff]"
+                                            className="w-full rounded-3xl bg-[#f1efff] text-[#2d3277] font-bold py-4 transition hover:bg-[#e5e0ff] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#526500]"
                                         >
                                             Ver producto en Mercado Libre
                                         </button>
@@ -238,7 +238,7 @@ export default function ProductDetailClient({ product, relatedProducts, reviews,
                                                 type="button"
                                                 onClick={handleAddToCart}
                                                 disabled={isAdding || product.stock <= 0}
-                                                className={`w-full rounded-3xl py-4 text-sm font-bold transition ${isAdding ? 'bg-[#10b981] text-white' : 'bg-[#6f58d9] text-white hover:bg-[#5d48c7]'}`}
+                                                className={`w-full rounded-3xl py-4 text-sm font-bold transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#526500] ${isAdding ? 'bg-[#10b981] text-white' : 'bg-[#6f58d9] text-white hover:bg-[#5d48c7]'}`}
                                             >
                                                 {product.stock <= 0 ? 'Agotado' : isAdding ? '¡Agregado!' : 'Agregar al carrito'}
                                             </button>
@@ -246,7 +246,7 @@ export default function ProductDetailClient({ product, relatedProducts, reviews,
                                                 type="button"
                                                 onClick={handleBuyNow}
                                                 disabled={product.stock <= 0}
-                                                className="w-full rounded-3xl py-4 text-sm font-bold text-[#11110f] bg-[#eef0e8] hover:bg-[#eef6ff] transition disabled:cursor-not-allowed disabled:opacity-50"
+                                                className="w-full rounded-3xl py-4 text-sm font-bold text-[#11110f] bg-[#eef0e8] hover:bg-[#eef6ff] transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#526500] disabled:cursor-not-allowed disabled:opacity-50"
                                             >
                                                 Comprar ahora
                                             </button>
