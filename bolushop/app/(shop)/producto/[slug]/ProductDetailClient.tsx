@@ -113,11 +113,7 @@ export default function ProductDetailClient({ product, relatedProducts, reviews,
                                             <p className="text-sm text-[#6d726a] leading-relaxed">{cleanDescription}</p>
                                         </div>
 
-                                        <div className="grid gap-3 sm:grid-cols-2">
-                                            <div className="rounded-3xl bg-white border border-[#deded4] p-4">
-                                                <p className="text-xs uppercase tracking-[0.3em] text-[#6d726a] mb-2">Stock</p>
-                                                <p className={`font-bold ${product.stock > 0 ? 'text-[#11110f]' : 'text-orange-600'}`}>{product.stock > 0 ? 'Disponible' : 'Agotado'}</p>
-                                            </div>
+                                        <div className="grid gap-3">
                                             <div className="rounded-3xl bg-white border border-[#deded4] p-4">
                                                 <p className="text-xs uppercase tracking-[0.3em] text-[#6d726a] mb-2">Envío</p>
                                                 <p className="font-bold text-[#11110f]">{isFreeShipping ? 'Gratis a todo el país' : 'Según tu zona'}</p>
