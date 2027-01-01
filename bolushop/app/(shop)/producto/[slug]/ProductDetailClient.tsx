@@ -230,7 +230,7 @@ export default function ProductDetailClient({ product, relatedProducts, reviews,
                                             disabled={!product.mlAffiliateUrl}
                                             className="w-full rounded-3xl bg-[#f1efff] text-[#2d3277] font-bold py-4 transition hover:bg-[#e5e0ff]"
                                         >
-                                            Comprar seguro en Mercado Libre
+                                            Ver producto en Mercado Libre
                                         </button>
                                     ) : (
                                         <div className="space-y-3">
