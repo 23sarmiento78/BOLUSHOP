@@ -39,7 +39,7 @@ export default function GarantiasPage() {
                     <p className="text-sm text-[#6d726a] leading-relaxed">
                         Las condiciones publicadas anteriormente no están verificadas en este momento. Para consultar la información vigente, escribinos por email.
                     </p>
-                    <Link href="/contacto" className="btn btn-primary inline-flex items-center gap-2 mt-5">
+                    <Link href="/contacto" className="btn btn-primary inline-flex min-h-11 items-center gap-2 mt-5">
                         <Mail size={16} aria-hidden="true" />
                         Ver contacto
                     </Link>
