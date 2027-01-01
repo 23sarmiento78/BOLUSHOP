@@ -26,7 +26,7 @@ export default function Breadcrumbs({ items }: Props) {
                     <span key={index} className="flex items-center gap-1.5">
                         {index > 0 && <ChevronRight size={12} className="text-white/30" aria-hidden="true" />}
                         {item.href ? (
-                            <Link href={item.href} className="hover:text-white transition-colors motion-reduce:transition-none">
+                            <Link href={item.href} className="inline-flex min-h-11 items-center hover:text-white transition-colors motion-reduce:transition-none">
                                 {item.label}
                             </Link>
                         ) : (
