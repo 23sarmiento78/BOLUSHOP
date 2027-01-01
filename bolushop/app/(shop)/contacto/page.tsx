@@ -15,7 +15,7 @@ export default function ContactoPage() {
             <section className="bg-gradient-to-br from-[#11110f] to-[#302f28] text-white py-8 md:py-12 px-4 md:px-6">
                 <div className="max-w-7xl mx-auto">
                     <nav aria-label="Ruta de navegación" className="flex items-center gap-2 mb-4 text-xs text-gray-300">
-                        <Link href="/" className="hover:text-white">Inicio</Link>
+                        <Link href="/" className="inline-flex min-h-11 items-center hover:text-white">Inicio</Link>
                         <ChevronRight size={14} aria-hidden="true" />
                         <span aria-current="page">Contacto</span>
                     </nav>
