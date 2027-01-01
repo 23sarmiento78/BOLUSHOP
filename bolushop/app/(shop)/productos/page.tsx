@@ -177,7 +177,7 @@ export default async function ProductosPage({ searchParams }: Props) {
                             <Link
                                 key={category}
                                 href={getCategoryHref(category)}
-                                className="inline-flex rounded-full border px-4 py-2 text-[11px] font-semibold uppercase tracking-[0.35em] transition bg-white text-[#6d726a] border-[#deded4] hover:border-[#11110f]"
+                                className="inline-flex min-h-11 items-center rounded-full border px-4 py-2 text-[11px] font-semibold uppercase tracking-[0.35em] transition bg-white text-[#6d726a] border-[#deded4] hover:border-[#11110f]"
                             >
                                 {category}
                             </Link>
