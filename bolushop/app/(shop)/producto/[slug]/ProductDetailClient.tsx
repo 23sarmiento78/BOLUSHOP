@@ -48,7 +48,7 @@ export default function ProductDetailClient({ product, relatedProducts, reviews,
                         <div className="flex flex-col md:flex-row items-start justify-between gap-6">
                             <div className="max-w-2xl">
                                 {categoryHref ? (
-                                    <Link href={categoryHref} className="text-xs uppercase tracking-[0.3em] text-[#c8f31d] hover:text-white transition-colors mb-2 inline-block">
+                                    <Link href={categoryHref} className="text-xs uppercase tracking-[0.3em] text-[#c8f31d] hover:text-white transition-colors mb-2 inline-flex min-h-11 items-center">
                                         {product.category}
                                     </Link>
                                 ) : (
