@@ -62,7 +62,7 @@ export default function Footer() {
                         <div className="space-y-3 text-sm text-white/60">
                             <div className="flex gap-2.5">
                                 <Mail size={15} aria-hidden="true" className="flex-shrink-0 mt-0.5 text-[#c8f31d]" />
-                                <a href="mailto:23sarmiento@gmail.com" className="hover:text-white transition-colors">23sarmiento@gmail.com</a>
+                                <a href="mailto:23sarmiento@gmail.com" className="inline-flex min-h-11 items-center hover:text-white transition-colors">23sarmiento@gmail.com</a>
                             </div>
                         </div>
                     </div>
