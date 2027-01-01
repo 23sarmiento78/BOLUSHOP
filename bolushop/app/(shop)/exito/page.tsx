@@ -125,7 +125,7 @@ export default function ExitoPage() {
                 </section>
                 <section className="max-w-7xl mx-auto px-4 md:px-6 py-12 md:py-16">
                     <Suspense fallback={
-                        <div className="min-h-[40vh] flex items-center justify-center text-center">
+                        <div role="status" aria-label="Verificando pedido" className="min-h-[40vh] flex items-center justify-center text-center">
                             <div>
                                 <div className="w-12 h-12 border-4 border-[#6f58d9] border-t-transparent rounded-full animate-spin motion-reduce:animate-none mx-auto mb-4"></div>
                                 <p className="text-xs font-bold uppercase tracking-widest text-[#6d726a]">Verificando pedido...</p>
