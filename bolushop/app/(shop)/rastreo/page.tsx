@@ -14,7 +14,7 @@ export default function RastreoPage() {
                 <section className="hero-mesh text-white py-12 md:py-16">
                     <div className="container-shop">
                         <nav aria-label="Ruta de navegación" className="flex items-center gap-2 mb-4 text-xs text-gray-300">
-                            <Link href="/" className="hover:text-white">Inicio</Link>
+                            <Link href="/" className="inline-flex min-h-11 items-center hover:text-white">Inicio</Link>
                             <ChevronRight size={14} aria-hidden="true" />
                             <span aria-current="page">Rastreo</span>
                         </nav>
