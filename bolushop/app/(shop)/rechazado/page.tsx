@@ -18,7 +18,7 @@ function RechazadoContent() {
                 <div className="w-24 h-24 bg-[#fef2f2] text-red-500 rounded-3xl flex items-center justify-center mx-auto mb-8 shadow-lg">
                     <AlertCircle size={48} />
                 </div>
-                <h1 className="text-3xl md:text-4xl font-black text-[#11110f] tracking-tight mb-4">Estado del pago</h1>
+                <h2 className="text-3xl md:text-4xl font-black text-[#11110f] tracking-tight mb-4">Estado del pago</h2>
                 <p className="text-lg text-[#1e293b] mb-4 font-bold">{mensajeError}</p>
                 <p className="text-base text-[#6d726a] mb-8">{sugerencia}</p>
                 {orderId && (
