@@ -303,7 +303,7 @@ autoComplete="postal-code"
                                         <button
                                             type="submit"
                                             disabled={isProcessing}
-                                            className="w-full rounded-3xl bg-[#6f58d9] text-white py-4 text-lg font-black transition hover:bg-[#5d48c7] disabled:cursor-not-allowed disabled:opacity-60"
+                                            className="w-full rounded-3xl bg-[#6f58d9] text-white py-4 text-lg font-black transition hover:bg-[#5d48c7] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#526500] disabled:cursor-not-allowed disabled:opacity-60"
                                         >
                                             {isProcessing ? 'Procesando pago...' : 'Continuar a Mercado Pago'}
                                         </button>
